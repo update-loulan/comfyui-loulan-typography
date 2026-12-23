@@ -1,0 +1,423 @@
+{
+  "id": "099426ac-5243-47ad-9f48-f92c681b4aac",
+  "revision": 0,
+  "last_node_id": 5,
+  "last_link_id": 4,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "LoulanArtStyle",
+      "pos": [
+        70,
+        100
+      ],
+      "size": [
+        355,
+        750
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoulanArtStyle"
+      },
+      "inputs": [
+        {
+          "name": "ink_hex",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "edge_hex",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "shade_hex",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "文字样式",
+          "type": "LOULAN_TEXT_STYLE",
+          "links": [
+            1
+          ]
+        },
+        {
+          "name": "SVG 源码",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "01   /   设计渐变、描边和光影",
+      "widgets_values": [
+        "渐变",
+        "#FFF6D2",
+        "#FF7172",
+        70,
+        "#FFF1D2",
+        2,
+        "#9C2848",
+        4,
+        "#110C22",
+        0.65,
+        1,
+        7,
+        4,
+        false,
+        "#E07A4A",
+        1,
+        "#FEAA3C",
+        0.7,
+        0,
+        "#963A29",
+        0.5,
+        0,
+        1,
+        1
+      ],
+      "widgets_values_named": {
+        "fill_mode": "渐变",
+        "fill": "#FFF6D2",
+        "end": "#FF7172",
+        "angle": 70,
+        "stroke": "#FFF1D2",
+        "stroke_width": 2,
+        "side": "#9C2848",
+        "depth": 4,
+        "shadow": "#110C22",
+        "shadow_opacity": 0.65,
+        "shadow_x": 1,
+        "shadow_y": 7,
+        "shadow_blur": 4,
+        "stroke_gradient": false,
+        "stroke_end": "#E07A4A",
+        "stroke_opacity": 1,
+        "glow": "#FEAA3C",
+        "glow_opacity": 0.7,
+        "glow_blur": 0,
+        "inner": "#963A29",
+        "inner_opacity": 0.5,
+        "inner_x": 0,
+        "inner_y": 1,
+        "inner_blur": 1
+      },
+      "color": "#253d43",
+      "bgcolor": "#212830"
+    },
+    {
+      "id": 2,
+      "type": "LoulanArtSVG",
+      "pos": [
+        510,
+        100
+      ],
+      "size": [
+        390,
+        410
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoulanArtSVG"
+      },
+      "inputs": [
+        {
+          "name": "custom",
+          "shape": 7,
+          "type": "LOULAN_TEXT_STYLE",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "试样图",
+          "type": "IMAGE",
+          "links": [
+            2
+          ]
+        },
+        {
+          "name": "文字样式",
+          "type": "LOULAN_TEXT_STYLE",
+          "links": [
+            3
+          ]
+        },
+        {
+          "name": "SVG 源码",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "来源 / 文件名",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "02   /   试样 · 可改为保存新模板",
+      "widgets_values": [
+        "鎏金夜宴",
+        "",
+        "仅试样",
+        "柚子冰茶",
+        "漫游计划",
+        "内置 · 思源宋体 CN SemiBold",
+        "#162131"
+      ],
+      "widgets_values_named": {
+        "style": "鎏金夜宴",
+        "source": "",
+        "action": "仅试样",
+        "name": "柚子冰茶",
+        "text": "漫游计划",
+        "font": "内置 · 思源宋体 CN SemiBold",
+        "background": "#162131"
+      },
+      "color": "#253d43",
+      "bgcolor": "#212830"
+    },
+    {
+      "id": 3,
+      "type": "PreviewImage",
+      "pos": [
+        510,
+        585
+      ],
+      "size": [
+        390,
+        260
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "03   /   试样图"
+    },
+    {
+      "id": 4,
+      "type": "LoulanArtText",
+      "pos": [
+        985,
+        100
+      ],
+      "size": [
+        380,
+        840
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoulanArtText"
+      },
+      "inputs": [
+        {
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "protect",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        },
+        {
+          "name": "custom",
+          "shape": 7,
+          "type": "LOULAN_TEXT_STYLE",
+          "link": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "合成图",
+          "type": "IMAGE",
+          "links": [
+            4
+          ]
+        },
+        {
+          "name": "透明字层 RGBA",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "含特效遮罩",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "纯字形遮罩",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "排版信息 JSON",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "04   /   外接样式排版",
+      "widgets_values": [
+        "星球漫游",
+        "鎏金夜宴",
+        "内置 · 思源宋体 CN SemiBold",
+        "居中",
+        0,
+        "横排",
+        "整段",
+        1280,
+        720,
+        "#231945",
+        42,
+        1,
+        "居中",
+        false,
+        0.02,
+        0.16,
+        -8,
+        0.5,
+        0.5,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        ""
+      ],
+      "widgets_values_named": {
+        "text": "星球漫游",
+        "style": "鎏金夜宴",
+        "font": "内置 · 思源宋体 CN SemiBold",
+        "position": "居中",
+        "size": 0,
+        "direction": "横排",
+        "mode": "整段",
+        "width": 1280,
+        "height": 720,
+        "background": "#231945",
+        "seed": 42,
+        "opacity": 1,
+        "align": "居中",
+        "wrap": false,
+        "tracking": 0.02,
+        "leading": 0.16,
+        "rotation": -8,
+        "x": 0.5,
+        "y": 0.5,
+        "left": 0.08,
+        "top": 0.08,
+        "right": 0.08,
+        "bottom": 0.08,
+        "custom_preset": ""
+      },
+      "color": "#46382a",
+      "bgcolor": "#252528"
+    },
+    {
+      "id": 5,
+      "type": "PreviewImage",
+      "pos": [
+        1445,
+        100
+      ],
+      "size": [
+        540,
+        360
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "05   /   合成图"
+    }
+  ],
+  "links": [
+    [
+      2,
+      2,
+      0,
+      3,
+      0,
+      "IMAGE"
+    ],
+    [
+      4,
+      4,
+      0,
+      5,
+      0,
+      "IMAGE"
+    ],
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "LOULAN_TEXT_STYLE"
+    ],
+    [
+      3,
+      2,
+      1,
+      4,
+      2,
+      "LOULAN_TEXT_STYLE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.6246851385390428,
+      "offset": [
+        100,
+        150
+      ]
+    },
+    "frontendVersion": "1.61.17"
+  },
+  "version": 0.4
+}

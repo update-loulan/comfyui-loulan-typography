@@ -1,0 +1,298 @@
+{
+  "id": "f65b8588-aca7-4ed0-8ac1-e5e4d7dee9c4",
+  "revision": 0,
+  "last_node_id": 4,
+  "last_link_id": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "LoulanArtPalette",
+      "pos": [
+        60,
+        100
+      ],
+      "size": [
+        408,
+        514
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoulanArtPalette"
+      },
+      "inputs": [
+        {
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "文字样式",
+          "type": "LOULAN_TEXT_STYLE",
+          "links": null
+        },
+        {
+          "name": "色卡",
+          "type": "IMAGE",
+          "links": [
+            1
+          ]
+        },
+        {
+          "name": "主色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "辅助色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "填充色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "描边色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "阴影色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "平均明度",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "平均饱和度",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "颜色报告 JSON",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "自制色卡  /  打开色卡编辑器",
+      "widgets_values": [
+        6,
+        "自定义色卡",
+        "橘红 = #FF674E\n霞光 = rgb(255,188,92)\n香草 = #FFF5CE\n深海 = #183B54\n松石 = #31B9AD",
+        "",
+        1,
+        5,
+        3,
+        4,
+        1
+      ],
+      "widgets_values_named": {
+        "count": 6,
+        "source": "自定义色卡",
+        "colors": "橘红 = #FF674E\n霞光 = rgb(255,188,92)\n香草 = #FFF5CE\n深海 = #183B54\n松石 = #31B9AD",
+        "library": "",
+        "main": 1,
+        "secondary": 5,
+        "ink": 3,
+        "edge": 4,
+        "shade": 1
+      },
+      "color": "#273745",
+      "bgcolor": "#202630"
+    },
+    {
+      "id": 2,
+      "type": "LoulanArtHarmony",
+      "pos": [
+        610,
+        100
+      ],
+      "size": [
+        408,
+        380
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoulanArtHarmony"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "文字样式",
+          "type": "LOULAN_TEXT_STYLE",
+          "links": null
+        },
+        {
+          "name": "配色轮",
+          "type": "IMAGE",
+          "links": [
+            2
+          ]
+        },
+        {
+          "name": "互补色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "类似色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "三等分色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "分裂互补色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "单色调",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "基色 HEX",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "终色 HEX",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "配色报告 JSON",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "双颜色  /  打开配色轮",
+      "widgets_values": [
+        "#FF674E",
+        "自定义",
+        "#31B9AD",
+        ""
+      ],
+      "widgets_values_named": {
+        "base": "#FF674E",
+        "scheme": "自定义",
+        "second": "#31B9AD",
+        "library": ""
+      },
+      "color": "#273745",
+      "bgcolor": "#202630"
+    },
+    {
+      "id": 3,
+      "type": "PreviewImage",
+      "pos": [
+        60,
+        650
+      ],
+      "size": [
+        408,
+        285
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "色卡预览"
+    },
+    {
+      "id": 4,
+      "type": "PreviewImage",
+      "pos": [
+        610,
+        650
+      ],
+      "size": [
+        408,
+        285
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "色轮预览"
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      1,
+      3,
+      0,
+      "IMAGE"
+    ],
+    [
+      2,
+      2,
+      1,
+      4,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.84,
+      "offset": [
+        226,
+        50
+      ]
+    },
+    "frontendVersion": "1.61.17"
+  },
+  "version": 0.4
+}

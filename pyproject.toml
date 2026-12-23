@@ -1,0 +1,12 @@
+[project]
+name = "loulan-artistic-words"
+version = "1.1.1"
+description = "Interactive type, editable magazine covers, color palettes and SVG styles for ComfyUI"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.25", "Pillow>=10.1", "scipy>=1.10"]
+
+[project.urls]
+Repository = "https://github.com/update-loulan/comfyui-loulan-typography"
+
+[tool.comfy]
+DisplayName = "comfyui楼兰艺术字 · ComfyUI Loulan Typography"

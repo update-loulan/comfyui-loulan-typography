@@ -1,0 +1,233 @@
+{
+  "id": "a42a711b-d718-47d4-82b4-d17fc49655db",
+  "revision": 0,
+  "last_node_id": 3,
+  "last_link_id": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "LoulanArtText",
+      "pos": [
+        70,
+        100
+      ],
+      "size": [
+        380,
+        840
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoulanArtText"
+      },
+      "inputs": [
+        {
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "protect",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        },
+        {
+          "name": "custom",
+          "shape": 7,
+          "type": "LOULAN_TEXT_STYLE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "合成图",
+          "type": "IMAGE",
+          "links": [
+            1
+          ]
+        },
+        {
+          "name": "透明字层 RGBA",
+          "type": "IMAGE",
+          "links": [
+            2
+          ]
+        },
+        {
+          "name": "含特效遮罩",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "纯字形遮罩",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "排版信息 JSON",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "01   /   一行一张 · 透明标题",
+      "widgets_values": [
+        "序章  {n:02}\n流光  {n:02}\n归途  {n:02}",
+        "随机预设",
+        "内置 · 思源宋体 CN SemiBold",
+        "居中",
+        0,
+        "横排",
+        "逐行",
+        1080,
+        424,
+        "#162131",
+        8,
+        1,
+        "居中",
+        false,
+        0,
+        0.16,
+        0,
+        0.5,
+        0.5,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        ""
+      ],
+      "widgets_values_named": {
+        "text": "序章  {n:02}\n流光  {n:02}\n归途  {n:02}",
+        "style": "随机预设",
+        "font": "内置 · 思源宋体 CN SemiBold",
+        "position": "居中",
+        "size": 0,
+        "direction": "横排",
+        "mode": "逐行",
+        "width": 1080,
+        "height": 424,
+        "background": "#162131",
+        "seed": 8,
+        "opacity": 1,
+        "align": "居中",
+        "wrap": false,
+        "tracking": 0,
+        "leading": 0.16,
+        "rotation": 0,
+        "x": 0.5,
+        "y": 0.5,
+        "left": 0.08,
+        "top": 0.08,
+        "right": 0.08,
+        "bottom": 0.08,
+        "custom_preset": ""
+      },
+      "color": "#46382a",
+      "bgcolor": "#252528"
+    },
+    {
+      "id": 2,
+      "type": "PreviewImage",
+      "pos": [
+        540,
+        100
+      ],
+      "size": [
+        530,
+        710
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "02   /   带底色预览"
+    },
+    {
+      "id": 3,
+      "type": "SaveImage",
+      "pos": [
+        1130,
+        100
+      ],
+      "size": [
+        490,
+        710
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {},
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "03   /   保存透明 PNG",
+      "widgets_values": [
+        "Loulan/Typography/Title"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "Loulan/Typography/Title"
+      }
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "IMAGE"
+    ],
+    [
+      2,
+      1,
+      1,
+      3,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.7654320987654321,
+      "offset": [
+        100,
+        150
+      ]
+    },
+    "frontendVersion": "1.61.17"
+  },
+  "version": 0.4
+}

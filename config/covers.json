@@ -1,0 +1,185 @@
+{
+  "经典双栏": {
+    "name": "经典双栏", "ink": "#181C2D", "accent": "#AC243C", "paper": "#FFFDF9",
+    "blocks": [
+      {"field": "masthead", "x": 0.03, "y": 0.035, "w": 0.94, "h": 0.157, "align": "center", "behind": true, "stretch": true},
+      {"field": "subtitle", "x": 0.04, "y": 0.21, "w": 0.46, "h": 0.014, "face": "body_font", "align": "left", "tracking": 0.095},
+      {"field": "issue", "x": 0.5, "y": 0.21, "w": 0.46, "h": 0.014, "face": "body_font", "align": "right", "tracking": 0.095},
+      {"field": "line", "x": 0.04, "y": 0.237, "w": 0.92, "h": 0.0014, "color": "ink", "behind": true},
+      {"field": "left", "x": 0.04, "y": 0.315, "w": 0.206, "h": 0.084, "align": "left", "color": "ink"},
+      {"field": "left_note", "x": 0.04, "y": 0.405, "w": 0.206, "h": 0.044, "face": "body_font", "align": "left", "tracking": 0.015, "color": "ink"},
+      {"field": "right", "x": 0.75, "y": 0.485, "w": 0.21, "h": 0.084, "align": "right", "color": "ink"},
+      {"field": "right_note", "x": 0.75, "y": 0.575, "w": 0.21, "h": 0.044, "face": "body_font", "align": "right", "tracking": 0.015, "color": "ink"},
+      {"field": "kicker", "x": 0.04, "y": 0.738, "w": 0.26, "h": 0.017, "face": "body_font", "align": "left", "tracking": 0.04},
+      {"field": "feature", "x": 0.025, "y": 0.771, "w": 0.95, "h": 0.128, "face": "accent_font", "align": "center", "color": "accent", "angle": -5, "stretch": true},
+      {"field": "footer", "x": 0.04, "y": 0.943, "w": 0.65, "h": 0.013, "face": "body_font", "align": "left", "tracking": 0.095, "color": "ink"},
+      {"field": "code", "x": 0.81, "y": 0.918, "w": 0.15, "h": 0.051}
+    ]
+  },
+  "黑金典藏": {
+    "name": "黑金典藏", "ink": "#FFFAE8", "accent": "#E7BB63", "paper": "#131415",
+    "blocks": [
+      {"field": "masthead", "x": 0.025, "y": 0.034, "w": 0.95, "h": 0.169, "align": "center", "behind": true, "stretch": true, "color": "accent", "metal": true, "shadow": true},
+      {"field": "subtitle", "x": 0.042, "y": 0.218, "w": 0.16, "h": 0.014, "face": "body_font", "align": "left", "tracking": 0.03},
+      {"field": "issue", "x": 0.5, "y": 0.218, "w": 0.458, "h": 0.014, "face": "body_font", "align": "right", "tracking": 0.095},
+      {"field": "right", "x": 0.75, "y": 0.345, "w": 0.21, "h": 0.084, "align": "right", "color": "ink"},
+      {"field": "right_note", "x": 0.75, "y": 0.435, "w": 0.21, "h": 0.044, "face": "body_font", "align": "right", "tracking": 0.015, "color": "ink"},
+      {"field": "left", "x": 0.04, "y": 0.53, "w": 0.206, "h": 0.084, "align": "left", "color": "ink", "face": "font"},
+      {"field": "left_note", "x": 0.04, "y": 0.62, "w": 0.206, "h": 0.044, "face": "body_font", "align": "left", "tracking": 0.015, "color": "ink"},
+      {"field": "line", "x": 0.04, "y": 0.749, "w": 0.134, "h": 0.003, "color": "accent", "behind": true},
+      {"field": "kicker", "x": 0.04, "y": 0.776, "w": 0.56, "h": 0.019, "face": "body_font", "align": "left", "tracking": 0.095},
+      {"field": "feature", "x": 0.036, "y": 0.807, "w": 0.73, "h": 0.091, "face": "font", "align": "left", "color": "ink"},
+      {"field": "footer", "x": 0.04, "y": 0.943, "w": 0.65, "h": 0.013, "face": "body_font", "align": "left", "tracking": 0.095, "color": "ink"},
+      {"field": "code", "x": 0.81, "y": 0.918, "w": 0.15, "h": 0.051}
+    ]
+  },
+  "赤色宣言": {
+    "name": "赤色宣言", "ink": "#141414", "accent": "#E4361F", "paper": "#F4F0E6",
+    "blocks": [
+      {"field": "literal", "x": 0.031, "y": 0.029, "w": 0.22, "h": 0.167, "text": "A", "stretch": true, "color": "accent"},
+      {"field": "masthead", "x": 0.043, "y": 0.203, "w": 0.27, "h": 0.015, "face": "body_font", "align": "left", "tracking": 0.095, "color": "accent"},
+      {"field": "issue", "x": 0.65, "y": 0.047, "w": 0.306, "h": 0.015, "face": "body_font", "align": "right", "tracking": 0.095},
+      {"field": "feature", "x": 0.037, "y": 0.727, "w": 0.926, "h": 0.136, "face": "accent_font", "align": "center", "color": "accent", "angle": -12, "stretch": true},
+      {"field": "footer", "x": 0.09, "y": 0.943, "w": 0.82, "h": 0.015, "face": "body_font", "align": "center", "tracking": 0.095}
+    ]
+  },
+  "蓝调特写": {
+    "name": "蓝调特写", "ink": "#112E54", "accent": "#235EDD", "paper": "#E3EFFD",
+    "blocks": [
+      {"field": "box", "x": 0, "y": 0, "w": 1, "h": 0.256, "color": "accent", "behind": true},
+      {"field": "masthead", "x": 0.03, "y": 0.045, "w": 0.94, "h": 0.166, "align": "center", "behind": true, "stretch": true, "color": "paper"},
+      {"field": "subtitle", "x": 0.04, "y": 0.012, "w": 0.46, "h": 0.014, "face": "body_font", "align": "left", "tracking": 0.095, "color": "paper"},
+      {"field": "issue", "x": 0.5, "y": 0.012, "w": 0.46, "h": 0.014, "face": "body_font", "align": "right", "tracking": 0.095, "color": "paper"},
+      {"field": "left", "x": 0.048, "y": 0.335, "w": 0.206, "h": 0.084, "align": "left", "color": "ink"},
+      {"field": "left_note", "x": 0.048, "y": 0.425, "w": 0.206, "h": 0.044, "face": "body_font", "align": "left", "tracking": 0.015, "color": "ink"},
+      {"field": "right", "x": 0.735, "y": 0.535, "w": 0.22, "h": 0.084, "align": "right", "color": "ink"},
+      {"field": "right_note", "x": 0.735, "y": 0.625, "w": 0.22, "h": 0.044, "face": "body_font", "align": "right", "tracking": 0.015, "color": "ink"},
+      {"field": "box", "x": 0, "y": 0.838, "w": 1, "h": 0.162, "color": "accent", "behind": false},
+      {"field": "kicker", "x": 0.04, "y": 0.854, "w": 0.58, "h": 0.017, "face": "body_font", "align": "left", "tracking": 0.095, "color": "paper"},
+      {"field": "feature", "x": 0.035, "y": 0.886, "w": 0.676, "h": 0.085, "face": "font", "align": "left", "color": "paper"},
+      {"field": "code", "x": 0.798, "y": 0.894, "w": 0.158, "h": 0.068}
+    ]
+  },
+  "留白画报": {
+    "name": "留白画报", "ink": "#28241C", "accent": "#983326", "paper": "#F2EBDF",
+    "blocks": [
+      {"field": "line", "x": 0.045, "y": 0.042, "w": 0.91, "h": 0.0014, "color": "ink", "behind": true},
+      {"field": "subtitle", "x": 0.045, "y": 0.054, "w": 0.455, "h": 0.014, "face": "body_font", "align": "left", "tracking": 0.095},
+      {"field": "issue", "x": 0.5, "y": 0.054, "w": 0.455, "h": 0.014, "face": "body_font", "align": "right", "tracking": 0.095},
+      {"field": "masthead", "x": 0.04, "y": 0.09, "w": 0.92, "h": 0.1, "align": "center", "behind": true, "stretch": true},
+      {"field": "kicker", "x": 0.055, "y": 0.312, "w": 0.33, "h": 0.016, "face": "body_font", "align": "left", "tracking": 0.095},
+      {"field": "left", "x": 0.05, "y": 0.343, "w": 0.206, "h": 0.088, "face": "accent_font"},
+      {"field": "line", "x": 0.05, "y": 0.45, "w": 0.12, "h": 0.004, "color": "accent", "behind": true},
+      {"field": "feature", "x": 0.034, "y": 0.818, "w": 0.933, "h": 0.088, "face": "accent_font", "align": "center", "color": "accent", "angle": -6},
+      {"field": "footer", "x": 0.1, "y": 0.94, "w": 0.8, "h": 0.013, "face": "body_font", "align": "center", "tracking": 0.07}
+    ]
+  },
+  "霓虹夜刊": {
+    "name": "霓虹夜刊", "ink": "#F4EFFF", "accent": "#CAFF37", "paper": "#19102B",
+    "blocks": [
+      {"field": "masthead", "x": 0.023, "y": 0.029, "w": 0.955, "h": 0.17, "align": "center", "behind": true, "stretch": true, "face": "body_font", "color": "accent"},
+      {"field": "line", "x": 0.036, "y": 0.222, "w": 0.928, "h": 0.003, "color": "accent", "behind": true},
+      {"field": "subtitle", "x": 0.04, "y": 0.24, "w": 0.46, "h": 0.014, "face": "body_font", "align": "left", "tracking": 0.095},
+      {"field": "issue", "x": 0.5, "y": 0.24, "w": 0.46, "h": 0.014, "face": "body_font", "align": "right", "tracking": 0.095},
+      {"field": "right", "x": 0.75, "y": 0.338, "w": 0.21, "h": 0.084, "align": "right", "color": "accent", "face": "body_font"},
+      {"field": "right_note", "x": 0.708, "y": 0.42800000000000005, "w": 0.25, "h": 0.044, "face": "body_font", "align": "right", "tracking": 0.015, "color": "accent"},
+      {"field": "box", "x": 0.037, "y": 0.641, "w": 0.32, "h": 0.032, "color": "accent", "behind": false},
+      {"field": "kicker", "x": 0.053, "y": 0.651, "w": 0.291, "h": 0.012, "face": "body_font", "align": "left", "tracking": 0.095, "color": "paper"},
+      {"field": "feature", "x": 0.04, "y": 0.7, "w": 0.91, "h": 0.16, "face": "font", "align": "center", "stretch": true, "angle": -6},
+      {"field": "line", "x": 0.04, "y": 0.902, "w": 0.92, "h": 0.0014, "color": "accent", "behind": true},
+      {"field": "footer", "x": 0.04, "y": 0.943, "w": 0.65, "h": 0.013, "face": "body_font", "align": "left", "tracking": 0.095, "color": "ink"},
+      {"field": "code", "x": 0.81, "y": 0.918, "w": 0.15, "h": 0.051}
+    ]
+  },
+  "电影银幕": {
+    "name": "电影银幕", "ink": "#FFFFFF", "accent": "#FFBC61", "paper": "#132133",
+    "blocks": [
+      {"field": "box", "x": 0, "y": 0, "w": 1, "h": 0.107, "color": "paper", "behind": false},
+      {"field": "issue", "x": 0.04, "y": 0.046, "w": 0.25, "h": 0.015, "face": "body_font", "align": "left", "tracking": 0.095},
+      {"field": "masthead", "x": 0.33, "y": 0.03, "w": 0.34, "h": 0.045, "align": "center", "behind": false, "stretch": false},
+      {"field": "subtitle", "x": 0.714, "y": 0.046, "w": 0.246, "h": 0.015, "face": "body_font", "align": "right", "tracking": 0.095},
+      {"field": "box", "x": 0, "y": 0.765, "w": 1, "h": 0.235, "color": "paper", "behind": false},
+      {"field": "kicker", "x": 0.12, "y": 0.79, "w": 0.76, "h": 0.014, "face": "body_font", "align": "center", "tracking": 0.35, "color": "accent"},
+      {"field": "feature", "x": 0.045, "y": 0.824, "w": 0.91, "h": 0.09, "face": "font", "align": "center", "stretch": true},
+      {"field": "footer", "x": 0.08, "y": 0.945, "w": 0.84, "h": 0.012, "face": "body_font", "align": "center", "tracking": 0.095}
+    ]
+  },
+  "玫瑰手札": {
+    "name": "玫瑰手札", "ink": "#4F1B29", "accent": "#B61652", "paper": "#F7D6DF",
+    "blocks": [
+      {"field": "masthead", "x": 0.032, "y": 0.054, "w": 0.936, "h": 0.139, "align": "center", "behind": true, "stretch": true, "color": "accent"},
+      {"field": "subtitle", "x": 0.2, "y": 0.019, "w": 0.6, "h": 0.013, "face": "body_font", "align": "center", "tracking": 0.095},
+      {"field": "issue", "x": 0.664, "y": 0.211, "w": 0.296, "h": 0.014, "face": "body_font", "align": "right", "tracking": 0.095},
+      {"field": "left", "x": 0.048, "y": 0.362, "w": 0.206, "h": 0.084, "align": "left", "color": "ink", "face": "accent_font"},
+      {"field": "left_note", "x": 0.048, "y": 0.452, "w": 0.206, "h": 0.044, "face": "body_font", "align": "left", "tracking": 0.015, "color": "ink"},
+      {"field": "right", "x": 0.75, "y": 0.55, "w": 0.21, "h": 0.084, "align": "right", "color": "ink"},
+      {"field": "right_note", "x": 0.75, "y": 0.64, "w": 0.21, "h": 0.044, "face": "body_font", "align": "right", "tracking": 0.015, "color": "ink"},
+      {"field": "feature", "x": 0.04, "y": 0.717, "w": 0.92, "h": 0.162, "face": "accent_font", "align": "center", "color": "accent", "angle": -6, "stretch": true},
+      {"field": "footer", "x": 0.04, "y": 0.943, "w": 0.65, "h": 0.013, "face": "body_font", "align": "left", "tracking": 0.07, "color": "ink"},
+      {"field": "code", "x": 0.81, "y": 0.918, "w": 0.15, "h": 0.051}
+    ]
+  },
+  "独立设计": {
+    "name": "独立设计", "ink": "#171616", "accent": "#F55729", "paper": "#F9F8F3",
+    "blocks": [
+      {"field": "box", "x": 0.038, "y": 0.035, "w": 0.052, "h": 0.052, "color": "accent", "behind": false},
+      {"field": "masthead", "x": 0.112, "y": 0.039, "w": 0.635, "h": 0.046, "stretch": true},
+      {"field": "issue", "x": 0.772, "y": 0.057, "w": 0.19, "h": 0.014, "face": "body_font", "align": "right", "tracking": 0.095},
+      {"field": "line", "x": 0.038, "y": 0.11, "w": 0.924, "h": 0.0014, "color": "ink", "behind": true},
+      {"field": "subtitle", "x": 0.04, "y": 0.13, "w": 0.31, "h": 0.013, "face": "body_font", "align": "left", "tracking": 0.095},
+      {"field": "literal", "x": 0.034, "y": 0.186, "w": 0.188, "h": 0.092, "text": "08", "face": "body_font", "color": "accent", "stretch": true},
+      {"field": "right", "x": 0.738, "y": 0.467, "w": 0.22, "h": 0.084, "align": "right", "color": "ink"},
+      {"field": "right_note", "x": 0.738, "y": 0.557, "w": 0.22, "h": 0.044, "face": "body_font", "align": "right", "tracking": 0.015, "color": "ink"},
+      {"field": "box", "x": 0.032, "y": 0.774, "w": 0.934, "h": 0.188, "color": "accent", "behind": false},
+      {"field": "feature", "x": 0.055, "y": 0.798, "w": 0.89, "h": 0.089, "face": "body_font", "align": "center", "stretch": true, "color": "ink"},
+      {"field": "footer", "x": 0.06, "y": 0.918, "w": 0.52, "h": 0.014, "face": "body_font", "align": "left", "tracking": 0.095},
+      {"field": "code", "x": 0.796, "y": 0.9, "w": 0.139, "h": 0.042}
+    ]
+  },
+  "单色副刊": {
+    "name": "单色副刊", "ink": "#121212", "accent": "#625D58", "paper": "#F1EFEB",
+    "blocks": [
+      {"field": "masthead", "x": 0.035, "y": 0.036, "w": 0.93, "h": 0.159, "align": "center", "behind": true, "stretch": true},
+      {"field": "line", "x": 0.039, "y": 0.21, "w": 0.922, "h": 0.0014, "color": "ink", "behind": true},
+      {"field": "issue", "x": 0.041, "y": 0.222, "w": 0.23, "h": 0.013, "face": "body_font", "align": "left", "tracking": 0.095},
+      {"field": "subtitle", "x": 0.54, "y": 0.222, "w": 0.42, "h": 0.013, "face": "body_font", "align": "right", "tracking": 0.095},
+      {"field": "left", "x": 0.045, "y": 0.483, "w": 0.206, "h": 0.102},
+      {"field": "right", "x": 0.715, "y": 0.638, "w": 0.24, "h": 0.102, "align": "right", "face": "accent_font"},
+      {"field": "box", "x": 0, "y": 0.86, "w": 1, "h": 0.14, "color": "ink", "behind": false},
+      {"field": "feature", "x": 0.04, "y": 0.878, "w": 0.57, "h": 0.074, "face": "accent_font", "align": "left", "color": "paper"},
+      {"field": "footer", "x": 0.045, "y": 0.963, "w": 0.67, "h": 0.011, "face": "body_font", "align": "left", "tracking": 0.095, "color": "paper"},
+      {"field": "code", "x": 0.808, "y": 0.906, "w": 0.15, "h": 0.056}
+    ]
+  },
+  "紫罗兰": {
+    "name": "紫罗兰", "ink": "#331C58", "accent": "#7E38AE", "paper": "#ECE4F7",
+    "blocks": [
+      {"field": "masthead", "x": 0.035, "y": 0.04, "w": 0.23, "h": 0.59, "stretch": true, "angle": -90, "color": "accent", "behind": true},
+      {"field": "issue", "x": 0.58, "y": 0.044, "w": 0.38, "h": 0.015, "face": "body_font", "align": "right", "tracking": 0.095},
+      {"field": "subtitle", "x": 0.6, "y": 0.075, "w": 0.36, "h": 0.015, "face": "body_font", "align": "right", "tracking": 0.095},
+      {"field": "right", "x": 0.75, "y": 0.295, "w": 0.21, "h": 0.084, "align": "right", "color": "ink"},
+      {"field": "right_note", "x": 0.75, "y": 0.385, "w": 0.21, "h": 0.044, "face": "body_font", "align": "right", "tracking": 0.015, "color": "ink"},
+      {"field": "feature", "x": 0.037, "y": 0.749, "w": 0.925, "h": 0.125, "face": "accent_font", "align": "center", "angle": -7, "color": "accent", "stretch": true},
+      {"field": "footer", "x": 0.04, "y": 0.943, "w": 0.65, "h": 0.013, "face": "body_font", "align": "left", "tracking": 0.095, "color": "ink"},
+      {"field": "code", "x": 0.81, "y": 0.918, "w": 0.15, "h": 0.051}
+    ]
+  },
+  "现代主义": {
+    "name": "现代主义", "ink": "#181A1D", "accent": "#EA2430", "paper": "#FFF2D7",
+    "blocks": [
+      {"field": "box", "x": 0.036, "y": 0.032, "w": 0.922, "h": 0.008, "color": "accent", "behind": false},
+      {"field": "masthead", "x": 0.039, "y": 0.059, "w": 0.923, "h": 0.125, "align": "center", "behind": true, "stretch": true, "face": "body_font"},
+      {"field": "subtitle", "x": 0.043, "y": 0.199, "w": 0.4575, "h": 0.014, "face": "body_font", "align": "left", "tracking": 0.095},
+      {"field": "issue", "x": 0.5005000000000001, "y": 0.199, "w": 0.4575, "h": 0.014, "face": "body_font", "align": "right", "tracking": 0.095},
+      {"field": "box", "x": 0.038, "y": 0.297, "w": 0.059, "h": 0.006, "color": "accent", "behind": false},
+      {"field": "left", "x": 0.038, "y": 0.32, "w": 0.206, "h": 0.084, "align": "left", "color": "ink", "face": "body_font"},
+      {"field": "left_note", "x": 0.038, "y": 0.41, "w": 0.206, "h": 0.044, "face": "body_font", "align": "left", "tracking": 0.015, "color": "ink"},
+      {"field": "right", "x": 0.75, "y": 0.47, "w": 0.21, "h": 0.084, "align": "right", "color": "accent", "face": "body_font"},
+      {"field": "right_note", "x": 0.75, "y": 0.5599999999999999, "w": 0.21, "h": 0.044, "face": "body_font", "align": "right", "tracking": 0.015, "color": "accent"},
+      {"field": "kicker", "x": 0.04, "y": 0.77, "w": 0.3, "h": 0.022, "face": "body_font", "align": "left", "tracking": 0.095},
+      {"field": "feature", "x": 0.034, "y": 0.809, "w": 0.932, "h": 0.102, "face": "font", "align": "center", "color": "accent", "stretch": true},
+      {"field": "line", "x": 0.04, "y": 0.935, "w": 0.92, "h": 0.0014, "color": "ink", "behind": true},
+      {"field": "footer", "x": 0.06, "y": 0.955, "w": 0.88, "h": 0.012, "face": "body_font", "align": "center", "tracking": 0.07}
+    ]
+  }
+}

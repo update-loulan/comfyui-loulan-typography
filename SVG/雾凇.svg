@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 210">
+  <title>雾凇</title>
+  <defs>
+    <linearGradient id="ice" x1="0" y1="0" x2=".2" y2="1">
+      <stop offset="0" stop-color="#EEFEFF"/>
+      <stop offset=".32" stop-color="#B2E8FF"/>
+      <stop offset=".56" stop-color="#76B9F8"/>
+      <stop offset=".565" stop-color="#3C66BE"/>
+      <stop offset="1" stop-color="#AEEFFF"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#48DDFF"/>
+    </linearGradient>
+    <filter id="glow" x="-25%" y="-50%" width="150%" height="200%">
+      <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#027CFF" flood-opacity=".85"/>
+    </filter>
+  </defs>
+  <g font-size="100" font-weight="900" text-anchor="middle" filter="url(#glow)">
+    <text x="270" y="140" fill="url(#ice)" stroke="url(#edge)" stroke-width="1.25">FROST</text>
+  </g>
+</svg>

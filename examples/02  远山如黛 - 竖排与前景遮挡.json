@@ -1,0 +1,262 @@
+{
+  "id": "5a205c74-ea63-448a-a09b-5c5ec75844e9",
+  "revision": 0,
+  "last_node_id": 3,
+  "last_link_id": 3,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "LoulanArtPaper",
+      "pos": [
+        50,
+        100
+      ],
+      "size": [
+        310,
+        305
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoulanArtPaper"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "海报底图",
+          "type": "IMAGE",
+          "links": [
+            1
+          ]
+        },
+        {
+          "name": "前景遮罩",
+          "type": "MASK",
+          "links": [
+            2
+          ]
+        }
+      ],
+      "title": "01   /   山水底图",
+      "widgets_values": [
+        "纸上朱砂",
+        864,
+        1152,
+        22,
+        0.51,
+        0.32,
+        0.31,
+        0.14,
+        3
+      ],
+      "widgets_values_named": {
+        "paper": "纸上朱砂",
+        "width": 864,
+        "height": 1152,
+        "seed": 22,
+        "horizon": 0.51,
+        "sun_x": 0.32,
+        "sun_y": 0.31,
+        "sun_size": 0.14,
+        "grain": 3
+      },
+      "color": "#253d43",
+      "bgcolor": "#212830"
+    },
+    {
+      "id": 2,
+      "type": "LoulanArtText",
+      "pos": [
+        440,
+        100
+      ],
+      "size": [
+        380,
+        840
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoulanArtText"
+      },
+      "inputs": [
+        {
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 1
+        },
+        {
+          "name": "protect",
+          "shape": 7,
+          "type": "MASK",
+          "link": 2
+        },
+        {
+          "name": "custom",
+          "shape": 7,
+          "type": "LOULAN_TEXT_STYLE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "合成图",
+          "type": "IMAGE",
+          "links": [
+            3
+          ]
+        },
+        {
+          "name": "透明字层 RGBA",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "含特效遮罩",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "纯字形遮罩",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "排版信息 JSON",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "02   /   竖排 · 前景遮住笔画",
+      "widgets_values": [
+        "远山如黛",
+        "纯黑",
+        "内置 · 思源宋体 CN SemiBold",
+        "右上",
+        161,
+        "竖排",
+        "整段",
+        1280,
+        720,
+        "#162131",
+        42,
+        1,
+        "居中",
+        false,
+        0.12,
+        0.16,
+        0,
+        0.5,
+        0.5,
+        0.08,
+        0.12,
+        0.18,
+        0.08,
+        ""
+      ],
+      "widgets_values_named": {
+        "text": "远山如黛",
+        "style": "纯黑",
+        "font": "内置 · 思源宋体 CN SemiBold",
+        "position": "右上",
+        "size": 161,
+        "direction": "竖排",
+        "mode": "整段",
+        "width": 1280,
+        "height": 720,
+        "background": "#162131",
+        "seed": 42,
+        "opacity": 1,
+        "align": "居中",
+        "wrap": false,
+        "tracking": 0.12,
+        "leading": 0.16,
+        "rotation": 0,
+        "x": 0.5,
+        "y": 0.5,
+        "left": 0.08,
+        "top": 0.12,
+        "right": 0.18,
+        "bottom": 0.08,
+        "custom_preset": ""
+      },
+      "color": "#46382a",
+      "bgcolor": "#252528"
+    },
+    {
+      "id": 3,
+      "type": "PreviewImage",
+      "pos": [
+        910,
+        100
+      ],
+      "size": [
+        560,
+        785
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "03   /   水墨竖幅"
+    }
+  ],
+  "links": [
+    [
+      3,
+      2,
+      0,
+      3,
+      0,
+      "IMAGE"
+    ],
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "IMAGE"
+    ],
+    [
+      2,
+      1,
+      1,
+      2,
+      1,
+      "MASK"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.8426966292134831,
+      "offset": [
+        100,
+        150
+      ]
+    },
+    "frontendVersion": "1.61.17"
+  },
+  "version": 0.4
+}

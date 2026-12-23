@@ -1,0 +1,565 @@
+{
+  "id": "52468b4e-ef84-46fe-8ee0-a78b5153476d",
+  "revision": 0,
+  "last_node_id": 7,
+  "last_link_id": 7,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "LoulanArtPaper",
+      "pos": [
+        50,
+        100
+      ],
+      "size": [
+        310,
+        305
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoulanArtPaper"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "海报底图",
+          "type": "IMAGE",
+          "links": [
+            1,
+            3
+          ]
+        },
+        {
+          "name": "前景遮罩",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "title": "01   /   山水底图",
+      "widgets_values": [
+        "星夜远山",
+        1280,
+        720,
+        1,
+        0.6,
+        0.78,
+        0.35,
+        0.12,
+        3
+      ],
+      "widgets_values_named": {
+        "paper": "星夜远山",
+        "width": 1280,
+        "height": 720,
+        "seed": 1,
+        "horizon": 0.6,
+        "sun_x": 0.78,
+        "sun_y": 0.35,
+        "sun_size": 0.12,
+        "grain": 3
+      },
+      "color": "#253d43",
+      "bgcolor": "#212830"
+    },
+    {
+      "id": 2,
+      "type": "LoulanArtPalette",
+      "pos": [
+        440,
+        100
+      ],
+      "size": [
+        326,
+        514
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoulanArtPalette"
+      },
+      "inputs": [
+        {
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "文字样式",
+          "type": "LOULAN_TEXT_STYLE",
+          "links": [
+            4
+          ]
+        },
+        {
+          "name": "色卡",
+          "type": "IMAGE",
+          "links": [
+            5
+          ]
+        },
+        {
+          "name": "主色",
+          "type": "STRING",
+          "links": [
+            2
+          ]
+        },
+        {
+          "name": "辅助色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "填充色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "描边色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "阴影色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "平均明度",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "平均饱和度",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "颜色报告 JSON",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "02   /   提取首图颜色",
+      "widgets_values": [
+        6,
+        "图像取色",
+        "",
+        "",
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "widgets_values_named": {
+        "count": 6,
+        "source": "图像取色",
+        "colors": "",
+        "library": "",
+        "main": 0,
+        "secondary": 0,
+        "ink": 0,
+        "edge": 0,
+        "shade": 0
+      },
+      "color": "#253d43",
+      "bgcolor": "#212830"
+    },
+    {
+      "id": 3,
+      "type": "LoulanArtHarmony",
+      "pos": [
+        835,
+        100
+      ],
+      "size": [
+        326,
+        364
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoulanArtHarmony"
+      },
+      "inputs": [
+        {
+          "name": "base",
+          "type": "STRING",
+          "widget": {
+            "name": "base"
+          },
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "文字样式",
+          "type": "LOULAN_TEXT_STYLE",
+          "links": null
+        },
+        {
+          "name": "配色轮",
+          "type": "IMAGE",
+          "links": [
+            6
+          ]
+        },
+        {
+          "name": "互补色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "类似色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "三等分色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "分裂互补色",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "单色调",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "基色 HEX",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "终色 HEX",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "配色报告 JSON",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "03   /   从主色推导配色",
+      "widgets_values": [
+        "#FF7459",
+        "互补色",
+        "#59E4FF",
+        ""
+      ],
+      "widgets_values_named": {
+        "base": "#FF7459",
+        "scheme": "互补色",
+        "second": "#59E4FF",
+        "library": ""
+      },
+      "color": "#253d43",
+      "bgcolor": "#212830"
+    },
+    {
+      "id": 4,
+      "type": "LoulanArtText",
+      "pos": [
+        1220,
+        100
+      ],
+      "size": [
+        380,
+        840
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoulanArtText"
+      },
+      "inputs": [
+        {
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 3
+        },
+        {
+          "name": "protect",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        },
+        {
+          "name": "custom",
+          "shape": 7,
+          "type": "LOULAN_TEXT_STYLE",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "合成图",
+          "type": "IMAGE",
+          "links": [
+            7
+          ]
+        },
+        {
+          "name": "透明字层 RGBA",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "含特效遮罩",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "纯字形遮罩",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "排版信息 JSON",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "04   /   自动留白 · 可换接配色轮样式",
+      "widgets_values": [
+        "长夜未央",
+        "鎏金夜宴",
+        "内置 · 思源宋体 CN SemiBold",
+        "自动留白",
+        108,
+        "横排",
+        "整段",
+        1280,
+        720,
+        "#162131",
+        42,
+        1,
+        "居中",
+        false,
+        0.08,
+        0.16,
+        0,
+        0.5,
+        0.5,
+        0.08,
+        0.18,
+        0.35,
+        0.38,
+        ""
+      ],
+      "widgets_values_named": {
+        "text": "长夜未央",
+        "style": "鎏金夜宴",
+        "font": "内置 · 思源宋体 CN SemiBold",
+        "position": "自动留白",
+        "size": 108,
+        "direction": "横排",
+        "mode": "整段",
+        "width": 1280,
+        "height": 720,
+        "background": "#162131",
+        "seed": 42,
+        "opacity": 1,
+        "align": "居中",
+        "wrap": false,
+        "tracking": 0.08,
+        "leading": 0.16,
+        "rotation": 0,
+        "x": 0.5,
+        "y": 0.5,
+        "left": 0.08,
+        "top": 0.18,
+        "right": 0.35,
+        "bottom": 0.38,
+        "custom_preset": ""
+      },
+      "color": "#46382a",
+      "bgcolor": "#252528"
+    },
+    {
+      "id": 5,
+      "type": "PreviewImage",
+      "pos": [
+        440,
+        625
+      ],
+      "size": [
+        332,
+        225
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "主色分布"
+    },
+    {
+      "id": 6,
+      "type": "PreviewImage",
+      "pos": [
+        835,
+        625
+      ],
+      "size": [
+        332,
+        225
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 6
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "衍生配色"
+    },
+    {
+      "id": 7,
+      "type": "PreviewImage",
+      "pos": [
+        1680,
+        100
+      ],
+      "size": [
+        560,
+        385
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "05   /   智能排版"
+    }
+  ],
+  "links": [
+    [
+      2,
+      2,
+      2,
+      3,
+      0,
+      "STRING"
+    ],
+    [
+      5,
+      2,
+      1,
+      5,
+      0,
+      "IMAGE"
+    ],
+    [
+      6,
+      3,
+      1,
+      6,
+      0,
+      "IMAGE"
+    ],
+    [
+      7,
+      4,
+      0,
+      7,
+      0,
+      "IMAGE"
+    ],
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "IMAGE"
+    ],
+    [
+      3,
+      1,
+      0,
+      4,
+      0,
+      "IMAGE"
+    ],
+    [
+      4,
+      2,
+      0,
+      4,
+      2,
+      "LOULAN_TEXT_STYLE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.5535714285714286,
+      "offset": [
+        100,
+        150
+      ]
+    },
+    "frontendVersion": "1.61.17"
+  },
+  "version": 0.4
+}
