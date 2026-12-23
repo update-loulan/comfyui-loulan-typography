@@ -113,4 +113,3 @@ git clone https://github.com/update-loulan/comfyui-loulan-typography.git loulan-
 
 - [详细使用手册](GUIDE.md) · [字体与许可](fonts/README.md) · [SVG 模板编写](SVG/README.md) · [工作流目录](examples)
 - 使用 ComfyUI V3 节点接口。在 Windows、ComfyUI 0.50.0、前端 1.62.3 环境中，9 个示例均已在空输入目录下加载并运行通过。
-- 项目参考了 [PIP Artistic Words](https://github.com/chenpipi0807/PIP_ArtisticWords)。楼兰使用独立的节点 ID 和渲染实现，已有 PIP 工作流请保留原插件或手动换接节点。

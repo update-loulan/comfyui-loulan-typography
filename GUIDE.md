@@ -2,7 +2,7 @@
 
 [返回项目首页](README.md)　/　ComfyUI Loulan Typography v1.1.1
 
-在 ComfyUI 里制作杂志封面、排中文与英文标题、管理文字样式和色卡、批量导出透明字层。八个节点均可在 CPU 上离线运行，无须下载模型。项目参考了 [PIP Artistic Words](https://github.com/chenpipi0807/PIP_ArtisticWords)，使用独立的节点 ID 和渲染实现。原插件的工作流需保留原插件，或手动换接楼兰节点。
+在 ComfyUI 里制作杂志封面、排中文与英文标题、管理文字样式和色卡、批量导出透明字层。八个节点均可在 CPU 上离线运行，无须下载模型。
 
 ![在封面工作室里调整模特位置与字体](docs/covers/studio.webp)
 
