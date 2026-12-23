@@ -19,7 +19,9 @@
       "order": 0,
       "mode": 0,
       "properties": {
-        "Node name for S&R": "LoulanArtPaper"
+        "Node name for S&R": "LoulanArtPaper",
+        "cnr_id": "loulan-artistic-words",
+        "ver": "1.1.1"
       },
       "inputs": [],
       "outputs": [
@@ -78,7 +80,9 @@
       "order": 1,
       "mode": 0,
       "properties": {
-        "Node name for S&R": "LoulanArtPalette"
+        "Node name for S&R": "LoulanArtPalette",
+        "cnr_id": "loulan-artistic-words",
+        "ver": "1.1.1"
       },
       "inputs": [
         {
@@ -187,7 +191,9 @@
       "order": 4,
       "mode": 0,
       "properties": {
-        "Node name for S&R": "LoulanArtHarmony"
+        "Node name for S&R": "LoulanArtHarmony",
+        "cnr_id": "loulan-artistic-words",
+        "ver": "1.1.1"
       },
       "inputs": [
         {
@@ -284,7 +290,9 @@
       "order": 2,
       "mode": 0,
       "properties": {
-        "Node name for S&R": "LoulanArtText"
+        "Node name for S&R": "LoulanArtText",
+        "cnr_id": "loulan-artistic-words",
+        "ver": "1.1.1"
       },
       "inputs": [
         {

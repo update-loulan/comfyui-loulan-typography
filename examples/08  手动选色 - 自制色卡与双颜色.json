@@ -19,7 +19,9 @@
       "order": 0,
       "mode": 0,
       "properties": {
-        "Node name for S&R": "LoulanArtPalette"
+        "Node name for S&R": "LoulanArtPalette",
+        "cnr_id": "loulan-artistic-words",
+        "ver": "1.1.1"
       },
       "inputs": [
         {
@@ -124,7 +126,9 @@
       "order": 1,
       "mode": 0,
       "properties": {
-        "Node name for S&R": "LoulanArtHarmony"
+        "Node name for S&R": "LoulanArtHarmony",
+        "cnr_id": "loulan-artistic-words",
+        "ver": "1.1.1"
       },
       "inputs": [],
       "outputs": [

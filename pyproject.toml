@@ -1,12 +1,16 @@
 [project]
 name = "loulan-artistic-words"
 version = "1.1.1"
-description = "Interactive type, editable magazine covers, color palettes and SVG styles for ComfyUI"
+description = "楼兰艺术字 · 中英文排版、杂志封面、透明字层、色卡与配色轮。8 个离线节点，含 9 个工作流和 12 套封面版式。Offline typography, editable magazine covers, SVG styles and color palettes for ComfyUI."
+readme = "README.md"
 requires-python = ">=3.11"
 dependencies = ["numpy>=1.25", "Pillow>=10.1", "scipy>=1.10"]
 
 [project.urls]
 Repository = "https://github.com/update-loulan/comfyui-loulan-typography"
+Documentation = "https://github.com/update-loulan/comfyui-loulan-typography/blob/main/GUIDE.md"
+"Bug Tracker" = "https://github.com/update-loulan/comfyui-loulan-typography/issues"
 
 [tool.comfy]
+PublisherId = "update-loulan"
 DisplayName = "comfyui楼兰艺术字 · ComfyUI Loulan Typography"

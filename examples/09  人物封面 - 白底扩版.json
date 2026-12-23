@@ -60,7 +60,9 @@
       "order": 1,
       "mode": 0,
       "properties": {
-        "Node name for S&R": "LoulanArtCover"
+        "Node name for S&R": "LoulanArtCover",
+        "cnr_id": "loulan-artistic-words",
+        "ver": "1.1.1"
       },
       "inputs": [
         {

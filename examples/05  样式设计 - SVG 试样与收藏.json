@@ -19,7 +19,9 @@
       "order": 0,
       "mode": 0,
       "properties": {
-        "Node name for S&R": "LoulanArtStyle"
+        "Node name for S&R": "LoulanArtStyle",
+        "cnr_id": "loulan-artistic-words",
+        "ver": "1.1.1"
       },
       "inputs": [
         {
@@ -126,7 +128,9 @@
       "order": 1,
       "mode": 0,
       "properties": {
-        "Node name for S&R": "LoulanArtSVG"
+        "Node name for S&R": "LoulanArtSVG",
+        "cnr_id": "loulan-artistic-words",
+        "ver": "1.1.1"
       },
       "inputs": [
         {
@@ -232,7 +236,9 @@
       "order": 3,
       "mode": 0,
       "properties": {
-        "Node name for S&R": "LoulanArtText"
+        "Node name for S&R": "LoulanArtText",
+        "cnr_id": "loulan-artistic-words",
+        "ver": "1.1.1"
       },
       "inputs": [
         {

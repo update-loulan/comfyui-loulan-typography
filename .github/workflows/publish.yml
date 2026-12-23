@@ -1,0 +1,58 @@
+name: Publish to Comfy Registry
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: comfy-registry
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PYTHONUTF8: '1'
+      COMFY_CLI_NO_TRACKING: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Validate and pack with Comfy CLI
+        run: |
+          # Keep Chinese workflow names readable by the CLI's git ls-files parser.
+          git config --local core.quotePath false
+          python -m pip install --disable-pip-version-check comfy-cli==1.28.0
+          comfy node validate
+          comfy node pack
+
+      - name: Check packaged files, including Chinese names and font license
+        run: |
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+          from zipfile import ZipFile
+
+          tracked = subprocess.check_output(["git", "ls-files", "-z"]).decode("utf-8").split("\0")
+          required = {p for p in tracked if p and not p.startswith((".", "tests/"))}
+          with ZipFile("node.zip") as package:
+              assert package.testzip() is None
+              assert set(package.namelist()) == required, set(package.namelist()) ^ required
+              assert all(package.read(p) == Path(p).read_bytes() for p in required)
+              assert "fonts/SourceHanSerif-LICENSE.txt" in required
+              assert "fonts/SourceHanSerifCN-SemiBold.otf" in required
+              assert any(p.startswith("examples/") and p.endswith(".json") for p in required)
+              assert any(p.startswith("SVG/") and p.endswith(".svg") for p in required)
+              print(f"Verified {len(required)} files.")
+          PY
+
+      - name: Publish the verified project
+        env:
+          REGISTRY_ACCESS_TOKEN: ${{ secrets.REGISTRY_ACCESS_TOKEN }}
+        run: |
+          test -n "$REGISTRY_ACCESS_TOKEN" || { echo "::error::Missing Registry publishing key"; exit 1; }
+          comfy node publish --token "$REGISTRY_ACCESS_TOKEN"

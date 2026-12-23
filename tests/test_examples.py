@@ -4,6 +4,7 @@ import importlib.util
 import json
 from pathlib import Path
 import sys
+import tomllib
 import unittest
 
 
@@ -21,6 +22,7 @@ TEXT_NODES = {"LoulanArtText", "LoulanArtGallery", "LoulanArtSVG", "LoulanArtCov
 
 class ExampleTests(unittest.TestCase):
     def test_portable_defaults(self):
+        project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]
         self.assertEqual([p.name[:2] for p in EXAMPLES], [f"{i:02}" for i in range(1, 10)])
         for path in EXAMPLES:
             with self.subTest(example=path.name):
@@ -32,6 +34,9 @@ class ExampleTests(unittest.TestCase):
                 if path.name.startswith("09"):
                     self.assertTrue({"EmptyImage", "LoulanArtCover"} <= types)
                 for node in graph["nodes"]:
+                    if node["type"].startswith("LoulanArt"):
+                        self.assertEqual(node["properties"]["cnr_id"], project["name"])
+                        self.assertEqual(node["properties"]["ver"], project["version"])
                     values = node.get("widgets_values_named", {})
                     self.assertEqual(node.get("widgets_values", []), list(values.values()), node["type"])
                     if node["type"] in TEXT_NODES:

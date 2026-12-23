@@ -19,7 +19,9 @@
       "order": 0,
       "mode": 0,
       "properties": {
-        "Node name for S&R": "LoulanArtGallery"
+        "Node name for S&R": "LoulanArtGallery",
+        "cnr_id": "loulan-artistic-words",
+        "ver": "1.1.1"
       },
       "inputs": [
         {
