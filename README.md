@@ -15,7 +15,7 @@
 
 ## 第一次使用
 
-1. 解压[插件安装包](https://github.com/update-loulan/comfyui-loulan-typography/releases/download/v1.1.1/loulan-artistic-words-1.1.1.zip)到 `ComfyUI/custom_nodes/`，确认目录结构为 `custom_nodes/loulan-artistic-words/__init__.py`。
+1. 在 ComfyUI Manager 中搜索 [`loulan-artistic-words`](https://registry.comfy.org/nodes/loulan-artistic-words)，核对发布者 `@update-loulan` 后安装。若暂时搜不到，可将[插件安装包](https://github.com/update-loulan/comfyui-loulan-typography/releases/download/v1.1.1/loulan-artistic-words-1.1.1.zip)解压到 `ComfyUI/custom_nodes/`。两种方式任选一种。
 2. 重启 ComfyUI，刷新浏览器。双击画布搜索「楼兰艺术字」，或把插件 [examples](examples) 目录中的 JSON 拖到画布上。
 3. 试试 **01 风起楼兰**。点「运行」看成片，在主标题节点打开「排版台」，改文案，把文字拖到想要的位置，点「应用到节点」后再运行。
 

@@ -8,6 +8,8 @@
 
 ## 安装与升级
 
+使用 ComfyUI Manager 时，搜索 [`loulan-artistic-words`](https://registry.comfy.org/nodes/loulan-artistic-words) 并确认发布者是 `@update-loulan`。装好后直接从第 2 步开始。若列表里暂未显示该节点，可按下面的步骤手动安装。
+
 1. 将解压得到的 `loulan-artistic-words` 放入 `ComfyUI/custom_nodes/`，确保 `__init__.py` 位于插件目录第一层。升级前保留个人的 `fonts/`、`SVG/` 和 `config/` 内容。同一个插件只安装一份。
 2. 重启 ComfyUI 并刷新前端。双击画布，搜索「楼兰艺术字」。将 [examples](examples) 下的 JSON 拖入 ComfyUI 即可打开示例。
 3. **九个公开示例均可直接运行。** 新节点和示例默认使用随包附带的思源宋体 CN SemiBold。可以随时换成本机其他字体。自选字体缺字时，程序仅用内置思源宋体补缺字。详情见 [字体说明](fonts/README.md) 和 [随附的 SIL Open Font License 1.1](fonts/SourceHanSerif-LICENSE.txt)。
