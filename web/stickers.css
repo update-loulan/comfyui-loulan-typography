@@ -1,0 +1,95 @@
+dialog.ls-picker {
+  --gold: #fac578;
+  --faint: #aab1be;
+  --line: #363b45;
+  color-scheme: dark;
+  color: #f3f4f7;
+  background: #191c22;
+  font: 14px/1.5 "Segoe UI", "Microsoft YaHei", sans-serif;
+  width: min(696px, 94vw);
+  max-height: 93vh;
+  overflow: auto;
+  padding: 0;
+  margin: auto;
+  border: 1px solid #474e5b;
+  border-radius: 16px;
+  box-shadow: 0 24px 108px #000b;
+}
+.ls-picker::backdrop { background: #05070bb3; backdrop-filter: blur(5px); }
+.ls-picker * { box-sizing: border-box; }
+.ls-picker [hidden] { display: none !important; }
+.ls-picker :is(header, footer, .ls-tabs, .ls-groups, .ls-samples) { display: flex; align-items: center; gap: 10px; }
+.ls-picker header { padding: 16px 22px; border-bottom: 1px solid var(--line); }
+.ls-picker header strong { font-size: 17px; letter-spacing: .055em; }
+.ls-picker header small { font-size: 10px; font-weight: 650; letter-spacing: .17em; color: var(--gold); }
+.ls-picker button {
+  font: inherit;
+  color: inherit;
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 7px;
+  padding: 5px 9px;
+  transition: background .12s, border-color .12s;
+}
+.ls-picker button:hover { background: #343841; }
+.ls-picker :focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
+.ls-picker .ls-close { margin-left: auto; line-height: 1; font-size: 22px; color: var(--faint); }
+.ls-picker .ls-body { display: grid; grid-template-columns: minmax(0, 1fr) 224px; gap: 24px; padding: 22px; }
+.ls-picker .ls-tools { min-width: 0; }
+.ls-picker .ls-tabs { background: #101216; padding: 4px; gap: 4px; border-radius: 10px; margin-bottom: 16px; }
+.ls-picker .ls-tabs button { flex: 1; color: var(--faint); }
+.ls-picker .ls-tabs [aria-pressed=true] { color: var(--gold); background: #303139; box-shadow: 0 1px 3px #0004; font-weight: 600; }
+.ls-picker :is(.ls-input, .ls-source) {
+  width: 100%;
+  font: inherit;
+  background: #242830;
+  border: 1px solid #3a404b;
+  border-radius: 8px;
+  padding: 8px 11px;
+  color: inherit;
+}
+.ls-picker .ls-input { font-size: 18px; height: 42px; }
+.ls-picker .ls-input::placeholder { font-size: 14px; }
+.ls-picker .ls-groups { justify-content: space-between; gap: 3px; margin: 13px 0 8px; }
+.ls-picker .ls-groups button { font-size: 13px; padding: 5px 9px; color: var(--faint); }
+.ls-picker .ls-groups [aria-pressed=true] { color: var(--gold); background: #3d3226; }
+.ls-picker .ls-grid { display: grid; grid-template-columns: repeat(8, minmax(0,1fr)); gap: 5px; }
+.ls-picker .ls-grid button { padding: 0; aspect-ratio: 1; font: 23px/1 "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
+.ls-picker .ls-grid button[aria-pressed=true] { background: #413729; border-color: var(--gold); }
+.ls-picker .ls-import { color: var(--gold); background: #252932; width: 100%; padding: 11px; border: 1px dashed #616875; }
+.ls-picker .ls-import:hover { background: #303441; border-color: var(--gold); }
+.ls-picker small { display: block; color: var(--faint); font-size: 12px; }
+.ls-picker .ls-source { margin: 12px 0; height: 106px; display: block; resize: vertical; font: 13px/1.45 Consolas, monospace; }
+.ls-picker .ls-samples { color: var(--faint); font-size: 12px; gap: 8px; }
+.ls-picker .ls-samples button { padding: 6px; background: #262a32; }
+.ls-picker .ls-samples button:hover { border-color: var(--gold); }
+.ls-picker .ls-samples img { display: block; width: 24px; height: 24px; }
+.ls-picker .ls-tint { display: flex; align-items: center; gap: 5px; margin-left: auto; cursor: pointer; }
+.ls-picker .ls-tint input { accent-color: var(--gold); margin: 0; }
+.ls-picker .ls-color { width: 32px; height: 26px; padding: 1px 2px; border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
+.ls-picker .ls-view { border-radius: 11px; background: #111318; padding: 12px; text-align: center; min-width: 0; }
+.ls-picker .ls-mat {
+  display: grid; place-items: center; width: 100%; aspect-ratio: 1;
+  border-radius: 7px;
+  background: repeating-conic-gradient(#2d323b 0 25%, #272b32 0 50%) 0 0/20px 20px;
+}
+.ls-picker .ls-mat img { width: 70%; height: 70%; object-fit: contain; min-width: 0; min-height: 0; }
+.ls-picker .ls-view strong { display: block; font-weight: 500; margin: 15px 0 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ls-picker footer { border-top: 1px solid var(--line); padding: 15px 22px; justify-content: space-between; }
+.ls-picker output { color: var(--faint); font-size: 12px; overflow-wrap: anywhere; }
+.ls-picker output[data-error] { color: #ffab9a; }
+.ls-picker .ls-apply { color: #261d13; background: var(--gold); font-weight: 650; padding: 8px 15px; white-space: nowrap; }
+.ls-picker .ls-apply:hover { background: #ffdb9d; }
+.ls-picker .ls-apply:disabled { opacity: .45; cursor: default; }
+@media (max-width: 650px) {
+  .ls-picker .ls-body { grid-template-columns: 1fr; gap: 14px; padding: 14px; }
+  .ls-picker .ls-view { display: grid; grid-template-columns: 80px minmax(0,1fr); column-gap: 12px; text-align: left; }
+  .ls-picker .ls-mat { grid-row: span 2; }
+  .ls-picker .ls-grid { grid-template-columns: repeat(6, minmax(0,1fr)); }
+  .ls-picker .ls-grid button { height: 40px; width: 100%; }
+  .ls-picker .ls-groups button { padding-inline: 5px; }
+  .ls-picker .ls-samples { gap: 5px; flex-wrap: wrap; }
+  .ls-picker .ls-samples > span { display: none; }
+  .ls-picker .ls-samples button { padding: 4px; }
+}

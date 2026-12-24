@@ -8,6 +8,7 @@ import torch
 
 from .colors import normalized, luminance
 from .composition import Layout, compose
+from .stickers import read_stickers
 from .typography import rasterize
 
 
@@ -49,7 +50,8 @@ def blend(background, rgba):
 
 
 def render_batch(text, style, layout, width, height, background, seed=0, mode="整段",
-                 image=None, protect=None, progress=None, style_label=None):
+                 image=None, protect=None, progress=None, style_label=None, stickers_json=""):
+    stickers = read_stickers(stickers_json)
     strings = captions(text, mode)
     if image is not None:
         if image.ndim != 4 or image.shape[-1] not in (3, 4):
@@ -80,11 +82,15 @@ def render_batch(text, style, layout, width, height, background, seed=0, mode="�
         bg = base if base is not None else bitmap(canvas)
         mask = bitmap(protect[i]) if protect is not None and len(protect) > 1 else shared_mask
         phrase = expand_text(strings[i % len(strings)], i, count, seed+i)
-        layer, glyph, meta = compose(bg, phrase, style, layout, seed+i, mask)
+        layer, glyph, meta = compose(bg, phrase, style, layout, seed+i, mask, stickers=stickers)
         layers[i] = tensor(layer)[0]
         glyphs[i] = tensor(glyph)[0]
-        x, y, w, h = meta["box"]
-        region = (slice(max(0, y), max(0, y+h)), slice(max(0, x), max(0, x+w)))
+        if stickers:
+            left, top, right, bottom = layer.getbbox() or (0, 0, 0, 0)
+        else:
+            x, y, w, h = meta["box"]
+            left, top, right, bottom = max(0, x), max(0, y), max(0, x+w), max(0, y+h)
+        region = (slice(top, bottom), slice(left, right))
         composite[i].copy_(canvas)
         composite[i][region] = blend(canvas[region], layers[i][region])
         if style_label:

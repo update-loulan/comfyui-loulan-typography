@@ -23,7 +23,7 @@ TEXT_NODES = {"LoulanArtText", "LoulanArtGallery", "LoulanArtSVG", "LoulanArtCov
 class ExampleTests(unittest.TestCase):
     def test_portable_defaults(self):
         project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]
-        self.assertEqual([p.name[:2] for p in EXAMPLES], [f"{i:02}" for i in range(1, 10)])
+        self.assertEqual([p.name[:2] for p in EXAMPLES], [f"{i:02}" for i in range(1, 11)])
         for path in EXAMPLES:
             with self.subTest(example=path.name):
                 graph = json.loads(path.read_bytes())
@@ -33,10 +33,17 @@ class ExampleTests(unittest.TestCase):
                     self.assertTrue({"LoulanArtPaper", "LoulanArtCover"} <= types)
                 if path.name.startswith("09"):
                     self.assertTrue({"EmptyImage", "LoulanArtCover"} <= types)
+                if path.name.startswith("10"):
+                    stickers = [s for n in graph["nodes"] for s in
+                                json.loads(n.get("widgets_values_named", {}).get("stickers_json") or "[]")]
+                    self.assertEqual({s["kind"] for s in stickers}, {"svg", "emoji"})
+                    self.assertTrue(all(s["png"].startswith("data:image/png;base64,") for s in stickers))
                 for node in graph["nodes"]:
                     if node["type"].startswith("LoulanArt"):
                         self.assertEqual(node["properties"]["cnr_id"], project["name"])
-                        self.assertEqual(node["properties"]["ver"], project["version"])
+                        # Retain the saved versions of the original workflows to exercise compatibility.
+                        version = project["version"] if path.name.startswith("10") else "1.1.1"
+                        self.assertEqual(node["properties"]["ver"], version)
                     values = node.get("widgets_values_named", {})
                     self.assertEqual(node.get("widgets_values", []), list(values.values()), node["type"])
                     if node["type"] in TEXT_NODES:

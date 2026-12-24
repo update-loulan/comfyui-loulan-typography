@@ -48,7 +48,7 @@ class ArtText(io.ComfyNode):
     def define_schema(cls):
         return io.Schema(
             node_id="LoulanArtText", display_name="楼兰艺术字 · 排版合成", category=CATEGORY,
-            search_aliases=["Loulan Artistic Words", "海报", "文字叠加", "透明字", "水印"],
+            search_aliases=["Loulan Artistic Words", "海报", "文字叠加", "透明字", "水印", "SVG 贴纸", "Emoji"],
             description="可独立出图，也可接入底图。白色遮罩区域保护原图。透明字层可直接保存 PNG。",
             inputs=[
                 io.Image.Input("image", display_name="底图", optional=True),
@@ -77,6 +77,9 @@ class ArtText(io.ComfyNode):
                   (("left", "左"), ("top", "上"), ("right", "右"), ("bottom", "下"))],
                 io.String.Input("custom_preset", display_name="我的预设 JSON", default="", optional=True,
                                 advanced=True, dynamic_prompts=False, tooltip="排版台自动写入，可随工作流分享。"),
+                io.String.Input("stickers_json", display_name="贴纸 JSON", default="", optional=True,
+                                advanced=True, dynamic_prompts=False,
+                                tooltip="在排版台粘贴 SVG 或 Emoji。贴纸随工作流保存，纯字形遮罩只保留文字。"),
             ],
             outputs=[
                 io.Image.Output(display_name="合成图"), io.Image.Output(display_name="透明字层 RGBA"),
@@ -87,7 +90,7 @@ class ArtText(io.ComfyNode):
 
     @classmethod
     def execute(cls, text, style, width, height, background, seed, mode, image=None, protect=None, custom=None,
-                custom_preset="", **layout):
+                custom_preset="", stickers_json="", **layout):
         label = None
         if custom is None and style == CUSTOM:
             label, custom = read_style(custom_preset)
@@ -95,7 +98,8 @@ class ArtText(io.ComfyNode):
                     len(protect) if protect is not None and protect.ndim == 3 else 1)
         bar = ProgressBar(count) if count > 1 else None
         return io.NodeOutput(*render_batch(text, custom or style, Layout(**layout), width, height, background,
-                                           seed, mode, image, protect, bar.update_absolute if bar else None, label))
+                                           seed, mode, image, protect, bar.update_absolute if bar else None, label,
+                                           stickers_json=stickers_json))
 
 
 def color(key, label, default, advanced=False):

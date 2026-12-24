@@ -8,6 +8,7 @@ import numpy as np
 from PIL import Image, ImageChops, ImageColor, ImageDraw, ImageFilter, ImageOps
 from scipy.ndimage import binary_propagation
 
+from .stickers import MAX_JSON, MAX_STICKERS, PLACEMENT, paint_sticker, validate_sticker
 from .typography import rasterize
 
 
@@ -25,8 +26,7 @@ RATIOS = {"原图": None, "3:4": .75, "4:5": .8, "2:3": 2/3, "1:1": 1.}
 MODES = ["原图", "白底扩版", "铺满裁切"]
 BUILTINS = json.loads((Path(__file__).parent / "config/covers.json").read_text(encoding="utf-8"))
 HEX = re.compile(r"#[0-9a-fA-F]{6}")
-LIMITS = {"x": (-1, 1.5), "y": (-1, 1.5), "w": (.001, 1.5), "h": (.001, 1.5),
-          "angle": (-180, 180), "tracking": (-.15, 1)}
+LIMITS = {**PLACEMENT, "tracking": (-.15, 1)}
 
 
 def template_for(name, seed, source=""):
@@ -34,8 +34,10 @@ def template_for(name, seed, source=""):
         name = random.Random(seed).choice(list(BUILTINS))
     if name in BUILTINS:
         return BUILTINS[name], list(BUILTINS).index(name)
-    if name != "自定义版式" or not isinstance(source, str) or not source or len(source) > 65536:
+    if name != "自定义版式" or not isinstance(source, str) or not source:
         raise ValueError("请在封面工作室中选择或导入版式。")
+    if len(source) > MAX_JSON:
+        raise ValueError("封面版式 JSON 不能超过 1,500,000 个字符。")
     try:
         design = json.loads(source)
     except (ValueError, RecursionError) as exc:
@@ -45,9 +47,16 @@ def template_for(name, seed, source=""):
             or not isinstance(design.get("blocks"), list) or len(design["blocks"]) > 40
             or not all(isinstance(design.get(k), str) and HEX.fullmatch(design[k]) for k in PAINTS)):
         raise ValueError("版式需有名称、三种色值和不超过 40 个图层。")
+    sticker_count = 0
     for i, block in enumerate(design["blocks"], 1):
         if not isinstance(block, dict):
             raise ValueError(f"图层 {i} 应为对象。")
+        if block.get("field") == "sticker":
+            sticker_count += 1
+            if sticker_count > MAX_STICKERS:
+                raise ValueError("每张封面最多 12 张贴纸。")
+            validate_sticker(block)
+            continue
         for key, (lo, hi) in LIMITS.items():
             v = block.get(key, 0 if key in ("tracking", "angle") else None)
             if type(v) not in (int, float) or not lo <= v <= hi:
@@ -178,6 +187,9 @@ def draw_cover(source, *, layout, seed, template_json, font, body_font, accent_f
     layer = Image.new("RGBA", (W,H))
     for block in design["blocks"]:
         field = block["field"]
+        if field == "sticker":
+            paint_sticker(layer, block, silhouette if block.get("behind") else None)
+            continue
         text = (block.get("text","") if field == "literal" else texts.get(field, "")).strip()
         if (field == "code" and not barcode) or (field in (*TEXT, "literal") and not text):
             continue

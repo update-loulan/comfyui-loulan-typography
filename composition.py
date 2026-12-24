@@ -9,6 +9,7 @@ from PIL import Image, ImageColor, ImageOps, ImageChops
 
 from .colors import analyze, color_family, contrast_style, hsv, luminance
 from .effects import PRESETS, Style, padding, paint
+from .stickers import paint_sticker
 from .svg_styles import load_svg, svg_names
 from .typography import DEFAULT_FONT, rasterize
 
@@ -150,8 +151,8 @@ def _lettering(text, style, layout, width, height):
 
 
 def compose(background: Image.Image, text: str, style: str | Style, layout: Layout,
-            seed=0, protection: Image.Image | None = None):
-    """Return straight RGBA text, pure glyph mask and JSON-compatible placement data."""
+            seed=0, protection: Image.Image | None = None, *, stickers=()):
+    """Return straight RGBA artwork, pure glyph mask and JSON-compatible placement data."""
     free = layout.position == "自由定位"
     bounds = (0, 0, *background.size) if free else layout.bounds(*background.size)
     left, top, right, bottom = bounds
@@ -187,13 +188,21 @@ def compose(background: Image.Image, text: str, style: str | Style, layout: Layo
             ox, oy = origin()
         meta["ink"] = ink.fill[0]
     layer = Image.new("RGBA", background.size)
-    layer.paste(art, (ox, oy))
-    alpha = layer.getchannel("A")
     if layout.opacity != 1:
-        alpha = alpha.point(lambda v: v * layout.opacity)
+        art.putalpha(art.getchannel("A").point(lambda v: v * layout.opacity))
+    if stickers:
+        for block in stickers:
+            if block.get("behind"):
+                paint_sticker(layer, block)
+        layer.alpha_composite(art, (ox, oy))
+        for block in stickers:
+            if not block.get("behind"):
+                paint_sticker(layer, block)
+        meta["stickers"] = [{k: v for k, v in b.items() if k != "png"} for b in stickers]
+    else:
+        layer.paste(art, (ox, oy))
     if protection is not None:
-        alpha = ImageChops.multiply(alpha, ImageOps.invert(protection))
-    layer.putalpha(alpha)
+        layer.putalpha(ImageChops.multiply(layer.getchannel("A"), ImageOps.invert(protection)))
     mask = Image.new("L", background.size)
     mask.paste(glyphs, (ox, oy))
     meta.update(style=label, seed=seed, text=text, bounds=bounds, box=(ox, oy, *art.size), x=x, y=y)

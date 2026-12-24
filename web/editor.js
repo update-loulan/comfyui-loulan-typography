@@ -2,6 +2,7 @@ import { app } from "../../scripts/app.js";
 import { api } from "../../scripts/api.js";
 
 import { editPreset, readPresets } from "./presets.js";
+import { stickerLayers } from "./stickerLayers.js";
 
 const customName = "我的预设";
 const id = "LoulanArtText";
@@ -33,6 +34,8 @@ function openEditor(node) {
   const header = element("header", dialog);
   element("strong", header, "楼兰  /  排版台");
   element("span", header, "LOULAN   TYPE   STUDIO");
+  const addSticker = element("button", header, "＋ 贴纸", "ll-add-sticker");
+  addSticker.title = "添加 SVG 或 Emoji 贴纸";
   const cancel = element("button", header, "取消");
   const save = element("button", header, "应用到节点", "primary");
   cancel.onclick = () => dialog.close();
@@ -52,14 +55,15 @@ function openEditor(node) {
     guide.hidden = !guide.hidden;
     guides.textContent = guide.hidden ? "显示安全区" : "隐藏安全区";
   };
-  element("p", space, "点击底图放置文字中心，或拖动文字。自由定位可越过边距，画布以外会裁掉。");
+  const tip = element("p", space, "点击底图定位文字，或直接拖动。可粘贴 SVG 和 Emoji，也可拖入 SVG 文件。");
   const libraryBar = element("div", space, "", "ll-preset-bar");
   const heading = element("span", libraryBar, "内置样式");
   const tabs = element("button", libraryBar, "我的预设");
   const author = element("button", libraryBar, "预设工坊  ＋");
   const note = element("p", space, "", "ll-note");
   const tiles = element("div", space, "", "ll-tiles");
-  const settings = element("div", content, "", "ll-settings");
+  const sidebar = element("div", content, "", "ll-settings");
+  const settings = element("div", sidebar);
   const controls = new Map();
   const changed = new Set();
   if (!options("font").includes(values.font) || values.font === "请选择字体") {
@@ -112,6 +116,12 @@ function openEditor(node) {
   if (connected("protect") && !values.use_foreground) notices.push("运行时才应用保护遮罩。");
   if (node.inputs?.some(input => input.link != null && specs[input.name])) notices.push("已连线的参数在运行时由上游提供。");
   note.textContent = notices.join(" ");
+  const layers = stickerLayers({
+    dialog, stage, paper, layer, sidebar, settings, addSticker, tip, proofW, proofH,
+    source: widget(node, "stickers_json")?.value,
+    locked: connected("stickers_json") || !widget(node, "stickers_json"),
+    protectedImage: connected("protect"),
+  });
   function fit() {
     const scale = Math.min(stage.clientWidth / proofW, stage.clientHeight / proofH);
     paper.style.width = (proofW * scale) + "px";
@@ -318,6 +328,7 @@ function openEditor(node) {
     drag.next = [x,y];
   }
   paper.onpointerdown = event => {
+    if (event.button === 0 && layers.deselect() && !event.altKey) return;
     if (!layout || drag || event.button !== 0 || ["x","y","position"].some(connected)) return;
     event.preventDefault();
     clearTimeout(timer);
@@ -345,19 +356,24 @@ function openEditor(node) {
   };
   save.onclick = () => {
     if (node.graph !== graph) return dialog.close();
+    const stickers = layers.serialize();
+    if (stickers === null) return;
     for (const [key, el] of controls) {
       if (el.type === "number" && (!Number.isFinite(el.valueAsNumber) || el.validity.rangeUnderflow || el.validity.rangeOverflow)) {
+        layers.deselect();
         el.focus();
         return el.reportValidity();
       }
     }
     graph?.beforeChange?.();
     try {
+      if (stickers !== undefined) changed.add("stickers_json");
       for (const key of changed) {
         const item = widget(node, key);
         if (!item || connected(key)) continue;
-        item.value = values[key];
-        if (!item.component) item.callback?.call(item, values[key], app.canvas, node);
+        const value = key === "stickers_json" ? stickers : values[key];
+        item.value = value;
+        if (!item.component) item.callback?.call(item, value, app.canvas, node);
       }
     } finally {
       graph?.afterChange?.();

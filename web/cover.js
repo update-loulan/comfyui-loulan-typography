@@ -1,22 +1,24 @@
 import { app } from "../../scripts/app.js";
 import { api } from "../../scripts/api.js";
+import { installStickers, checkSticker, fitSticker } from "./stickers.js";
 
 const fields = {
   masthead: "刊名", subtitle: "副标题", issue: "期号",
   left: "左栏标题", left_note: "左栏说明", right: "右栏标题", right_note: "右栏说明",
   feature: "主标题", kicker: "引题", footer: "页脚",
 };
-const types = { ...fields, literal: "自由文字", line: "线条", box: "色块", code: "条码" };
+const types = { ...fields, literal: "自由文字", line: "线条", box: "色块", code: "条码", sticker: "贴纸 · SVG / Emoji" };
 const faces = {font: "主字体", body_font: "正文字体", accent_font: "强调字体"};
 const palette = {ink: "正文", accent: "强调", paper: "底纸"};
 const custom = "自定义版式";
 const random = "随机版式";
 const storage = "loulan.art.cover.v1";
-const clone = o => JSON.parse(JSON.stringify(o));
 const pct = n => +(n * 100).toFixed(3);
 const constrain = (n, min, max) => +Math.min(max, Math.max(min, n)).toFixed(5);
 const widget = (node, key) => node.widgets?.find(item => item.name === key);
 const hex = c => typeof c === "string" && /^#[\da-f]{6}$/i.test(c);
+const sticker = b => b.field === "sticker";
+const layerName = (b,i) => (i+1)+" · "+(sticker(b) ? (b.kind==="svg" ? "SVG " : "Emoji ")+b.label : types[b.field]);
 let schema;
 
 function block(field) {
@@ -24,6 +26,7 @@ function block(field) {
     field, x:.1, y:.45, w:.5, h:field === "line" ? .004 : .08, face:"font", color:"ink",
     align:"left", angle:0, tracking:0, behind:false, stretch:false, metal:false, shadow:false,
     ...(field === "literal" ? {text:"新文字"} : {}),
+    ...(field === "sticker" ? {kind:"", label:"", png:"", opacity:1} : {}),
   };
 }
 
@@ -36,11 +39,15 @@ function checkTemplate(t) {
   if (typeof t?.name !== "string" || !t.name.trim() || t.name.length > 60 ||
       !Object.keys(palette).every(k => hex(t[k])) || !Array.isArray(t.blocks) || t.blocks.length > 40) bad();
   checkKeys(t, ["name", ...Object.keys(palette), "blocks"]);
-  if (JSON.stringify(t).length > 65536) throw Error("封面版式 JSON 不能超过 65,536 个字符。");
+  let stickerCount = 0;
   const blocks = t.blocks.map(source => {
     if (typeof source?.field !== "string" || !Object.hasOwn(types, source.field)) bad();
-    checkKeys(source, Object.keys(block("literal")));
+    checkKeys(source, Object.keys(block(sticker(source) ? "sticker" : "literal")));
     const b = { ...block(source.field), ...source };
+    if (sticker(b)) {
+      if (++stickerCount > 12) throw Error("每套封面最多可添加 12 张贴纸。");
+      if (!checkSticker(b)) throw Error("贴纸数据无效，请重新添加 SVG 或 Emoji。");
+    }
     const valid = (k,min,max) => Number.isFinite(b[k]) && b[k] >= min && b[k] <= max;
     if (!valid("x",-1,1.5) || !valid("y",-1,1.5) || !valid("w",.001,1.5) || !valid("h",.001,1.5) ||
         !valid("tracking",-.15,1) || !valid("angle",-180,180) || typeof b.face !== "string" || !Object.hasOwn(faces,b.face) ||
@@ -49,7 +56,9 @@ function checkTemplate(t) {
         (b.text !== undefined && (typeof b.text !== "string" || b.text.length > 512))) bad();
     return b;
   });
-  return {name:t.name.trim(), ink:t.ink, accent:t.accent, paper:t.paper, blocks};
+  const result = {name:t.name.trim(), ink:t.ink, accent:t.accent, paper:t.paper, blocks};
+  if (JSON.stringify(result).length > 1_500_000) throw Error("版式数据超过 150 万字符，请减少贴纸数量。");
+  return result;
 }
 
 function readTemplates() {
@@ -176,6 +185,9 @@ async function open(node) {
   const header = add(dialog, "header");
   add(header, "strong", "楼兰  /  封面工作室");
   add(header, "span", "COVER  STUDIO");
+  const addSticker = button(header,"＋ 贴纸",() => stickers.open(),"lc-add-sticker");
+  addSticker.title = locked ? "请先断开封面版式和自定义版式的连线" : "添加 SVG 或 Emoji 贴纸";
+  addSticker.disabled = locked;
   button(header,"取消",() => dialog.close());
   button(header,"应用到节点",apply,"lc-primary");
   const body = add(dialog,"div","","lc-body");
@@ -219,15 +231,27 @@ async function open(node) {
   const overlay = add(paper,"div","","lc-overlay");
   const info = add(center,"div","","lc-row lc-info");
   const status = add(info,"output");
-  const visibility = button(info,"隐藏线框",() => {
-    overlay.hidden = !overlay.hidden;
-    visibility.textContent = overlay.hidden ? "显示线框" : "隐藏线框";
+  const visibility = button(info,"隐藏线框",() => showOutlines(overlay.hidden));
+  function showOutlines(show) {
+    overlay.hidden = !show;
+    visibility.textContent = show ? "隐藏线框" : "显示线框";
+  }
+  const warning = add(center,"output","","lc-warning");
+  warning.setAttribute("role","alert");
+  const stickers = installStickers({
+    dialog, stage, paper, disabled: () => locked,
+    onError: message => {warning.textContent = message;},
+    onAdd(asset) {
+      if (locked || !dialog.open) return;
+      const b = fitSticker(asset,paper.clientWidth || 800*ratio,paper.clientHeight || 800);
+      appendLayer(b);
+    },
   });
   const hints = [];
   if (!photo) hints.push("未取得上游缩略图，先用占位底图试排。");
   if (connected("protect")) hints.push("前景遮罩在运行时生效。");
   if (Object.keys(values).some(connected)) hints.push("连线参数由上游提供，以运行结果为准。");
-  hints.push("拖动线框移位，拖动右下角缩放。");
+  hints.push(locked ? "版式由上游提供。" : "拖动线框移位，拖右下角缩放。可粘贴 Emoji 或拖入 SVG。");
   add(center,"p",hints.join(" "));
 
   const right = add(body,"section");
@@ -271,6 +295,18 @@ async function open(node) {
     return name.value.trim() || (design.name + " · 副本").slice(0,60);
   }
 
+  function appendLayer(b) {
+    if (locked) return;
+    if (drag) throw Error("请先结束当前图层的拖动，再添加新图层。");
+    if (design.blocks.length >= 40) throw Error("每套封面最多可添加 40 个图层。");
+    // Validate the enlarged template before changing the current selection or drawing.
+    design.blocks = checkTemplate({...design, name:templateName(), blocks:[...design.blocks,b]}).blocks;
+    selected = design.blocks.length - 1;
+    showOutlines(true);
+    tab = "blocks";
+    changeDesign(true);
+  }
+
   function saveTemplate() {
     if (locked) return;
     try {
@@ -278,16 +314,22 @@ async function open(node) {
       if (names.includes(copy.name) || [random,custom].includes(copy.name)) throw Error("请为自定义版式另取名称。");
       const list = readTemplates();
       if (list.some(t=>t.name===copy.name) && !confirm("覆盖本地版式「" + copy.name + "」？")) return;
-      entries = [copy,...list.filter(t=>t.name!==copy.name)];
-      localStorage.setItem(storage,JSON.stringify(entries));
+      const updated = [copy,...list.filter(t=>t.name!==copy.name)];
+      localStorage.setItem(storage,JSON.stringify(updated));
+      entries = updated;
       dirty = false;
       activate(copy,custom,copy.name);
       message.textContent = "已保存在此浏览器。分享时请导出 JSON。";
-    } catch (error) { message.textContent = error.message; }
+    } catch (error) {
+      message.textContent = error.name === "QuotaExceededError"
+        ? "浏览器存储空间不足，请先导出 JSON 或删除旧版式。" : error.message;
+    }
   }
 
   function download() {
-    const item = checkTemplate({...design,name:templateName()});
+    let item;
+    try { item = checkTemplate({...design,name:templateName()}); }
+    catch (error) { message.textContent = error.message; return; }
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([JSON.stringify(item,null,2)],{type:"application/json"}));
     a.download = "Loulan-Cover-" + item.name.replace(/[<>:"/\\|?*]/g,"_") + ".json";
@@ -300,7 +342,7 @@ async function open(node) {
     file.value = "";
     if (!picked || locked) return;
     try {
-      if (picked.size>262144) throw Error("版式 JSON 不可超过 256 KB。");
+      if (picked.size>2_000_000) throw Error("版式 JSON 文件不可超过 2 MB。");
       const item = checkTemplate(JSON.parse(await picked.text()));
       activate(item,custom);
       message.textContent = "导入后点击「保存」可加入本地版式库。";
@@ -380,6 +422,7 @@ async function open(node) {
 
   function place(el,b) {
     Object.assign(el.style,{left:pct(b.x)+"%",top:pct(b.y)+"%",width:pct(b.w)+"%",height:pct(b.h)+"%"});
+    if (sticker(b)) el.style.transform = "rotate("+b.angle+"deg)";
   }
 
   function outlines() {
@@ -387,7 +430,8 @@ async function open(node) {
     design.blocks.forEach((b,i)=>{
       const item=add(overlay,"div","","lc-block");
       item.dataset.index=i;
-      item.title=(i+1)+" · "+types[b.field];
+      item.title=layerName(b,i);
+      item.classList.toggle("lc-sticker",sticker(b));
       item.classList.toggle("lc-chosen",i===selected);
       place(item,b);
       if (i===selected) add(item,"i");
@@ -396,33 +440,53 @@ async function open(node) {
 
   overlay.onpointerdown = event => {
     const el=event.target.closest(".lc-block");
-    if (!el || locked || event.button!==0) return;
+    if (!el || locked || drag || event.button!==0) return;
     event.preventDefault();
     const index=Number(el.dataset.index);
     const size=event.target.tagName==="I";
     selected=index;
-    drag={x:event.clientX,y:event.clientY,original:clone(design.blocks[index]),size};
+    drag={id:event.pointerId,x:event.clientX,y:event.clientY,original:{...design.blocks[index]},size};
     overlay.setPointerCapture(event.pointerId);
     inspector("blocks");
     outlines();
   };
   overlay.onpointermove = event => {
-    if (!drag) return;
+    if (!drag || drag.id!==event.pointerId) return;
     const b=design.blocks[selected];
-    const dx=(event.clientX-drag.x)/paper.clientWidth, dy=(event.clientY-drag.y)/paper.clientHeight;
-    if (drag.size) {
+    const W=paper.clientWidth, H=paper.clientHeight;
+    const dx=(event.clientX-drag.x)/W, dy=(event.clientY-drag.y)/H;
+    const outline=overlay.children[selected];
+    if (sticker(b) && !drag.changed) {
+      const ghost=add(outline,"img");
+      ghost.alt="";
+      ghost.src=b.png;
+    }
+    if (drag.size && sticker(b)) {
+      // Project the drag onto the rotated diagonal, anchoring its upper-left corner.
+      const {x,y,w,h,angle}=drag.original;
+      const r=angle*Math.PI/180;
+      const ax=w*W*Math.cos(r)-h*H*Math.sin(r);
+      const ay=w*W*Math.sin(r)+h*H*Math.cos(r);
+      const stretch=(dx*W*ax+dy*H*ay)/(ax*ax+ay*ay);
+      const k=constrain(1+stretch,.001/Math.min(w,h),1.5/Math.max(w,h));
+      b.x=constrain(x+(k-1)*(ax/W-w)/2,-1,1.5);
+      b.y=constrain(y+(k-1)*(ay/H-h)/2,-1,1.5);
+      b.w=constrain(k*w,.001,1.5);
+      b.h=constrain(k*h,.001,1.5);
+    } else if (drag.size) {
       b.w=constrain(drag.original.w+dx,.001,1.5);
       b.h=constrain(drag.original.h+dy,.001,1.5);
     } else {
       b.x=constrain(drag.original.x+dx,-1,1.5);
       b.y=constrain(drag.original.y+dy,-1,1.5);
     }
-    place(overlay.children[selected],b);
+    place(outline,b);
     drag.changed=true;
     status.textContent="X "+pct(b.x)+"%  ·  Y "+pct(b.y)+"%  ·  "+pct(b.w)+" × "+pct(b.h)+"%";
   };
-  overlay.onlostpointercapture = () => {
-    if (drag?.changed) changeDesign(true);
+  overlay.onlostpointercapture = event => {
+    if (drag?.id!==event.pointerId) return;
+    if (drag.changed) changeDesign(true);
     drag=null;
   };
 
@@ -503,23 +567,24 @@ async function open(node) {
       add(pane,"p","保存版式会记录图层和三种配色。底图、文案与字体由工作流提供。");
     } else {
       const layers=add(pane,"div","","lc-row");
-      const layersByIndex=Object.fromEntries(design.blocks.map((b,i)=>[i,(i+1)+" · "+types[b.field]]));
+      const layersByIndex=Object.fromEntries(design.blocks.map((b,i)=>[i,layerName(b,i)]));
       const menu=select(layers,"选择图层",{"-1":"选择图层",...layersByIndex},selected,index=>{
         selected=Number(index);
         inspector("blocks");
         outlines();
       });
       menu.disabled=locked;
-      const push=field=>{
-        if (design.blocks.length>=40) return;
-        selected=design.blocks.push(block(field))-1;
-        changeDesign(true);
+      const push=part=>{
+        create.value="";
+        if (part==="sticker") return stickers.open();
+        try { appendLayer(block(part)); }
+        catch(error) { warning.textContent=error.message; }
       };
       const create=select(layers,"添加图层",{"":"添加图层…",...types},"",v=>{if(v)push(v);});
       create.disabled=locked || design.blocks.length>=40;
       const b=design.blocks[selected];
       if(!b) {
-        add(pane,"p","点击画面上的线框选中图层，或从上方添加文字、线条、色块及条码。");
+        add(pane,"p","点击画面上的线框选中图层，或从上方添加文字、贴纸、线条、色块及条码。");
         return;
       }
       const actions=add(pane,"div","","lc-row lc-layer-actions");
@@ -532,10 +597,9 @@ async function open(node) {
       button(actions,"下移",()=>move(-1)).disabled=selected===0;
       button(actions,"上移",()=>move(1)).disabled=selected===design.blocks.length-1;
       button(actions,"复制",()=>{
-        const copy=clone(b);
-        copy.y=constrain(copy.y+.03,-1,1.5);
-        selected=design.blocks.push(copy)-1;
-        changeDesign(true);
+        const copy={...b,y:constrain(b.y+.03,-1,1.5)};
+        try { appendLayer(copy); }
+        catch(error) { warning.textContent=error.message; }
       }).disabled=design.blocks.length>=40;
       button(actions,"删除",()=>{
         design.blocks.splice(selected,1);
@@ -543,6 +607,15 @@ async function open(node) {
         changeDesign(true);
       },"lc-remove");
       const change=(key,v,rebuild=false)=>{b[key]=v;changeDesign(rebuild);};
+      if (sticker(b)) {
+        const card=add(pane,"div","","lc-sticker-card");
+        const icon=add(card,"img");
+        icon.alt="";
+        icon.src=b.png;
+        const caption=add(card,"div");
+        add(caption,"small",b.kind==="svg" ? "SVG" : "Emoji");
+        add(caption,"strong",b.label).title=b.label;
+      }
       if(Object.hasOwn(fields,b.field)) field(pane,b.field,fields[b.field]);
       if(b.field==="literal") {
         const txt=add(row(pane,"自由文字"),"textarea");
@@ -555,7 +628,11 @@ async function open(node) {
         numeric(dims,a,pct(b[x]),min,150,v=>change(x,v/100));
         numeric(dims,z,pct(b[y]),min,150,v=>change(y,v/100));
       }
-      if (b.field !== "code") {
+      if (sticker(b)) {
+        const params=add(pane,"div","","lc-row");
+        numeric(params,"旋转 °",b.angle,-180,180,v=>change("angle",v));
+        numeric(params,"不透明度 %",pct(b.opacity),0,100,v=>change("opacity",v/100));
+      } else if (b.field !== "code") {
         const tones=add(pane,"div","","lc-row");
         select(row(tones,"颜色"),"颜色",{...palette,other:"指定颜色"},hex(b.color)?"other":b.color,
           v=>change("color",v==="other"?design[b.color]:v,true));
@@ -572,7 +649,7 @@ async function open(node) {
         numeric(metrics,"字距 em",b.tracking,-.15,1,v=>change("tracking",v));
         numeric(metrics,"旋转 °",b.angle,-180,180,v=>change("angle",v));
       }
-      if (!hasText) numeric(pane,"旋转 °",b.angle,-180,180,v=>change("angle",v));
+      if (!hasText && !sticker(b)) numeric(pane,"旋转 °",b.angle,-180,180,v=>change("angle",v));
       const toggles=add(pane,"div","","lc-row");
       const finish=hasText ? add(pane,"div","","lc-row") : null;
       for (const [key,title,group] of [["behind","置于主体后",toggles],["stretch","拉伸铺满",hasText && toggles],
@@ -583,16 +660,18 @@ async function open(node) {
         check.checked=b[key];
         check.oninput=()=>change(key,check.checked);
       }
+      if (sticker(b)) add(pane,"p","拖右下角等比缩放。手动改宽高时，贴纸会在框内等比居中。");
     }
   }
 
   function payload() {
     const data={...values};
-    data.template_json=values.layout===custom ? JSON.stringify({...design,name:templateName()}) : "";
+    data.template_json=values.layout===custom ? JSON.stringify(checkTemplate({...design,name:templateName()})) : "";
     return data;
   }
 
   function preview() {
+    warning.textContent="";
     clearTimeout(timer);
     request?.abort();
     outlines();
@@ -641,7 +720,9 @@ async function open(node) {
   }
 
   function apply() {
-    const data=payload();
+    let data;
+    try { data=payload(); }
+    catch(error) { warning.textContent=error.message; return; }
     const graph=node.graph;
     graph?.beforeChange?.();
     try {

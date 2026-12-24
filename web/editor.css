@@ -117,6 +117,50 @@ dialog.ll-art-editor {
 .ll-art-editor .ll-tiles button { padding: 0; overflow: hidden; background: #20242c; font-size: 12px; }
 .ll-art-editor .ll-tiles div { aspect-ratio: 192/98; background: url("./styles.webp") no-repeat; background-size: 400% 400%; }
 .ll-art-editor .ll-tiles span { overflow:hidden;text-overflow:ellipsis;display: block; line-height: 26px; white-space: nowrap; }
+.ll-art-editor .ll-add-sticker {
+  color: var(--accent); border-color: #815f40; background: #382e26; white-space: nowrap;
+}
+.ll-art-editor .ll-add-sticker:hover { background: #493829; }
+.ll-art-editor .ll-sticker-plane { position: absolute; inset: 0; pointer-events: none; }
+.ll-art-editor .ll-sticker-item { position: absolute; pointer-events: auto; cursor: move; }
+.ll-art-editor .ll-sticker-item img { object-fit: contain; }
+.ll-art-editor .ll-paper:not(.ll-no-frames) .ll-sticker-item:hover { outline: 1px dashed white; }
+.ll-art-editor .ll-paper:not(.ll-no-frames) .ll-sticker-item.ll-selected {
+  outline: 1.5px solid var(--accent); box-shadow: 0 0 0 2px #1c120dae;
+}
+.ll-art-editor .ll-sticker-grip {
+  position: absolute; right: -6px; bottom: -6px; width: 13px; height: 13px;
+  cursor: nwse-resize; border-radius: 3px; background: var(--accent); border: 1px solid #382e26; display: none;
+}
+.ll-art-editor .ll-paper:not(.ll-no-frames) .ll-selected .ll-sticker-grip { display: block; }
+.ll-art-editor .ll-sticker-error { font-size: 12px; color: #ffb1a4; margin-bottom: 14px; }
+.ll-art-editor .ll-sticker-error:empty { display: none; }
+.ll-art-editor .ll-sticker-error button { display: block; margin-top: 8px; }
+.ll-art-editor .ll-sticker-strip { border-bottom: 1px solid var(--edge); padding-bottom: 14px; margin-bottom: 14px; }
+.ll-art-editor :is(.ll-sticker-label, .ll-sticker-intro, .ll-sticker-align) {
+  display: flex; gap: 8px; align-items: center; justify-content: space-between;
+  color: var(--dim); font-size: 12px; margin-bottom: 10px;
+}
+.ll-art-editor .ll-sticker-list { display: flex; flex-wrap: wrap; gap: 5px; }
+.ll-art-editor .ll-sticker-list button {
+  width: 39px; height: 39px; padding: 4px; border-radius: 7px; font-size: 12px;
+}
+.ll-art-editor .ll-sticker-list button[aria-pressed=true] { background: #423428; }
+.ll-art-editor .ll-sticker-list img { width: 100%; height: 100%; object-fit: contain; }
+.ll-art-editor .ll-sticker-panel button { font-size: 12px; padding: 6px 9px; white-space: nowrap; }
+.ll-art-editor .ll-sticker-intro strong {
+  color: var(--ink); font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.ll-art-editor .ll-sticker-slider { margin-top: 20px; }
+.ll-art-editor .ll-sticker-slider span { float: right; color: var(--accent); font-variant-numeric: tabular-nums; }
+.ll-art-editor .ll-sticker-slider input {
+  display: block; cursor: pointer; accent-color: var(--accent); padding: 0; margin: 6px 0 0; height: 18px;
+}
+.ll-art-editor .ll-sticker-align { margin: 20px 0; }
+.ll-art-editor .ll-sticker-align label { display: flex; gap: 7px; align-items: center; margin: 0; cursor: pointer; }
+.ll-art-editor .ll-sticker-align input { margin: 0; width: 16px; height: 16px; }
+.ll-art-editor .ll-sticker-actions { display: grid; grid-template-columns: repeat(4,1fr); gap: 6px; margin-bottom: 14px; }
+.ll-art-editor .ll-sticker-delete { color: #ffb1a4; }
 @media (max-width: 950px) {
   .ll-art-editor .ll-tiles { grid-template-columns: repeat(4, 1fr); max-height: 164px; overflow: auto; }
   .ll-art-editor .ll-body { grid-template-columns: minmax(0, 1fr) 256px; }
@@ -129,4 +173,9 @@ dialog.ll-art-editor {
   .ll-art-editor header strong { font-size: 13px; }
   .ll-art-editor button { padding: 6px 9px; }
   .ll-art-editor .ll-stage { min-height: 220px; }
+}
+@media (max-width: 430px) {
+  .ll-art-editor header { gap: 5px; }
+  .ll-art-editor header strong { letter-spacing: 0; }
+  .ll-art-editor header button { font-size: 12px; padding: 6px; }
 }
