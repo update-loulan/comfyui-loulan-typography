@@ -33,13 +33,35 @@ def options(*blocks):
 
 class CoverTemplateTests(unittest.TestCase):
     def test_builtins_can_be_exported_and_reimported(self):
-        self.assertGreaterEqual(len(covers.BUILTINS), 12)
+        self.assertEqual(len(covers.BUILTINS), 100)
         for index, (name, data) in enumerate(covers.BUILTINS.items()):
             with self.subTest(name=name):
                 self.assertEqual(data["name"], name)
                 self.assertEqual(covers.template_for(name, 7), (data, index))
                 encoded = json.dumps(data, ensure_ascii=False)
                 self.assertEqual(covers.template_for("自定义版式", 7, encoded), (data, -1))
+
+    def test_catalog_matches_layout_fields_and_previews(self):
+        self.assertEqual(list(covers.CATALOG), list(covers.BUILTINS))
+        self.assertEqual(set(v["shot"] for v in covers.CATALOG.values()), {"全身", "半身", "特写"})
+        self.assertEqual(len(set(v["group"] for v in covers.CATALOG.values())), 9)
+        geometry = set()
+        for index, (name, item) in enumerate(covers.CATALOG.items(), 1):
+            with self.subTest(name=name):
+                self.assertEqual(item["id"], index)
+                blocks = covers.BUILTINS[name]["blocks"]
+                geometry.add(tuple((b["field"], b["x"], b["y"], b["w"], b["h"]) for b in blocks))
+                fields = {b["field"] for b in blocks} & covers.TEXT.keys()
+                self.assertEqual(fields, item["copy"].keys())
+                for field, text in item["copy"].items():
+                    self.assertTrue(text.strip())
+                    self.assertLessEqual(len(text), 512)
+                    if "\n" not in covers.TEXT[field][1]:
+                        self.assertNotIn("\n", text)
+                with Image.open(ROOT / "web" / "portraits" / f"{index:03}.webp") as preview:
+                    self.assertEqual(preview.size, (420, 560))
+                    preview.load()
+        self.assertEqual(len(geometry), len(covers.CATALOG))
 
     def test_seeded_selection_is_reproducible(self):
         def sequence():

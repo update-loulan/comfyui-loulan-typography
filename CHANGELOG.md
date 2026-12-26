@@ -1,4 +1,45 @@
-# comfyui楼兰艺术字 v1.3.0
+# comfyui楼兰艺术字 v1.4.0
+
+## 杂志封面从 12 套增加到 100 套
+
+本次新增 **88 套版式**。原来的 12 套保留了名称和排版。100 套都配有预览图和可编辑文案。
+
+[下载 100 张封面高清总览](https://github.com/update-loulan/comfyui-loulan-typography/releases/download/v1.4.0/loulan-100-covers.jpg)（一张 JPG，2663 × 3833，约 5 MB） · [查看分类和编号](docs/portraits.md)
+
+<details>
+<summary><strong>展开看 9 张封面样片</strong>　每个分类随机抽 1 张</summary>
+
+[![九宫格封面预览，包含全身、半身和特写](docs/covers/gallery-nine.jpg)](docs/covers/gallery-nine.jpg)
+
+| 左 | 中 | 右 |
+| --- | --- | --- |
+| 066 鹰与朱砂 | 062 亚麻与珠光 | 056 鼓声过桥 |
+| 080 十二回合 | 003 赤色宣言 | 042 失重练习 |
+| 088 像素来客 | 028 日落球场 | 095 泥与火 |
+
+在图库里输入三位编号，可以找到对应的版式。
+
+</details>
+
+### 新增功能
+
+- **按题材选**　时尚杂志、电影海报、艺术特刊、经典原版、东方美学、运动先锋、未来设计、音乐现场、人文纪实，共 9 类。
+- **按景别选**　全身 33 张、半身 40 张、特写 27 张。支持按名称和编号搜索，也可以从筛选结果中随机挑选。
+- **换版式时保留自己的文字**　勾选「同时套用示例文案和字体」后，才会替换对应文案和本机已有的字体。支持一步撤销。
+
+### 使用方法
+
+把自己的图片接到「楼兰艺术字 · 杂志封面」，打开 **封面工作室 → 浏览 100 套封面**。点缩略图预览，点「选用版式」，调整文字和位置，最后点「应用到节点」并运行。
+
+安装包内含 8 个节点、100 套封面版式和 12 个示例工作流。排版不需要下载生成样片用的模型或 LoRA。插件附带思源宋体，样片里的其他字体需要自行安装。
+
+### 升级提示
+
+更新后重启 ComfyUI，按 Ctrl+F5 刷新页面。原版式可以按名称继续使用。「随机版式」改为从 100 套中抽取，同一旧种子可能选到不同结果。
+
+[下载插件](https://github.com/update-loulan/comfyui-loulan-typography/releases/download/v1.4.0/loulan-artistic-words-1.4.0.zip) · [单独下载 12 个工作流](https://github.com/update-loulan/comfyui-loulan-typography/releases/download/v1.4.0/loulan-workflows-1.4.0.zip) · [使用手册](GUIDE.md)
+
+## comfyui楼兰艺术字 v1.3.0
 
 排版台和封面工作室新增 **PNG 图片贴纸、撤销与重做、文字自由变形、立体字、材质填充和光影特效**。
 

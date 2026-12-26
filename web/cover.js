@@ -3,6 +3,7 @@ import { api } from "../../scripts/api.js";
 import { installStickers, checkSticker, fitSticker, stickerKind } from "./stickers.js";
 import { editHistory } from "./history.js";
 import { treatments, checkEffects } from "./treatments.js";
+import { openCoverGallery } from "./coverGallery.js";
 
 const fields = {
   masthead: "刊名", subtitle: "副标题", issue: "期号",
@@ -12,6 +13,7 @@ const fields = {
 const types = { ...fields, literal: "自由文字", line: "线条", box: "色块", code: "条码", sticker: "贴纸 · PNG / SVG / Emoji" };
 const isText = b => b && (Object.hasOwn(fields,b.field) || b.field==="literal");
 const faces = {font: "主字体", body_font: "正文字体", accent_font: "强调字体"};
+const sampleFonts = {font:"times.ttf", body_font:"arialbd.ttf", accent_font:"georgiai.ttf"};
 const palette = {ink: "正文", accent: "强调", paper: "底纸"};
 const custom = "自定义版式";
 const random = "随机版式";
@@ -200,7 +202,19 @@ async function open(node) {
   button(header,"应用到节点",apply,"lc-primary");
   const body = add(dialog,"div","","lc-body");
   const library = add(body,"aside");
-  add(library,"b","内置版式");
+  const browse = button(library,"浏览 "+names.length+" 套封面",()=>{
+    openCoverGallery({
+      dialog, names, locked,
+      current: values.layout===random ? design.name : values.layout,
+      choose: (key,sample)=>activate(presets[key],key,{sample}),
+    });
+  },"lc-gallery-open");
+  browse.setAttribute("aria-haspopup","dialog");
+  const builtins = add(library,"div","","lc-row lc-builtins");
+  add(builtins,"b","内置版式");
+  const shuffle = button(builtins,"随机版式",()=>activate(design,random,{shuffle:true}),"lc-random");
+  shuffle.disabled=locked;
+  shuffle.title = connected("seed") ? "使用上游提供的种子" : "换一款内置版式并记录新种子";
   const choices = add(library,"div","","lc-choices");
   const saved = add(library,"div","","lc-saved");
   const tools = add(library,"div","","lc-tools");
@@ -277,16 +291,32 @@ async function open(node) {
     paper.style.height = w/ratio + "px";
   }
 
-  function activate(item, layout, localName = null, shuffle = false) {
-    if (locked) return;
-    if (dirty && !confirm("切换版式将替换当前未保存的图层修改，继续吗？")) return;
+  function activate(item, layout, {localName=null, shuffle=false, sample}={}) {
+    if (locked || !dialog.open) return false;
+    if (dirty && !confirm("切换版式将替换当前未保存的图层修改，继续吗？")) return false;
+    design = checkTemplate(item);
     avoidRepeat = null;
     if (shuffle && !connected("seed")) {
       avoidRepeat = design.name;
       values.seed = Math.floor(Math.random()*2**32);
       changed.add("seed");
     }
-    design = checkTemplate(item);
+    // Take a single history snapshot after the layout and any sample fields change.
+    if (sample) {
+      const copy = {};
+      for (const key of Object.keys(fields)) {
+        if (typeof sample[key]==="string" && sample[key].length<=512) copy[key]=sample[key];
+      }
+      for (const [key,file] of Object.entries(sampleFonts)) {
+        const face=Object.keys(options(key)).find(s=>s.toLowerCase().endsWith("("+file+")"));
+        if (face) copy[key]=face;
+      }
+      for (const [key,value] of Object.entries(copy)) {
+        if (connected(key) || values[key]===value) continue;
+        values[key]=value;
+        changed.add(key);
+      }
+    }
     savedName = localName;
     name.value = layout === custom ? design.name : "";
     selected = -1;
@@ -298,6 +328,7 @@ async function open(node) {
     inspector(tab);
     preview();
     record();
+    return true;
   }
 
   function templateName() {
@@ -327,7 +358,7 @@ async function open(node) {
       localStorage.setItem(storage,JSON.stringify(updated));
       entries = updated;
       dirty = false;
-      activate(copy,custom,copy.name);
+      activate(copy,custom,{localName:copy.name});
       message.textContent = "已保存在此浏览器。分享时请导出 JSON。";
     } catch (error) {
       message.textContent = error.name === "QuotaExceededError"
@@ -358,41 +389,42 @@ async function open(node) {
     } catch (error) { message.textContent = error.message; }
   }
 
-  function redrawLibrary() {
-    choices.replaceChildren();
-    saved.replaceChildren();
-    for (const key of names) {
-      const item = presets[key];
-      const b = button(choices,"",()=>activate(item,key));
-      b.disabled = locked;
-      b.setAttribute("aria-pressed",String(values.layout===key));
-      const icon = add(b,"span","","lc-mini");
-      icon.style.background = item.paper;
-      for (const layer of item.blocks) {
-        const mark = add(icon,"i");
-        place(mark,layer);
-        mark.style.background = item[layer.color] || layer.color || item.ink;
-      }
-      add(b,"span",key);
+  const shortcuts = names.map(key=>{
+    const item = presets[key];
+    const b = button(choices,"",()=>activate(item,key));
+    b.disabled = locked;
+    const icon = add(b,"span","","lc-mini");
+    icon.style.background = item.paper;
+    for (const layer of item.blocks) {
+      const mark = add(icon,"i");
+      place(mark,layer);
+      mark.style.background = item[layer.color] || layer.color || item.ink;
     }
-    const shuffle = button(choices,"随机版式",()=>{
-      activate(design,random,null,true);
-    },"lc-random");
-    shuffle.disabled=locked;
-    shuffle.title = connected("seed") ? "使用上游提供的种子" : "换一款内置版式并记录新种子";
+    add(b,"span",key);
+    return b;
+  });
+
+  function redrawLibrary() {
+    saved.replaceChildren();
+    shortcuts.forEach((b,i)=>b.setAttribute("aria-pressed",String(values.layout===names[i])));
+    const active=shortcuts[names.indexOf(values.layout)];
+    if (active && (active.offsetTop<choices.scrollTop ||
+        active.offsetTop+active.offsetHeight>choices.scrollTop+choices.clientHeight)) {
+      choices.scrollTop=active.offsetTop;
+    }
     shuffle.setAttribute("aria-pressed",String(values.layout===random));
     add(saved,"b","我的版式 · " + entries.length);
     if (entries.length>1) {
       const pick = button(saved,"从我的版式随机选",()=>{
         const pool = entries.filter(t=>t.name!==design.name);
         const next = pool[Math.floor(Math.random()*pool.length)];
-        activate(next,custom,next.name);
+        activate(next,custom,{localName:next.name});
       },"lc-pick");
       pick.disabled=locked;
     }
     for (const item of entries) {
       const row = add(saved,"div","","lc-row");
-      const b = button(row,item.name,()=>activate(item,custom,item.name));
+      const b = button(row,item.name,()=>activate(item,custom,{localName:item.name}));
       b.disabled = locked;
       b.title=item.name;
       b.setAttribute("aria-pressed",String(values.layout===custom && savedName===item.name));
@@ -804,9 +836,9 @@ async function open(node) {
     resize.disconnect();
     dialog.remove();
   };
+  dialog.showModal();
   redrawLibrary();
   inspector("photo");
-  dialog.showModal();
   preview();
 }
 

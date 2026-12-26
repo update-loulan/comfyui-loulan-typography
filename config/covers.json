@@ -181,5 +181,1755 @@
       {"field": "line", "x": 0.04, "y": 0.935, "w": 0.92, "h": 0.0014, "color": "ink", "behind": true},
       {"field": "footer", "x": 0.06, "y": 0.955, "w": 0.88, "h": 0.012, "face": "body_font", "align": "center", "tracking": 0.07}
     ]
+  },
+  "绛红侧影": {
+    "name": "绛红侧影", "ink": "#231619", "accent": "#A70C2B", "paper": "#FFF7E7",
+    "blocks": [
+      {"field": "masthead", "x": 0.035, "y": 0.027, "w": 0.93, "h": 0.12, "color": "accent", "align": "center", "tracking": 0.018, "stretch": true, "behind": true},
+      {"field": "subtitle", "x": 0.042, "y": 0.164, "w": 0.411, "h": 0.014, "face": "body_font", "tracking": 0.14},
+      {"field": "issue", "x": 0.757, "y": 0.164, "w": 0.201, "h": 0.014, "face": "body_font", "align": "right", "tracking": 0.075},
+      {"field": "left", "x": 0.04, "y": 0.328, "w": 0.236, "h": 0.114, "tracking": -0.038},
+      {"field": "line", "x": 0.043, "y": 0.462, "w": 0.067, "h": 0.003, "color": "accent"},
+      {"field": "left_note", "x": 0.043, "y": 0.481, "w": 0.22, "h": 0.042, "face": "accent_font"},
+      {"field": "kicker", "x": 0.193, "y": 0.731, "w": 0.614, "h": 0.015, "color": "paper", "face": "body_font", "align": "center", "tracking": 0.25, "shadow": true},
+      {"field": "feature", "x": 0.052, "y": 0.762, "w": 0.896, "h": 0.121, "color": "paper", "face": "accent_font", "align": "center", "stretch": true, "shadow": true},
+      {"field": "footer", "x": 0.059, "y": 0.944, "w": 0.882, "h": 0.013, "color": "paper", "face": "body_font", "align": "center", "tracking": 0.17, "shadow": true}
+    ]
+  },
+  "风的褶页": {
+    "name": "风的褶页", "ink": "#1F2928", "accent": "#A44514", "paper": "#FFF8E9",
+    "blocks": [
+      {"field": "masthead", "x": 0.036, "y": 0.038, "w": 0.138, "h": 0.924, "align": "center", "tracking": -0.025, "stretch": true, "angle": -90, "behind": true},
+      {"field": "line", "x": 0.201, "y": 0.039, "w": 0.002, "h": 0.921, "behind": true},
+      {"field": "subtitle", "x": 0.232, "y": 0.041, "w": 0.43, "h": 0.015, "color": "accent", "face": "body_font", "tracking": 0.085},
+      {"field": "issue", "x": 0.666, "y": 0.041, "w": 0.294, "h": 0.015, "face": "body_font", "align": "right", "tracking": 0.085},
+      {"field": "left", "x": 0.228, "y": 0.185, "w": 0.228, "h": 0.094, "color": "accent", "face": "accent_font"},
+      {"field": "left_note", "x": 0.232, "y": 0.3, "w": 0.214, "h": 0.039, "face": "body_font"},
+      {"field": "box", "x": 0.203, "y": 0.821, "w": 0.415, "h": 0.139, "color": "paper"},
+      {"field": "feature", "x": 0.226, "y": 0.841, "w": 0.356, "h": 0.063, "color": "accent", "face": "accent_font", "stretch": true},
+      {"field": "line", "x": 0.23, "y": 0.917, "w": 0.354, "h": 0.0015, "color": "accent"},
+      {"field": "footer", "x": 0.231, "y": 0.93, "w": 0.357, "h": 0.014, "face": "body_font", "tracking": 0.08}
+    ]
+  },
+  "钴蓝耳语": {
+    "name": "钴蓝耳语", "ink": "#FFF8ED", "accent": "#C2EEFA", "paper": "#122861",
+    "blocks": [
+      {"field": "masthead", "x": 0.044, "y": 0.029, "w": 0.323, "h": 0.075, "face": "body_font", "tracking": -0.035, "stretch": true, "shadow": true},
+      {"field": "subtitle", "x": 0.048, "y": 0.12, "w": 0.329, "h": 0.016, "face": "body_font", "tracking": 0.13, "shadow": true},
+      {"field": "issue", "x": 0.609, "y": 0.045, "w": 0.336, "h": 0.018, "face": "accent_font", "align": "right", "shadow": true},
+      {"field": "footer", "x": 0.931, "y": 0.193, "w": 0.021, "h": 0.41, "face": "body_font", "align": "center", "tracking": 0.12, "angle": 90, "shadow": true},
+      {"field": "kicker", "x": 0.046, "y": 0.756, "w": 0.676, "h": 0.018, "color": "accent", "face": "body_font", "tracking": 0.12, "shadow": true},
+      {"field": "feature", "x": 0.031, "y": 0.795, "w": 0.938, "h": 0.152, "align": "center", "tracking": -0.016, "stretch": true, "shadow": true},
+      {"field": "line", "x": 0.04, "y": 0.97, "w": 0.92, "h": 0.002, "color": "accent"}
+    ]
+  },
+  "裁线之间": {
+    "name": "裁线之间", "ink": "#151619", "accent": "#A1261A", "paper": "#FBF8F0",
+    "blocks": [
+      {"field": "box", "x": 0.552, "y": 0.0, "w": 0.408, "h": 0.216, "color": "paper"},
+      {"field": "line", "x": 0.57, "y": 0.021, "w": 0.372, "h": 0.002},
+      {"field": "masthead", "x": 0.571, "y": 0.044, "w": 0.369, "h": 0.081, "align": "center", "tracking": -0.04, "stretch": true},
+      {"field": "subtitle", "x": 0.573, "y": 0.144, "w": 0.19, "h": 0.014, "color": "accent", "face": "body_font", "tracking": 0.025},
+      {"field": "issue", "x": 0.769, "y": 0.144, "w": 0.17, "h": 0.014, "face": "body_font", "align": "right", "tracking": 0.025},
+      {"field": "line", "x": 0.57, "y": 0.178, "w": 0.372, "h": 0.005},
+      {"field": "line", "x": 0.57, "y": 0.188, "w": 0.372, "h": 0.0014},
+      {"field": "right", "x": 0.744, "y": 0.333, "w": 0.214, "h": 0.093, "face": "accent_font", "align": "right"},
+      {"field": "right_note", "x": 0.734, "y": 0.447, "w": 0.224, "h": 0.04, "face": "body_font", "align": "right"},
+      {"field": "line", "x": 0.957, "y": 0.837, "w": 0.007, "h": 0.125, "color": "accent"},
+      {"field": "kicker", "x": 0.618, "y": 0.836, "w": 0.318, "h": 0.015, "face": "body_font", "align": "right", "tracking": 0.05},
+      {"field": "feature", "x": 0.611, "y": 0.871, "w": 0.325, "h": 0.055, "align": "right", "stretch": true},
+      {"field": "footer", "x": 0.605, "y": 0.947, "w": 0.331, "h": 0.015, "face": "body_font", "align": "right", "tracking": 0.03},
+      {"field": "code", "x": 0.038, "y": 0.912, "w": 0.149, "h": 0.05}
+    ]
+  },
+  "柠色登场": {
+    "name": "柠色登场", "ink": "#11289A", "accent": "#20192A", "paper": "#F9F062",
+    "blocks": [
+      {"field": "masthead", "x": 0.027, "y": 0.029, "w": 0.569, "h": 0.133, "face": "body_font", "align": "center", "tracking": -0.057, "stretch": true, "behind": true, "effects": {"warp": {"arc": 0.16}}},
+      {"field": "box", "x": 0.763, "y": 0.029, "w": 0.207, "h": 0.042},
+      {"field": "issue", "x": 0.778, "y": 0.04, "w": 0.178, "h": 0.018, "color": "paper", "face": "body_font", "align": "center", "tracking": 0.08},
+      {"field": "subtitle", "x": 0.655, "y": 0.091, "w": 0.309, "h": 0.017, "color": "accent", "face": "body_font", "align": "right", "tracking": 0.09},
+      {"field": "line", "x": 0.035, "y": 0.364, "w": 0.105, "h": 0.01},
+      {"field": "line", "x": 0.035, "y": 0.385, "w": 0.073, "h": 0.01},
+      {"field": "line", "x": 0.035, "y": 0.406, "w": 0.041, "h": 0.01},
+      {"field": "kicker", "x": 0.034, "y": 0.449, "w": 0.027, "h": 0.28, "face": "body_font", "align": "center", "tracking": 0.04, "angle": -90},
+      {"field": "feature", "x": 0.789, "y": 0.222, "w": 0.117, "h": 0.623, "face": "accent_font", "align": "center", "stretch": true, "angle": 81},
+      {"field": "footer", "x": 0.347, "y": 0.95, "w": 0.619, "h": 0.016, "color": "accent", "face": "body_font", "align": "right", "tracking": 0.1}
+    ]
+  },
+  "珍珠潮汐": {
+    "name": "珍珠潮汐", "ink": "#FFF0DF", "accent": "#E8BD8C", "paper": "#421629",
+    "blocks": [
+      {"field": "masthead", "x": 0.045, "y": 0.04, "w": 0.554, "h": 0.104, "face": "accent_font", "tracking": -0.05, "stretch": true},
+      {"field": "subtitle", "x": 0.051, "y": 0.166, "w": 0.42, "h": 0.014, "color": "accent", "face": "body_font", "tracking": 0.15},
+      {"field": "issue", "x": 0.611, "y": 0.053, "w": 0.338, "h": 0.015, "color": "accent", "align": "right", "tracking": 0.075},
+      {"field": "line", "x": 0.055, "y": 0.321, "w": 0.0017, "h": 0.092, "color": "accent"},
+      {"field": "left", "x": 0.051, "y": 0.442, "w": 0.27, "h": 0.102, "tracking": -0.025, "shadow": true},
+      {"field": "left_note", "x": 0.053, "y": 0.565, "w": 0.216, "h": 0.045, "color": "accent", "face": "accent_font", "shadow": true},
+      {"field": "feature", "x": 0.048, "y": 0.837, "w": 0.702, "h": 0.082, "tracking": -0.047, "shadow": true},
+      {"field": "footer", "x": 0.053, "y": 0.944, "w": 0.566, "h": 0.014, "color": "accent", "face": "body_font", "tracking": 0.175, "shadow": true},
+      {"field": "line", "x": 0.774, "y": 0.951, "w": 0.173, "h": 0.0015, "color": "accent"}
+    ]
+  },
+  "峡谷来信": {
+    "name": "峡谷来信", "ink": "#29394A", "accent": "#8B3526", "paper": "#FFF6DF",
+    "blocks": [
+      {"field": "masthead", "x": 0.055, "y": 0.043, "w": 0.89, "h": 0.105, "align": "center", "tracking": 0.09, "stretch": true, "behind": true},
+      {"field": "subtitle", "x": 0.239, "y": 0.175, "w": 0.522, "h": 0.015, "color": "accent", "face": "body_font", "align": "center", "tracking": 0.22},
+      {"field": "line", "x": 0.06, "y": 0.181, "w": 0.159, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.781, "y": 0.181, "w": 0.159, "h": 0.002, "color": "accent"},
+      {"field": "box", "x": 0.653, "y": 0.412, "w": 0.347, "h": 0.35, "color": "paper"},
+      {"field": "box", "x": 0.653, "y": 0.412, "w": 0.347, "h": 0.006, "color": "accent"},
+      {"field": "issue", "x": 0.674, "y": 0.444, "w": 0.296, "h": 0.016, "face": "body_font", "align": "center", "tracking": 0.05},
+      {"field": "line", "x": 0.687, "y": 0.482, "w": 0.276, "h": 0.0014},
+      {"field": "right", "x": 0.682, "y": 0.51, "w": 0.282, "h": 0.108, "color": "accent", "align": "center", "tracking": -0.022},
+      {"field": "right_note", "x": 0.684, "y": 0.646, "w": 0.277, "h": 0.048, "face": "accent_font", "align": "center"},
+      {"field": "line", "x": 0.685, "y": 0.727, "w": 0.277, "h": 0.0014, "color": "accent"},
+      {"field": "line", "x": 0.685, "y": 0.733, "w": 0.277, "h": 0.0014, "color": "accent"},
+      {"field": "feature", "x": 0.054, "y": 0.809, "w": 0.892, "h": 0.092, "color": "paper", "face": "accent_font", "align": "center", "shadow": true},
+      {"field": "box", "x": 0.0, "y": 0.917, "w": 1.0, "h": 0.083},
+      {"field": "kicker", "x": 0.051, "y": 0.95, "w": 0.446, "h": 0.015, "color": "paper", "face": "body_font", "tracking": 0.08},
+      {"field": "footer", "x": 0.512, "y": 0.95, "w": 0.437, "h": 0.015, "color": "paper", "face": "body_font", "align": "right", "tracking": 0.075}
+    ]
+  },
+  "银幕背面": {
+    "name": "银幕背面", "ink": "#F5F4EF", "accent": "#FA6741", "paper": "#181921",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.039, "color": "paper"},
+      {"field": "box", "x": 0.021, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "box", "x": 0.083, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "box", "x": 0.145, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "box", "x": 0.207, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "box", "x": 0.269, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "box", "x": 0.331, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "box", "x": 0.393, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "box", "x": 0.455, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "box", "x": 0.517, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "box", "x": 0.579, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "box", "x": 0.641, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "box", "x": 0.703, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "box", "x": 0.765, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "box", "x": 0.827, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "box", "x": 0.889, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "box", "x": 0.951, "y": 0.011, "w": 0.027, "h": 0.015},
+      {"field": "masthead", "x": 0.035, "y": 0.066, "w": 0.692, "h": 0.099, "face": "body_font", "tracking": -0.05, "stretch": true, "effects": {"finish": {"material": "拉丝银", "mix": 72, "bevel": 0.6, "specular": 15}}},
+      {"field": "issue", "x": 0.752, "y": 0.068, "w": 0.216, "h": 0.016, "color": "accent", "face": "body_font", "align": "right"},
+      {"field": "subtitle", "x": 0.752, "y": 0.103, "w": 0.216, "h": 0.015, "face": "body_font", "align": "right"},
+      {"field": "line", "x": 0.835, "y": 0.157, "w": 0.135, "h": 0.005, "color": "accent"},
+      {"field": "right", "x": 0.764, "y": 0.315, "w": 0.193, "h": 0.11, "align": "right", "shadow": true},
+      {"field": "right_note", "x": 0.739, "y": 0.446, "w": 0.219, "h": 0.039, "face": "accent_font", "align": "right", "shadow": true},
+      {"field": "box", "x": 0.0, "y": 0.755, "w": 0.442, "h": 0.04, "color": "paper"},
+      {"field": "kicker", "x": 0.037, "y": 0.767, "w": 0.367, "h": 0.015, "color": "accent", "face": "body_font", "tracking": 0.16},
+      {"field": "box", "x": 0.0, "y": 0.795, "w": 1.0, "h": 0.153, "color": "accent"},
+      {"field": "feature", "x": 0.034, "y": 0.814, "w": 0.929, "h": 0.114, "color": "paper", "align": "center", "tracking": -0.016, "stretch": true},
+      {"field": "box", "x": 0.0, "y": 0.948, "w": 1.0, "h": 0.052, "color": "paper"},
+      {"field": "footer", "x": 0.044, "y": 0.965, "w": 0.91, "h": 0.015, "face": "body_font", "align": "center", "tracking": 0.18}
+    ]
+  },
+  "樱桃节拍": {
+    "name": "樱桃节拍", "ink": "#FFF7E9", "accent": "#DF1048", "paper": "#64132C",
+    "blocks": [
+      {"field": "box", "x": 0.026, "y": 0.037, "w": 0.392, "h": 0.107, "color": "accent", "align": "center", "angle": -8},
+      {"field": "masthead", "x": 0.056, "y": 0.054, "w": 0.332, "h": 0.072, "face": "body_font", "align": "center", "tracking": -0.025, "stretch": true, "angle": -8},
+      {"field": "box", "x": 0.734, "y": 0.036, "w": 0.234, "h": 0.045},
+      {"field": "issue", "x": 0.751, "y": 0.049, "w": 0.199, "h": 0.018, "color": "paper", "face": "body_font", "align": "center"},
+      {"field": "kicker", "x": 0.931, "y": 0.135, "w": 0.032, "h": 0.247, "color": "paper", "face": "body_font", "align": "center", "tracking": 0.045, "angle": 90},
+      {"field": "feature", "x": 0.122, "y": 0.18, "w": 0.764, "h": 0.104, "face": "accent_font", "align": "center", "tracking": -0.045, "stretch": true, "shadow": true, "effects": {"warp": {"wave": 0.2, "waves": 2}, "finish": {"depth": 3.5, "direction": 55, "side": "#B90939"}}},
+      {"field": "box", "x": 0.0, "y": 0.946, "w": 1.0, "h": 0.054, "color": "paper"},
+      {"field": "footer", "x": 0.057, "y": 0.965, "w": 0.886, "h": 0.016, "face": "body_font", "align": "center", "tracking": 0.17}
+    ]
+  },
+  "雨后长街": {
+    "name": "雨后长街", "ink": "#F7F4E6", "accent": "#FE503F", "paper": "#1C1D1D",
+    "blocks": [
+      {"field": "feature", "x": 0.042, "y": 0.092, "w": 0.61, "h": 0.089, "face": "accent_font", "tracking": -0.04, "shadow": true},
+      {"field": "issue", "x": 0.71, "y": 0.104, "w": 0.247, "h": 0.018, "face": "body_font", "align": "right", "tracking": 0.085, "shadow": true},
+      {"field": "subtitle", "x": 0.662, "y": 0.144, "w": 0.295, "h": 0.015, "color": "accent", "face": "body_font", "align": "right", "tracking": 0.085, "shadow": true},
+      {"field": "line", "x": 0.048, "y": 0.206, "w": 0.006, "h": 0.423, "color": "accent", "behind": true},
+      {"field": "left", "x": 0.078, "y": 0.31, "w": 0.234, "h": 0.096, "face": "body_font", "tracking": -0.04, "shadow": true},
+      {"field": "left_note", "x": 0.08, "y": 0.433, "w": 0.215, "h": 0.039, "face": "accent_font", "shadow": true},
+      {"field": "kicker", "x": 0.051, "y": 0.665, "w": 0.268, "h": 0.017, "face": "body_font", "tracking": 0.01, "shadow": true},
+      {"field": "masthead", "x": 0.038, "y": 0.841, "w": 0.92, "h": 0.099, "color": "accent", "face": "body_font", "align": "center", "tracking": -0.028, "stretch": true, "shadow": true},
+      {"field": "footer", "x": 0.048, "y": 0.951, "w": 0.658, "h": 0.014, "face": "body_font", "tracking": 0.08, "shadow": true},
+      {"field": "line", "x": 0.743, "y": 0.958, "w": 0.215, "h": 0.003, "color": "accent"}
+    ]
+  },
+  "云上羊绒": {
+    "name": "云上羊绒", "ink": "#47362A", "accent": "#8E4331", "paper": "#FFFBF2",
+    "blocks": [
+      {"field": "masthead", "x": 0.6, "y": 0.051, "w": 0.341, "h": 0.111, "align": "right", "stretch": true},
+      {"field": "issue", "x": 0.064, "y": 0.057, "w": 0.331, "h": 0.017, "color": "accent", "tracking": 0.11},
+      {"field": "subtitle", "x": 0.064, "y": 0.096, "w": 0.36, "h": 0.015, "face": "body_font", "tracking": 0.12},
+      {"field": "line", "x": 0.626, "y": 0.191, "w": 0.317, "h": 0.0014},
+      {"field": "line", "x": 0.767, "y": 0.198, "w": 0.176, "h": 0.0014},
+      {"field": "right", "x": 0.738, "y": 0.269, "w": 0.199, "h": 0.298, "align": "right"},
+      {"field": "right_note", "x": 0.652, "y": 0.598, "w": 0.281, "h": 0.049, "color": "accent", "align": "right", "tracking": 0.075},
+      {"field": "box", "x": 0.0, "y": 0.85, "w": 1.0, "h": 0.15, "color": "paper"},
+      {"field": "feature", "x": 0.05, "y": 0.878, "w": 0.539, "h": 0.069, "face": "accent_font", "tracking": -0.03},
+      {"field": "line", "x": 0.612, "y": 0.883, "w": 0.002, "h": 0.064, "color": "accent"},
+      {"field": "footer", "x": 0.642, "y": 0.881, "w": 0.318, "h": 0.07, "tracking": 0.035}
+    ]
+  },
+  "留声孔雀": {
+    "name": "留声孔雀", "ink": "#FFF4D9", "accent": "#E0C268", "paper": "#0C312B",
+    "blocks": [
+      {"field": "masthead", "x": 0.054, "y": 0.034, "w": 0.892, "h": 0.144, "color": "accent", "align": "center", "tracking": 0.012, "stretch": true, "behind": true, "effects": {"warp": {"arc": 0.48}}},
+      {"field": "subtitle", "x": 0.047, "y": 0.234, "w": 0.023, "h": 0.335, "face": "body_font", "align": "center", "tracking": 0.23, "angle": -90, "shadow": true},
+      {"field": "issue", "x": 0.927, "y": 0.234, "w": 0.023, "h": 0.335, "face": "body_font", "align": "center", "tracking": 0.18, "angle": 90, "shadow": true},
+      {"field": "kicker", "x": 0.141, "y": 0.743, "w": 0.718, "h": 0.016, "color": "accent", "face": "body_font", "align": "center", "tracking": 0.2, "shadow": true},
+      {"field": "feature", "x": 0.103, "y": 0.78, "w": 0.794, "h": 0.102, "face": "accent_font", "align": "center", "stretch": true, "shadow": true},
+      {"field": "line", "x": 0.046, "y": 0.917, "w": 0.148, "h": 0.0012, "color": "accent"},
+      {"field": "line", "x": 0.046, "y": 0.925, "w": 0.148, "h": 0.0012, "color": "accent"},
+      {"field": "line", "x": 0.046, "y": 0.933, "w": 0.148, "h": 0.0012, "color": "accent"},
+      {"field": "line", "x": 0.046, "y": 0.941, "w": 0.148, "h": 0.0012, "color": "accent"},
+      {"field": "line", "x": 0.046, "y": 0.949, "w": 0.148, "h": 0.0012, "color": "accent"},
+      {"field": "line", "x": 0.806, "y": 0.917, "w": 0.148, "h": 0.0012, "color": "accent"},
+      {"field": "line", "x": 0.806, "y": 0.925, "w": 0.148, "h": 0.0012, "color": "accent"},
+      {"field": "line", "x": 0.806, "y": 0.933, "w": 0.148, "h": 0.0012, "color": "accent"},
+      {"field": "line", "x": 0.806, "y": 0.941, "w": 0.148, "h": 0.0012, "color": "accent"},
+      {"field": "line", "x": 0.806, "y": 0.949, "w": 0.148, "h": 0.0012, "color": "accent"},
+      {"field": "footer", "x": 0.209, "y": 0.92, "w": 0.582, "h": 0.024, "align": "center", "tracking": 0.07, "shadow": true}
+    ]
+  },
+  "罂粟花园": {
+    "name": "罂粟花园", "ink": "#542538", "accent": "#AE142E", "paper": "#FFEEE8",
+    "blocks": [
+      {"field": "masthead", "x": 0.036, "y": 0.035, "w": 0.626, "h": 0.127, "color": "accent", "face": "accent_font", "tracking": -0.035, "stretch": true, "behind": true},
+      {"field": "issue", "x": 0.719, "y": 0.052, "w": 0.231, "h": 0.018, "align": "right", "tracking": 0.12},
+      {"field": "subtitle", "x": 0.046, "y": 0.185, "w": 0.384, "h": 0.017, "face": "body_font", "tracking": 0.125},
+      {"field": "left", "x": 0.045, "y": 0.288, "w": 0.324, "h": 0.116, "tracking": -0.045},
+      {"field": "left_note", "x": 0.049, "y": 0.431, "w": 0.276, "h": 0.048, "face": "accent_font"},
+      {"field": "line", "x": 0.049, "y": 0.512, "w": 0.229, "h": 0.0013, "color": "accent"},
+      {"field": "kicker", "x": 0.049, "y": 0.534, "w": 0.303, "h": 0.016, "color": "accent", "face": "body_font", "tracking": 0.06},
+      {"field": "box", "x": 0.0, "y": 0.78, "w": 0.678, "h": 0.121, "color": "accent"},
+      {"field": "feature", "x": 0.04, "y": 0.803, "w": 0.595, "h": 0.069, "color": "paper", "tracking": -0.027, "stretch": true},
+      {"field": "footer", "x": 0.043, "y": 0.941, "w": 0.64, "h": 0.014, "face": "body_font", "tracking": 0.115},
+      {"field": "code", "x": 0.813, "y": 0.921, "w": 0.143, "h": 0.05}
+    ]
+  },
+  "碎光骑行": {
+    "name": "碎光骑行", "ink": "#FFFDDF", "accent": "#FF591F", "paper": "#1C2024",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 0.654, "h": 0.177, "color": "paper"},
+      {"field": "masthead", "x": 0.032, "y": 0.046, "w": 0.583, "h": 0.118, "face": "body_font", "tracking": -0.044, "stretch": true, "shadow": true, "effects": {"warp": {"shear": 0.34}}},
+      {"field": "line", "x": 0.675, "y": 0.053, "w": 0.039, "h": 0.106, "color": "accent", "align": "center", "angle": 15},
+      {"field": "line", "x": 0.738, "y": 0.053, "w": 0.039, "h": 0.106, "color": "accent", "align": "center", "angle": 15},
+      {"field": "line", "x": 0.801, "y": 0.053, "w": 0.039, "h": 0.106, "color": "accent", "align": "center", "angle": 15},
+      {"field": "line", "x": 0.864, "y": 0.053, "w": 0.039, "h": 0.106, "color": "accent", "align": "center", "angle": 15},
+      {"field": "line", "x": 0.927, "y": 0.053, "w": 0.039, "h": 0.106, "color": "accent", "align": "center", "angle": 15},
+      {"field": "subtitle", "x": 0.037, "y": 0.185, "w": 0.527, "h": 0.016, "face": "body_font", "tracking": 0.135, "shadow": true},
+      {"field": "issue", "x": 0.664, "y": 0.185, "w": 0.302, "h": 0.016, "color": "accent", "face": "body_font", "align": "right", "tracking": 0.095, "shadow": true},
+      {"field": "right", "x": 0.76, "y": 0.348, "w": 0.201, "h": 0.097, "face": "body_font", "align": "right", "tracking": -0.048, "shadow": true},
+      {"field": "right_note", "x": 0.764, "y": 0.463, "w": 0.196, "h": 0.039, "face": "accent_font", "align": "right", "shadow": true},
+      {"field": "box", "x": 0.037, "y": 0.772, "w": 0.922, "h": 0.14, "color": "paper", "align": "center", "angle": -6},
+      {"field": "feature", "x": 0.067, "y": 0.794, "w": 0.862, "h": 0.094, "face": "accent_font", "align": "center", "stretch": true, "angle": -6},
+      {"field": "footer", "x": 0.356, "y": 0.952, "w": 0.602, "h": 0.017, "face": "body_font", "align": "right", "tracking": 0.16, "shadow": true}
+    ]
+  },
+  "石膏与墨": {
+    "name": "石膏与墨", "ink": "#161616", "accent": "#AF231B", "paper": "#FFFDF5",
+    "blocks": [
+      {"field": "box", "x": 0.043, "y": 0.039, "w": 0.227, "h": 0.118, "color": "accent"},
+      {"field": "masthead", "x": 0.063, "y": 0.064, "w": 0.187, "h": 0.067, "color": "paper", "align": "center", "tracking": 0.025, "stretch": true},
+      {"field": "issue", "x": 0.046, "y": 0.175, "w": 0.228, "h": 0.016, "tracking": 0.065},
+      {"field": "subtitle", "x": 0.927, "y": 0.042, "w": 0.025, "h": 0.304, "face": "body_font", "align": "center", "tracking": 0.13, "angle": 90},
+      {"field": "kicker", "x": 0.05, "y": 0.801, "w": 0.425, "h": 0.019, "color": "paper", "tracking": 0.23, "shadow": true},
+      {"field": "feature", "x": 0.047, "y": 0.851, "w": 0.532, "h": 0.089, "color": "paper", "tracking": 0.105, "shadow": true},
+      {"field": "line", "x": 0.598, "y": 0.861, "w": 0.0016, "h": 0.082, "color": "paper"},
+      {"field": "footer", "x": 0.62, "y": 0.889, "w": 0.304, "h": 0.031, "color": "paper", "align": "right", "shadow": true},
+      {"field": "box", "x": 0.955, "y": 0.856, "w": 0.007, "h": 0.088, "color": "accent"}
+    ]
+  },
+  "日落球场": {
+    "name": "日落球场", "ink": "#FFFCDC", "accent": "#F1FA5A", "paper": "#134437",
+    "blocks": [
+      {"field": "box", "x": 0.03, "y": 0.027, "w": 0.94, "h": 0.097, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.121, "w": 0.936, "h": 0.003},
+      {"field": "line", "x": 0.45, "y": 0.03, "w": 0.002, "h": 0.092},
+      {"field": "line", "x": 0.716, "y": 0.03, "w": 0.002, "h": 0.092},
+      {"field": "masthead", "x": 0.049, "y": 0.047, "w": 0.38, "h": 0.056, "color": "accent", "face": "body_font", "align": "center", "tracking": -0.045, "stretch": true},
+      {"field": "subtitle", "x": 0.465, "y": 0.063, "w": 0.235, "h": 0.02, "face": "body_font", "align": "center", "tracking": 0.025},
+      {"field": "issue", "x": 0.731, "y": 0.062, "w": 0.222, "h": 0.022, "align": "center", "tracking": 0.02},
+      {"field": "right", "x": 0.733, "y": 0.223, "w": 0.223, "h": 0.106, "align": "right", "shadow": true},
+      {"field": "right_note", "x": 0.737, "y": 0.341, "w": 0.217, "h": 0.041, "face": "accent_font", "align": "right", "shadow": true},
+      {"field": "box", "x": 0.508, "y": 0.676, "w": 0.492, "h": 0.274, "color": "paper"},
+      {"field": "line", "x": 0.877, "y": 0.698, "w": 0.072, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.947, "y": 0.698, "w": 0.002, "h": 0.23, "color": "accent"},
+      {"field": "line", "x": 0.877, "y": 0.926, "w": 0.072, "h": 0.002, "color": "accent"},
+      {"field": "kicker", "x": 0.547, "y": 0.735, "w": 0.375, "h": 0.017, "color": "accent", "face": "body_font", "tracking": 0.085},
+      {"field": "feature", "x": 0.546, "y": 0.783, "w": 0.379, "h": 0.074, "face": "accent_font", "stretch": true},
+      {"field": "footer", "x": 0.55, "y": 0.879, "w": 0.369, "h": 0.016, "face": "body_font", "tracking": 0.075}
+    ]
+  },
+  "爵士散场": {
+    "name": "爵士散场", "ink": "#FFF3D5", "accent": "#F7C566", "paper": "#48101D",
+    "blocks": [
+      {"field": "subtitle", "x": 0.133, "y": 0.035, "w": 0.734, "h": 0.015, "face": "body_font", "align": "center", "tracking": 0.26, "shadow": true},
+      {"field": "masthead", "x": 0.08, "y": 0.078, "w": 0.84, "h": 0.104, "color": "accent", "align": "center", "tracking": 0.012, "stretch": true, "shadow": true, "metal": true},
+      {"field": "line", "x": 0.034, "y": 0.056, "w": 0.0022, "h": 0.147, "color": "accent"},
+      {"field": "line", "x": 0.044, "y": 0.068, "w": 0.0022, "h": 0.125, "color": "accent"},
+      {"field": "line", "x": 0.054, "y": 0.08, "w": 0.0022, "h": 0.103, "color": "accent"},
+      {"field": "line", "x": 0.964, "y": 0.056, "w": 0.0022, "h": 0.147, "color": "accent"},
+      {"field": "line", "x": 0.954, "y": 0.068, "w": 0.0022, "h": 0.125, "color": "accent"},
+      {"field": "line", "x": 0.944, "y": 0.08, "w": 0.0022, "h": 0.103, "color": "accent"},
+      {"field": "line", "x": 0.08, "y": 0.207, "w": 0.272, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.647, "y": 0.207, "w": 0.273, "h": 0.002, "color": "accent"},
+      {"field": "issue", "x": 0.357, "y": 0.196, "w": 0.285, "h": 0.021, "align": "center", "tracking": 0.07, "shadow": true},
+      {"field": "left", "x": 0.056, "y": 0.351, "w": 0.22, "h": 0.1, "face": "accent_font", "shadow": true},
+      {"field": "left_note", "x": 0.06, "y": 0.476, "w": 0.214, "h": 0.041, "shadow": true},
+      {"field": "box", "x": 0.125, "y": 0.742, "w": 0.75, "h": 0.224, "color": "paper"},
+      {"field": "line", "x": 0.143, "y": 0.756, "w": 0.714, "h": 0.0016, "color": "accent"},
+      {"field": "line", "x": 0.143, "y": 0.951, "w": 0.714, "h": 0.0016, "color": "accent"},
+      {"field": "kicker", "x": 0.23, "y": 0.777, "w": 0.54, "h": 0.015, "color": "accent", "face": "body_font", "align": "center", "tracking": 0.21},
+      {"field": "feature", "x": 0.176, "y": 0.807, "w": 0.648, "h": 0.089, "face": "accent_font", "align": "center", "stretch": true},
+      {"field": "footer", "x": 0.168, "y": 0.915, "w": 0.664, "h": 0.014, "color": "accent", "face": "body_font", "align": "center", "tracking": 0.145}
+    ]
+  },
+  "薄荷胶片": {
+    "name": "薄荷胶片", "ink": "#003E3D", "accent": "#E63D63", "paper": "#D2FBE6",
+    "blocks": [
+      {"field": "box", "x": 0.815, "y": 0.0, "w": 0.185, "h": 1.0, "color": "paper"},
+      {"field": "masthead", "x": 0.841, "y": 0.03, "w": 0.135, "h": 0.669, "face": "body_font", "align": "center", "tracking": -0.052, "stretch": true, "angle": 90},
+      {"field": "line", "x": 0.839, "y": 0.737, "w": 0.136, "h": 0.003},
+      {"field": "issue", "x": 0.85, "y": 0.768, "w": 0.115, "h": 0.206, "color": "accent", "face": "body_font", "align": "center", "tracking": 0.055, "angle": 90},
+      {"field": "box", "x": 0.036, "y": 0.032, "w": 0.347, "h": 0.048},
+      {"field": "subtitle", "x": 0.051, "y": 0.046, "w": 0.317, "h": 0.019, "color": "paper", "face": "body_font", "align": "center", "tracking": 0.11},
+      {"field": "kicker", "x": 0.642, "y": 0.162, "w": 0.042, "h": 0.432, "face": "body_font", "align": "center", "tracking": 0.12, "angle": 90},
+      {"field": "feature", "x": 0.043, "y": 0.783, "w": 0.728, "h": 0.125, "color": "paper", "face": "accent_font", "align": "center", "tracking": -0.046, "stretch": true},
+      {"field": "feature", "x": 0.033, "y": 0.775, "w": 0.728, "h": 0.125, "color": "accent", "face": "accent_font", "align": "center", "tracking": -0.046, "stretch": true},
+      {"field": "footer", "x": 0.333, "y": 0.943, "w": 0.415, "h": 0.016, "face": "body_font", "align": "right", "tracking": 0.185}
+    ]
+  },
+  "海岸建筑": {
+    "name": "海岸建筑", "ink": "#163967", "accent": "#024ACA", "paper": "#F9F7EB",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 0.603, "h": 0.132, "color": "accent"},
+      {"field": "box", "x": 0.0, "y": 0.132, "w": 0.431, "h": 0.06, "color": "accent"},
+      {"field": "box", "x": 0.0, "y": 0.192, "w": 0.281, "h": 0.053, "color": "accent"},
+      {"field": "masthead", "x": 0.035, "y": 0.029, "w": 0.533, "h": 0.074, "color": "paper", "face": "body_font", "tracking": -0.048, "stretch": true},
+      {"field": "subtitle", "x": 0.037, "y": 0.149, "w": 0.36, "h": 0.018, "color": "paper", "face": "body_font", "tracking": 0.12},
+      {"field": "issue", "x": 0.036, "y": 0.207, "w": 0.222, "h": 0.016, "color": "paper", "face": "body_font", "tracking": 0.04},
+      {"field": "left", "x": 0.039, "y": 0.34, "w": 0.226, "h": 0.104, "tracking": -0.03},
+      {"field": "left_note", "x": 0.04, "y": 0.474, "w": 0.207, "h": 0.043, "face": "body_font"},
+      {"field": "box", "x": 0.0, "y": 0.652, "w": 0.531, "h": 0.206, "color": "paper"},
+      {"field": "line", "x": 0.02, "y": 0.665, "w": 0.035, "h": 0.002},
+      {"field": "line", "x": 0.02, "y": 0.665, "w": 0.002, "h": 0.027},
+      {"field": "feature", "x": 0.034, "y": 0.69, "w": 0.466, "h": 0.073, "color": "accent", "tracking": -0.04, "stretch": true},
+      {"field": "footer", "x": 0.037, "y": 0.81, "w": 0.407, "h": 0.018, "face": "body_font", "tracking": 0.055},
+      {"field": "line", "x": 0.475, "y": 0.842, "w": 0.037, "h": 0.002},
+      {"field": "line", "x": 0.51, "y": 0.817, "w": 0.002, "h": 0.027}
+    ]
+  },
+  "丝绒夜宴": {
+    "name": "丝绒夜宴", "ink": "#FDF2DF", "accent": "#E7C47A", "paper": "#12100F",
+    "blocks": [
+      {"field": "line", "x": 0.042, "y": 0.036, "w": 0.916, "h": 0.0015, "color": "accent"},
+      {"field": "line", "x": 0.042, "y": 0.039, "w": 0.0015, "h": 0.925, "color": "accent"},
+      {"field": "line", "x": 0.957, "y": 0.039, "w": 0.0015, "h": 0.925, "color": "accent"},
+      {"field": "line", "x": 0.042, "y": 0.964, "w": 0.916, "h": 0.0015, "color": "accent"},
+      {"field": "masthead", "x": 0.265, "y": 0.057, "w": 0.47, "h": 0.055, "align": "center", "tracking": 0.125, "stretch": true},
+      {"field": "subtitle", "x": 0.897, "y": 0.673, "w": 0.018, "h": 0.214, "color": "accent", "face": "body_font", "align": "center", "tracking": 0.15, "angle": 90},
+      {"field": "issue", "x": 0.076, "y": 0.665, "w": 0.019, "h": 0.227, "face": "body_font", "align": "center", "tracking": 0.115, "angle": -90},
+      {"field": "kicker", "x": 0.177, "y": 0.657, "w": 0.646, "h": 0.016, "face": "body_font", "align": "center", "tracking": 0.28, "shadow": true},
+      {"field": "feature", "x": 0.155, "y": 0.704, "w": 0.683, "h": 0.127, "color": "accent", "face": "accent_font", "align": "center", "tracking": -0.055, "stretch": true, "effects": {"finish": {"material": "鎏金", "mix": 66, "bevel": 0.55, "specular": 12}}},
+      {"field": "footer", "x": 0.335, "y": 0.865, "w": 0.37, "h": 0.013, "align": "center", "tracking": 0.125, "shadow": true}
+    ]
+  },
+  "冰河日记": {
+    "name": "冰河日记", "ink": "#173652", "accent": "#FF6728", "paper": "#FFFEF2",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.115, "color": "paper"},
+      {"field": "masthead", "x": 0.036, "y": 0.024, "w": 0.535, "h": 0.068, "face": "body_font", "tracking": -0.048, "stretch": true},
+      {"field": "issue", "x": 0.681, "y": 0.026, "w": 0.282, "h": 0.019, "align": "right", "tracking": 0.08},
+      {"field": "subtitle", "x": 0.594, "y": 0.069, "w": 0.368, "h": 0.015, "face": "body_font", "align": "right", "tracking": 0.095},
+      {"field": "box", "x": 0.0, "y": 0.115, "w": 1.0, "h": 0.009, "color": "accent"},
+      {"field": "line", "x": 0.037, "y": 0.22, "w": 0.044, "h": 0.002},
+      {"field": "line", "x": 0.037, "y": 0.254, "w": 0.023, "h": 0.002},
+      {"field": "line", "x": 0.037, "y": 0.288, "w": 0.023, "h": 0.002},
+      {"field": "line", "x": 0.037, "y": 0.322, "w": 0.023, "h": 0.002},
+      {"field": "line", "x": 0.037, "y": 0.356, "w": 0.044, "h": 0.002},
+      {"field": "line", "x": 0.037, "y": 0.39, "w": 0.023, "h": 0.002},
+      {"field": "line", "x": 0.037, "y": 0.424, "w": 0.023, "h": 0.002},
+      {"field": "line", "x": 0.037, "y": 0.458, "w": 0.023, "h": 0.002},
+      {"field": "line", "x": 0.037, "y": 0.492, "w": 0.044, "h": 0.002},
+      {"field": "line", "x": 0.037, "y": 0.526, "w": 0.023, "h": 0.002},
+      {"field": "line", "x": 0.037, "y": 0.56, "w": 0.023, "h": 0.002},
+      {"field": "line", "x": 0.037, "y": 0.594, "w": 0.023, "h": 0.002},
+      {"field": "line", "x": 0.037, "y": 0.628, "w": 0.044, "h": 0.002},
+      {"field": "kicker", "x": 0.048, "y": 0.768, "w": 0.434, "h": 0.018, "color": "paper", "face": "body_font", "tracking": 0.12, "shadow": true},
+      {"field": "feature", "x": 0.04, "y": 0.809, "w": 0.909, "h": 0.1, "color": "paper", "face": "body_font", "tracking": -0.044, "stretch": true, "shadow": true},
+      {"field": "box", "x": 0.0, "y": 0.937, "w": 1.0, "h": 0.063},
+      {"field": "footer", "x": 0.047, "y": 0.96, "w": 0.631, "h": 0.016, "color": "paper", "face": "body_font", "tracking": 0.17},
+      {"field": "box", "x": 0.843, "y": 0.959, "w": 0.111, "h": 0.017, "color": "accent"}
+    ]
+  },
+  "紫罗兰时间": {
+    "name": "紫罗兰时间", "ink": "#431669", "accent": "#A30056", "paper": "#F7E6FD",
+    "blocks": [
+      {"field": "masthead", "x": 0.037, "y": 0.043, "w": 0.741, "h": 0.104, "tracking": -0.018, "stretch": true, "behind": true},
+      {"field": "issue", "x": 0.901, "y": 0.041, "w": 0.039, "h": 0.206, "color": "accent", "face": "body_font", "align": "center", "tracking": 0.045, "angle": 90},
+      {"field": "line", "x": 0.042, "y": 0.174, "w": 0.154, "h": 0.006, "color": "accent"},
+      {"field": "subtitle", "x": 0.218, "y": 0.166, "w": 0.37, "h": 0.019, "face": "body_font", "tracking": 0.115},
+      {"field": "left", "x": 0.046, "y": 0.269, "w": 0.261, "h": 0.135, "color": "accent", "face": "accent_font", "tracking": -0.035},
+      {"field": "left_note", "x": 0.049, "y": 0.424, "w": 0.254, "h": 0.048},
+      {"field": "line", "x": 0.067, "y": 0.627, "w": 0.278, "h": 0.002, "align": "center", "angle": -20},
+      {"field": "kicker", "x": 0.044, "y": 0.568, "w": 0.286, "h": 0.017, "face": "body_font", "align": "center", "tracking": 0.025, "angle": -20},
+      {"field": "box", "x": 0.366, "y": 0.843, "w": 0.634, "h": 0.157},
+      {"field": "feature", "x": 0.397, "y": 0.868, "w": 0.563, "h": 0.069, "color": "paper", "face": "accent_font", "align": "center", "stretch": true},
+      {"field": "footer", "x": 0.398, "y": 0.958, "w": 0.56, "h": 0.014, "color": "paper", "face": "body_font", "align": "center", "tracking": 0.155}
+    ]
+  },
+  "零点退房": {
+    "name": "零点退房", "ink": "#FFF4DA", "accent": "#F3C170", "paper": "#230F13",
+    "blocks": [
+      {"field": "line", "x": 0.058, "y": 0.054, "w": 0.002, "h": 0.869, "color": "accent"},
+      {"field": "line", "x": 0.066, "y": 0.054, "w": 0.002, "h": 0.501, "color": "accent"},
+      {"field": "line", "x": 0.058, "y": 0.054, "w": 0.297, "h": 0.002, "color": "accent"},
+      {"field": "masthead", "x": 0.09, "y": 0.078, "w": 0.285, "h": 0.015, "color": "accent", "face": "body_font", "tracking": 0.19},
+      {"field": "issue", "x": 0.09, "y": 0.12, "w": 0.228, "h": 0.092, "color": "accent", "metal": true},
+      {"field": "subtitle", "x": 0.093, "y": 0.233, "w": 0.252, "h": 0.019, "tracking": 0.28},
+      {"field": "line", "x": 0.091, "y": 0.275, "w": 0.103, "h": 0.002},
+      {"field": "left_note", "x": 0.091, "y": 0.295, "w": 0.32, "h": 0.024, "face": "accent_font"},
+      {"field": "left", "x": 0.085, "y": 0.582, "w": 0.358, "h": 0.258, "align": "center", "tracking": 0.02, "stretch": true, "shadow": true},
+      {"field": "feature", "x": 0.089, "y": 0.862, "w": 0.359, "h": 0.021, "color": "accent", "face": "body_font", "tracking": 0.12},
+      {"field": "line", "x": 0.058, "y": 0.92, "w": 0.882, "h": 0.002, "color": "accent"},
+      {"field": "footer", "x": 0.059, "y": 0.94, "w": 0.573, "h": 0.015, "face": "body_font", "tracking": 0.09},
+      {"field": "right", "x": 0.717, "y": 0.937, "w": 0.221, "h": 0.021, "color": "accent", "align": "right", "tracking": 0.12}
+    ]
+  },
+  "盐湖列车": {
+    "name": "盐湖列车", "ink": "#36212B", "accent": "#A13520", "paper": "#F8DDAB",
+    "blocks": [
+      {"field": "issue", "x": 0.045, "y": 0.04, "w": 0.185, "h": 0.018, "face": "body_font", "tracking": 0.15},
+      {"field": "masthead", "x": 0.244, "y": 0.039, "w": 0.512, "h": 0.02, "face": "body_font", "align": "center", "tracking": 0.2},
+      {"field": "subtitle", "x": 0.758, "y": 0.04, "w": 0.197, "h": 0.018, "face": "body_font", "align": "right", "tracking": 0.05},
+      {"field": "line", "x": 0.045, "y": 0.074, "w": 0.91, "h": 0.003},
+      {"field": "feature", "x": 0.039, "y": 0.093, "w": 0.922, "h": 0.137, "color": "accent", "align": "center", "tracking": -0.018, "stretch": true, "effects": {"finish": {"depth": 2.6, "direction": 90, "side": "#542829"}}},
+      {"field": "line", "x": 0.045, "y": 0.248, "w": 0.302, "h": 0.002},
+      {"field": "line", "x": 0.653, "y": 0.248, "w": 0.302, "h": 0.002},
+      {"field": "kicker", "x": 0.369, "y": 0.232, "w": 0.262, "h": 0.034, "align": "center", "tracking": 0.2},
+      {"field": "box", "x": 0.0, "y": 0.942, "w": 1.0, "h": 0.058},
+      {"field": "left", "x": 0.046, "y": 0.961, "w": 0.263, "h": 0.019, "color": "paper", "face": "body_font", "tracking": 0.21},
+      {"field": "footer", "x": 0.325, "y": 0.964, "w": 0.629, "h": 0.014, "color": "paper", "face": "body_font", "align": "right", "tracking": 0.13}
+    ]
+  },
+  "雾中来信": {
+    "name": "雾中来信", "ink": "#132F45", "accent": "#9C4534", "paper": "#EBF1EB",
+    "blocks": [
+      {"field": "line", "x": 0.926, "y": 0.044, "w": 0.0016, "h": 0.609},
+      {"field": "right_note", "x": 0.771, "y": 0.05, "w": 0.125, "h": 0.176, "color": "accent", "align": "right"},
+      {"field": "right", "x": 0.754, "y": 0.267, "w": 0.146, "h": 0.454, "align": "center"},
+      {"field": "masthead", "x": 0.69, "y": 0.267, "w": 0.031, "h": 0.454, "face": "accent_font", "align": "center", "tracking": 0.075, "stretch": true, "angle": -90},
+      {"field": "box", "x": 0.7, "y": 0.758, "w": 0.196, "h": 0.046, "color": "accent"},
+      {"field": "issue", "x": 0.709, "y": 0.765, "w": 0.178, "h": 0.031, "color": "paper", "align": "center", "tracking": 0.09},
+      {"field": "feature", "x": 0.679, "y": 0.835, "w": 0.219, "h": 0.02, "align": "right", "tracking": 0.34},
+      {"field": "box", "x": 0.0, "y": 0.934, "w": 1.0, "h": 0.066},
+      {"field": "footer", "x": 0.046, "y": 0.958, "w": 0.397, "h": 0.017, "color": "paper", "face": "body_font", "tracking": 0.18},
+      {"field": "subtitle", "x": 0.48, "y": 0.96, "w": 0.474, "h": 0.014, "color": "paper", "face": "body_font", "align": "right", "tracking": 0.12}
+    ]
+  },
+  "井底来电": {
+    "name": "井底来电", "ink": "#F8FAE3", "accent": "#D9F044", "paper": "#090E0D",
+    "blocks": [
+      {"field": "masthead", "x": 0.044, "y": 0.042, "w": 0.143, "h": 0.044, "color": "accent", "face": "body_font"},
+      {"field": "line", "x": 0.217, "y": 0.062, "w": 0.464, "h": 0.002, "color": "accent"},
+      {"field": "issue", "x": 0.707, "y": 0.042, "w": 0.247, "h": 0.044, "color": "accent", "face": "body_font", "align": "right", "stretch": true},
+      {"field": "subtitle", "x": 0.198, "y": 0.837, "w": 0.604, "h": 0.023, "face": "body_font", "align": "center", "tracking": 0.23, "shadow": true},
+      {"field": "line", "x": 0.044, "y": 0.331, "w": 0.012, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.044, "y": 0.383, "w": 0.012, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.044, "y": 0.435, "w": 0.012, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.044, "y": 0.487, "w": 0.012, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.044, "y": 0.539, "w": 0.012, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.044, "y": 0.591, "w": 0.012, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.944, "y": 0.331, "w": 0.012, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.944, "y": 0.383, "w": 0.012, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.944, "y": 0.435, "w": 0.012, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.944, "y": 0.487, "w": 0.012, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.944, "y": 0.539, "w": 0.012, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.944, "y": 0.591, "w": 0.012, "h": 0.003, "color": "accent"},
+      {"field": "feature", "x": 0.062, "y": 0.141, "w": 0.876, "h": 0.152, "color": "accent", "face": "body_font", "align": "center", "tracking": -0.035, "stretch": true, "effects": {"warp": {"corners": [[0.15, 0.03], [0.85, 0.03], [1, 1], [0, 1]]}}},
+      {"field": "kicker", "x": 0.252, "y": 0.323, "w": 0.496, "h": 0.038, "align": "center", "tracking": 0.28},
+      {"field": "footer", "x": 0.075, "y": 0.931, "w": 0.85, "h": 0.015, "face": "body_font", "align": "center", "tracking": 0.11, "shadow": true}
+    ]
+  },
+  "青梅熟时": {
+    "name": "青梅熟时", "ink": "#223B23", "accent": "#BC4229", "paper": "#FFF4D5",
+    "blocks": [
+      {"field": "box", "x": 0.751, "y": 0.0, "w": 0.249, "h": 1.0, "color": "paper"},
+      {"field": "line", "x": 0.769, "y": 0.0, "w": 0.0015, "h": 1.0},
+      {"field": "masthead", "x": 0.791, "y": 0.04, "w": 0.181, "h": 0.037, "face": "accent_font", "align": "center", "tracking": -0.02, "stretch": true},
+      {"field": "feature", "x": 0.788, "y": 0.083, "w": 0.183, "h": 0.043, "color": "accent", "face": "accent_font", "align": "center", "stretch": true},
+      {"field": "issue", "x": 0.802, "y": 0.158, "w": 0.155, "h": 0.018, "align": "center", "tracking": 0.28},
+      {"field": "right", "x": 0.799, "y": 0.247, "w": 0.149, "h": 0.447, "align": "center"},
+      {"field": "line", "x": 0.872, "y": 0.726, "w": 0.0015, "h": 0.092, "color": "accent"},
+      {"field": "right_note", "x": 0.813, "y": 0.843, "w": 0.128, "h": 0.067, "color": "accent", "align": "center", "tracking": 0.22},
+      {"field": "subtitle", "x": 0.774, "y": 0.952, "w": 0.22, "h": 0.015, "face": "body_font", "align": "center", "tracking": 0.05}
+    ]
+  },
+  "尾灯以北": {
+    "name": "尾灯以北", "ink": "#F5F9FB", "accent": "#FF432D", "paper": "#0A101C",
+    "blocks": [
+      {"field": "issue", "x": 0.043, "y": 0.044, "w": 0.149, "h": 0.022, "face": "body_font", "tracking": 0.07, "shadow": true},
+      {"field": "subtitle", "x": 0.554, "y": 0.045, "w": 0.399, "h": 0.016, "face": "body_font", "align": "right", "tracking": 0.13, "shadow": true},
+      {"field": "line", "x": 0.0, "y": 0.707, "w": 0.179, "h": 0.006, "color": "accent"},
+      {"field": "line", "x": 0.0, "y": 0.718, "w": 0.118, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.0, "y": 0.726, "w": 0.069, "h": 0.002, "color": "accent"},
+      {"field": "kicker", "x": 0.219, "y": 0.701, "w": 0.513, "h": 0.022, "face": "body_font", "tracking": 0.24, "shadow": true},
+      {"field": "feature", "x": 0.046, "y": 0.742, "w": 0.912, "h": 0.113, "color": "accent", "face": "body_font", "align": "center", "tracking": -0.035, "stretch": true, "effects": {"warp": {"shear": 0.36}, "finish": {"glow": 2.2, "glow_color": "#EF230E99"}}},
+      {"field": "line", "x": 0.347, "y": 0.878, "w": 0.653, "h": 0.004, "color": "accent"},
+      {"field": "line", "x": 0.736, "y": 0.89, "w": 0.264, "h": 0.002, "color": "accent"},
+      {"field": "masthead", "x": 0.051, "y": 0.879, "w": 0.258, "h": 0.039, "tracking": 0.09, "stretch": true},
+      {"field": "footer", "x": 0.333, "y": 0.938, "w": 0.617, "h": 0.015, "face": "body_font", "align": "right", "tracking": 0.1}
+    ]
+  },
+  "最后一班渡船": {
+    "name": "最后一班渡船", "ink": "#FCF6E4", "accent": "#FFC53E", "paper": "#112733",
+    "blocks": [
+      {"field": "issue", "x": 0.056, "y": 0.054, "w": 0.202, "h": 0.024, "color": "accent", "face": "body_font", "tracking": 0.11, "shadow": true},
+      {"field": "line", "x": 0.054, "y": 0.099, "w": 0.208, "h": 0.002, "color": "accent"},
+      {"field": "subtitle", "x": 0.054, "y": 0.12, "w": 0.226, "h": 0.017, "tracking": 0.2, "shadow": true},
+      {"field": "masthead", "x": 0.052, "y": 0.283, "w": 0.202, "h": 0.048, "tracking": 0.05, "shadow": true},
+      {"field": "feature", "x": 0.045, "y": 0.346, "w": 0.363, "h": 0.091, "tracking": -0.03, "stretch": true, "shadow": true},
+      {"field": "left", "x": 0.082, "y": 0.448, "w": 0.367, "h": 0.092, "color": "accent", "face": "accent_font", "align": "center", "tracking": -0.04, "stretch": true, "angle": -9, "shadow": true},
+      {"field": "kicker", "x": 0.057, "y": 0.608, "w": 0.41, "h": 0.036, "tracking": 0.15, "shadow": true},
+      {"field": "left_note", "x": 0.058, "y": 0.686, "w": 0.346, "h": 0.058, "face": "accent_font", "shadow": true},
+      {"field": "box", "x": 0.055, "y": 0.907, "w": 0.248, "h": 0.051, "color": "accent"},
+      {"field": "right", "x": 0.067, "y": 0.918, "w": 0.221, "h": 0.027, "color": "paper", "align": "center", "tracking": 0.1},
+      {"field": "footer", "x": 0.323, "y": 0.924, "w": 0.55, "h": 0.018, "face": "body_font", "tracking": 0.14, "shadow": true}
+    ]
+  },
+  "失重练习": {
+    "name": "失重练习", "ink": "#172F4D", "accent": "#DA4B1E", "paper": "#F2F7F8",
+    "blocks": [
+      {"field": "line", "x": 0.048, "y": 0.054, "w": 0.027, "h": 0.002},
+      {"field": "line", "x": 0.06, "y": 0.045, "w": 0.0025, "h": 0.02},
+      {"field": "line", "x": 0.925, "y": 0.054, "w": 0.027, "h": 0.002},
+      {"field": "line", "x": 0.937, "y": 0.045, "w": 0.0025, "h": 0.02},
+      {"field": "masthead", "x": 0.16, "y": 0.047, "w": 0.68, "h": 0.017, "face": "body_font", "align": "center", "tracking": 0.33},
+      {"field": "box", "x": 0.0, "y": 0.627, "w": 1.0, "h": 0.068},
+      {"field": "left", "x": 0.045, "y": 0.64, "w": 0.075, "h": 0.041, "color": "paper", "face": "body_font", "align": "center", "tracking": 0.12},
+      {"field": "line", "x": 0.048, "y": 0.66, "w": 0.068, "h": 0.002, "color": "accent"},
+      {"field": "issue", "x": 0.561, "y": 0.651, "w": 0.375, "h": 0.019, "color": "paper", "face": "body_font", "align": "right", "tracking": 0.17},
+      {"field": "box", "x": 0.0, "y": 0.693, "w": 1.0, "h": 0.307, "color": "paper"},
+      {"field": "line", "x": 0.045, "y": 0.72, "w": 0.91, "h": 0.002},
+      {"field": "feature", "x": 0.039, "y": 0.742, "w": 0.923, "h": 0.112, "face": "body_font", "align": "center", "tracking": 0.13, "stretch": true},
+      {"field": "kicker", "x": 0.049, "y": 0.889, "w": 0.292, "h": 0.034, "color": "accent", "tracking": 0.14},
+      {"field": "subtitle", "x": 0.392, "y": 0.899, "w": 0.554, "h": 0.019, "face": "body_font", "align": "right", "tracking": 0.14},
+      {"field": "line", "x": 0.045, "y": 0.948, "w": 0.91, "h": 0.002},
+      {"field": "footer", "x": 0.048, "y": 0.964, "w": 0.902, "h": 0.013, "face": "body_font", "tracking": 0.12}
+    ]
+  },
+  "未显影": {
+    "name": "未显影", "ink": "#F8F5E7", "accent": "#FF5C35", "paper": "#11110F",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 0.076, "h": 1.0, "color": "accent"},
+      {"field": "box", "x": 0.019, "y": 0.037, "w": 0.038, "h": 0.028, "color": "paper"},
+      {"field": "box", "x": 0.019, "y": 0.125, "w": 0.038, "h": 0.028, "color": "paper"},
+      {"field": "box", "x": 0.019, "y": 0.213, "w": 0.038, "h": 0.028, "color": "paper"},
+      {"field": "box", "x": 0.019, "y": 0.301, "w": 0.038, "h": 0.028, "color": "paper"},
+      {"field": "box", "x": 0.019, "y": 0.389, "w": 0.038, "h": 0.028, "color": "paper"},
+      {"field": "box", "x": 0.019, "y": 0.477, "w": 0.038, "h": 0.028, "color": "paper"},
+      {"field": "box", "x": 0.019, "y": 0.565, "w": 0.038, "h": 0.028, "color": "paper"},
+      {"field": "box", "x": 0.019, "y": 0.653, "w": 0.038, "h": 0.028, "color": "paper"},
+      {"field": "box", "x": 0.019, "y": 0.741, "w": 0.038, "h": 0.028, "color": "paper"},
+      {"field": "box", "x": 0.019, "y": 0.829, "w": 0.038, "h": 0.028, "color": "paper"},
+      {"field": "box", "x": 0.019, "y": 0.917, "w": 0.038, "h": 0.028, "color": "paper"},
+      {"field": "feature", "x": 0.108, "y": 0.05, "w": 0.145, "h": 0.743, "face": "body_font", "align": "center", "tracking": -0.015, "stretch": true, "angle": -90, "shadow": true},
+      {"field": "issue", "x": 0.117, "y": 0.824, "w": 0.143, "h": 0.025, "color": "accent", "face": "body_font", "align": "center", "tracking": 0.04},
+      {"field": "masthead", "x": 0.31, "y": 0.744, "w": 0.393, "h": 0.085, "tracking": 0.06, "stretch": true, "shadow": true},
+      {"field": "line", "x": 0.311, "y": 0.85, "w": 0.637, "h": 0.003, "color": "accent"},
+      {"field": "kicker", "x": 0.312, "y": 0.877, "w": 0.506, "h": 0.022, "face": "body_font", "tracking": 0.19, "shadow": true},
+      {"field": "right", "x": 0.844, "y": 0.865, "w": 0.105, "h": 0.04, "color": "accent", "face": "body_font", "align": "right", "stretch": true},
+      {"field": "footer", "x": 0.123, "y": 0.947, "w": 0.817, "h": 0.015, "face": "body_font", "tracking": 0.11}
+    ]
+  },
+  "赤土邮路": {
+    "name": "赤土邮路", "ink": "#0F355D", "accent": "#8F2B11", "paper": "#FFF2D5",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.026, "color": "paper"},
+      {"field": "box", "x": -0.015, "y": -0.02, "w": 0.036, "h": 0.047, "color": "accent", "angle": 29},
+      {"field": "box", "x": 0.065, "y": -0.02, "w": 0.036, "h": 0.047, "angle": 29},
+      {"field": "box", "x": 0.145, "y": -0.02, "w": 0.036, "h": 0.047, "color": "accent", "angle": 29},
+      {"field": "box", "x": 0.225, "y": -0.02, "w": 0.036, "h": 0.047, "angle": 29},
+      {"field": "box", "x": 0.305, "y": -0.02, "w": 0.036, "h": 0.047, "color": "accent", "angle": 29},
+      {"field": "box", "x": 0.385, "y": -0.02, "w": 0.036, "h": 0.047, "angle": 29},
+      {"field": "box", "x": 0.465, "y": -0.02, "w": 0.036, "h": 0.047, "color": "accent", "angle": 29},
+      {"field": "box", "x": 0.545, "y": -0.02, "w": 0.036, "h": 0.047, "angle": 29},
+      {"field": "box", "x": 0.625, "y": -0.02, "w": 0.036, "h": 0.047, "color": "accent", "angle": 29},
+      {"field": "box", "x": 0.705, "y": -0.02, "w": 0.036, "h": 0.047, "angle": 29},
+      {"field": "box", "x": 0.785, "y": -0.02, "w": 0.036, "h": 0.047, "color": "accent", "angle": 29},
+      {"field": "box", "x": 0.865, "y": -0.02, "w": 0.036, "h": 0.047, "angle": 29},
+      {"field": "box", "x": 0.945, "y": -0.02, "w": 0.036, "h": 0.047, "color": "accent", "angle": 29},
+      {"field": "box", "x": 1.025, "y": -0.02, "w": 0.036, "h": 0.047, "angle": 29},
+      {"field": "masthead", "x": 0.046, "y": 0.061, "w": 0.468, "h": 0.099, "face": "body_font", "tracking": -0.025, "stretch": true},
+      {"field": "feature", "x": 0.239, "y": 0.172, "w": 0.467, "h": 0.076, "color": "accent", "tracking": 0.015, "stretch": true},
+      {"field": "line", "x": 0.045, "y": 0.211, "w": 0.17, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.045, "y": 0.22, "w": 0.17, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.045, "y": 0.229, "w": 0.17, "h": 0.002, "color": "accent"},
+      {"field": "issue", "x": 0.699, "y": 0.065, "w": 0.252, "h": 0.038, "face": "accent_font", "align": "right", "tracking": 0.06},
+      {"field": "subtitle", "x": 0.706, "y": 0.125, "w": 0.245, "h": 0.019, "face": "body_font", "align": "right", "tracking": 0.22},
+      {"field": "box", "x": 0.816, "y": 0.676, "w": 0.184, "h": 0.252, "color": "paper"},
+      {"field": "right", "x": 0.855, "y": 0.69, "w": 0.078, "h": 0.226, "color": "accent", "align": "center"},
+      {"field": "footer", "x": 0.535, "y": 0.288, "w": 0.418, "h": 0.024, "align": "right", "tracking": 0.05}
+    ]
+  },
+  "窗下的雪": {
+    "name": "窗下的雪", "ink": "#FFF9F0", "accent": "#C6DCE4", "paper": "#12191F",
+    "blocks": [
+      {"field": "masthead", "x": 0.18, "y": 0.048, "w": 0.528, "h": 0.018, "color": "paper", "face": "body_font", "align": "center", "tracking": 0.2},
+      {"field": "kicker", "x": 0.278, "y": 0.754, "w": 0.444, "h": 0.021, "align": "center", "tracking": 0.18, "shadow": true},
+      {"field": "feature", "x": 0.188, "y": 0.108, "w": 0.51, "h": 0.086, "color": "paper", "align": "center", "tracking": 0.26, "stretch": true},
+      {"field": "subtitle", "x": 0.19, "y": 0.224, "w": 0.512, "h": 0.038, "color": "paper", "face": "accent_font", "align": "center", "tracking": 0.018},
+      {"field": "line", "x": 0.433, "y": 0.795, "w": 0.134, "h": 0.0015, "color": "accent"},
+      {"field": "box", "x": 0.0, "y": 0.932, "w": 1.0, "h": 0.068, "color": "paper"},
+      {"field": "footer", "x": 0.065, "y": 0.958, "w": 0.87, "h": 0.016, "color": "accent", "face": "body_font", "align": "center", "tracking": 0.11}
+    ]
+  },
+  "醒在潮汐之前": {
+    "name": "醒在潮汐之前", "ink": "#EAF6DB", "accent": "#FFBD84", "paper": "#06363C",
+    "blocks": [
+      {"field": "line", "x": 0.911, "y": 0.084, "w": 0.052, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.942, "y": 0.106, "w": 0.021, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.942, "y": 0.128, "w": 0.021, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.942, "y": 0.15, "w": 0.021, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.911, "y": 0.172, "w": 0.052, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.942, "y": 0.194, "w": 0.021, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.942, "y": 0.216, "w": 0.021, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.942, "y": 0.238, "w": 0.021, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.911, "y": 0.26, "w": 0.052, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.942, "y": 0.282, "w": 0.021, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.942, "y": 0.304, "w": 0.021, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.942, "y": 0.326, "w": 0.021, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.911, "y": 0.348, "w": 0.052, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.942, "y": 0.37, "w": 0.021, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.942, "y": 0.392, "w": 0.021, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.942, "y": 0.414, "w": 0.021, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.911, "y": 0.436, "w": 0.052, "h": 0.002, "color": "accent"},
+      {"field": "issue", "x": 0.724, "y": 0.076, "w": 0.16, "h": 0.02, "color": "accent", "face": "body_font", "align": "right", "tracking": 0.15, "shadow": true},
+      {"field": "subtitle", "x": 0.841, "y": 0.214, "w": 0.027, "h": 0.228, "face": "body_font", "align": "center", "tracking": 0.19, "angle": 90},
+      {"field": "right", "x": 0.709, "y": 0.31, "w": 0.111, "h": 0.462, "align": "center", "shadow": true},
+      {"field": "masthead", "x": 0.05, "y": 0.782, "w": 0.375, "h": 0.063, "color": "accent", "face": "accent_font", "stretch": true, "shadow": true},
+      {"field": "feature", "x": 0.048, "y": 0.86, "w": 0.904, "h": 0.085, "align": "center", "tracking": 0.15, "stretch": true, "effects": {"warp": {"wave": 0.13, "waves": 1}}},
+      {"field": "footer", "x": 0.5, "y": 0.809, "w": 0.452, "h": 0.02, "align": "right", "tracking": 0.27, "shadow": true}
+    ]
+  },
+  "一人巡演": {
+    "name": "一人巡演", "ink": "#FFF1CF", "accent": "#EDBA63", "paper": "#441B1A",
+    "blocks": [
+      {"field": "line", "x": 0.029, "y": 0.027, "w": 0.942, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.029, "y": 0.027, "w": 0.002, "h": 0.946, "color": "accent"},
+      {"field": "line", "x": 0.969, "y": 0.027, "w": 0.002, "h": 0.946, "color": "accent"},
+      {"field": "line", "x": 0.029, "y": 0.971, "w": 0.942, "h": 0.002, "color": "accent"},
+      {"field": "masthead", "x": 0.168, "y": 0.049, "w": 0.664, "h": 0.017, "face": "body_font", "align": "center", "tracking": 0.19},
+      {"field": "feature", "x": 0.184, "y": 0.084, "w": 0.632, "h": 0.129, "color": "accent", "align": "center", "tracking": 0.13, "stretch": true, "effects": {"warp": {"arc": 0.28}, "finish": {"material": "鎏金", "mix": 38, "depth": 2.9, "direction": 90, "side": "#4C1F16", "bevel": 0.7, "specular": 20}}},
+      {"field": "subtitle", "x": 0.232, "y": 0.217, "w": 0.536, "h": 0.029, "face": "accent_font", "align": "center", "tracking": 0.04, "shadow": true},
+      {"field": "left", "x": 0.055, "y": 0.393, "w": 0.119, "h": 0.116, "color": "accent", "align": "center"},
+      {"field": "left_note", "x": 0.055, "y": 0.527, "w": 0.119, "h": 0.02, "align": "center", "tracking": 0.28},
+      {"field": "right", "x": 0.826, "y": 0.393, "w": 0.119, "h": 0.116, "color": "accent", "align": "center"},
+      {"field": "right_note", "x": 0.826, "y": 0.527, "w": 0.119, "h": 0.02, "align": "center", "tracking": 0.28},
+      {"field": "box", "x": 0.141, "y": 0.918, "w": 0.718, "h": 0.054, "color": "paper"},
+      {"field": "line", "x": 0.141, "y": 0.918, "w": 0.718, "h": 0.0018, "color": "accent"},
+      {"field": "kicker", "x": 0.159, "y": 0.936, "w": 0.682, "h": 0.019, "align": "center", "tracking": 0.16}
+    ]
+  },
+  "八月旧址": {
+    "name": "八月旧址", "ink": "#FAF6DC", "accent": "#E4693D", "paper": "#143251",
+    "blocks": [
+      {"field": "masthead", "x": 0.04, "y": 0.048, "w": 0.67, "h": 0.094, "face": "body_font", "tracking": -0.027, "stretch": true, "shadow": true},
+      {"field": "box", "x": 0.752, "y": 0.0, "w": 0.248, "h": 0.225, "color": "paper"},
+      {"field": "issue", "x": 0.773, "y": 0.043, "w": 0.202, "h": 0.11, "align": "center", "tracking": -0.04},
+      {"field": "subtitle", "x": 0.774, "y": 0.179, "w": 0.2, "h": 0.02, "face": "body_font", "align": "center", "tracking": 0.25},
+      {"field": "line", "x": 0.044, "y": 0.162, "w": 0.669, "h": 0.003},
+      {"field": "box", "x": 0.752, "y": 0.225, "w": 0.248, "h": 0.495},
+      {"field": "feature", "x": 0.76, "y": 0.259, "w": 0.149, "h": 0.433, "color": "paper", "face": "body_font", "align": "center", "tracking": -0.03, "stretch": true, "angle": 90},
+      {"field": "line", "x": 0.93, "y": 0.254, "w": 0.004, "h": 0.44, "color": "paper"},
+      {"field": "box", "x": 0.641, "y": 0.72, "w": 0.359, "h": 0.086},
+      {"field": "kicker", "x": 0.665, "y": 0.745, "w": 0.297, "h": 0.036, "color": "paper", "align": "center", "tracking": 0.19},
+      {"field": "box", "x": 0.642, "y": 0.806, "w": 0.045, "h": 0.037, "color": "accent"},
+      {"field": "box", "x": 0.0, "y": 0.906, "w": 0.578, "h": 0.061, "color": "paper"},
+      {"field": "footer", "x": 0.04, "y": 0.924, "w": 0.493, "h": 0.024, "tracking": 0.18}
+    ]
+  },
+  "镜后有人": {
+    "name": "镜后有人", "ink": "#FFE8CA", "accent": "#F89E72", "paper": "#1B121E",
+    "blocks": [
+      {"field": "masthead", "x": 0.074, "y": 0.039, "w": 0.852, "h": 0.016, "face": "body_font", "align": "center", "tracking": 0.24, "shadow": true},
+      {"field": "kicker", "x": 0.145, "y": 0.674, "w": 0.71, "h": 0.021, "align": "center", "tracking": 0.29, "shadow": true},
+      {"field": "feature", "x": 0.137, "y": 0.743, "w": 0.726, "h": 0.107, "color": "#863F45", "align": "center", "tracking": 0.19, "stretch": true},
+      {"field": "feature", "x": 0.129, "y": 0.735, "w": 0.726, "h": 0.107, "color": "accent", "align": "center", "tracking": 0.19, "stretch": true, "effects": {"finish": {"material": "拉丝银", "mix": 21, "bevel": 1.2, "specular": 29, "glow": 2.1, "glow_color": "#F0916385"}}},
+      {"field": "subtitle", "x": 0.134, "y": 0.866, "w": 0.732, "h": 0.034, "face": "accent_font", "align": "center", "tracking": 0.035, "shadow": true},
+      {"field": "line", "x": 0.453, "y": 0.92, "w": 0.094, "h": 0.0016, "color": "accent"},
+      {"field": "footer", "x": 0.118, "y": 0.941, "w": 0.764, "h": 0.016, "face": "body_font", "align": "center", "tracking": 0.24}
+    ]
+  },
+  "夜场蓝调": {
+    "name": "夜场蓝调", "ink": "#FFF8DD", "accent": "#FFAE2D", "paper": "#071832",
+    "blocks": [
+      {"field": "masthead", "x": 0.044, "y": 0.062, "w": 0.354, "h": 0.123, "face": "body_font", "tracking": -0.025, "stretch": true, "shadow": true},
+      {"field": "feature", "x": 0.043, "y": 0.2, "w": 0.433, "h": 0.12, "color": "accent", "face": "body_font", "tracking": -0.04, "stretch": true, "shadow": true},
+      {"field": "left", "x": 0.046, "y": 0.335, "w": 0.352, "h": 0.125, "face": "body_font", "tracking": -0.02, "stretch": true, "shadow": true},
+      {"field": "line", "x": 0.045, "y": 0.483, "w": 0.344, "h": 0.009, "color": "accent"},
+      {"field": "line", "x": 0.045, "y": 0.503, "w": 0.254, "h": 0.009, "color": "accent"},
+      {"field": "line", "x": 0.045, "y": 0.523, "w": 0.164, "h": 0.009, "color": "accent"},
+      {"field": "kicker", "x": 0.047, "y": 0.581, "w": 0.368, "h": 0.047, "tracking": 0.11, "shadow": true},
+      {"field": "left_note", "x": 0.048, "y": 0.662, "w": 0.368, "h": 0.06, "face": "accent_font", "shadow": true},
+      {"field": "box", "x": 0.0, "y": 0.875, "w": 1.0, "h": 0.125, "color": "accent"},
+      {"field": "issue", "x": 0.042, "y": 0.907, "w": 0.304, "h": 0.062, "color": "paper", "face": "body_font", "tracking": -0.02},
+      {"field": "line", "x": 0.388, "y": 0.899, "w": 0.003, "h": 0.077, "color": "paper"},
+      {"field": "subtitle", "x": 0.422, "y": 0.902, "w": 0.531, "h": 0.024, "color": "paper", "face": "body_font", "tracking": 0.13},
+      {"field": "footer", "x": 0.424, "y": 0.95, "w": 0.535, "h": 0.017, "color": "paper", "face": "body_font", "tracking": 0.065}
+    ]
+  },
+  "荒原电流": {
+    "name": "荒原电流", "ink": "#121211", "accent": "#C93225", "paper": "#FAF6EA",
+    "blocks": [
+      {"field": "masthead", "x": 0.058, "y": 0.081, "w": 0.744, "h": 0.092, "color": "accent", "face": "body_font", "align": "center", "tracking": -0.02, "stretch": true, "angle": -7},
+      {"field": "masthead", "x": 0.049, "y": 0.072, "w": 0.744, "h": 0.092, "face": "body_font", "align": "center", "tracking": -0.02, "stretch": true, "angle": -7},
+      {"field": "feature", "x": 0.26, "y": 0.176, "w": 0.681, "h": 0.095, "face": "body_font", "align": "center", "tracking": -0.02, "stretch": true, "angle": -7},
+      {"field": "line", "x": 0.058, "y": 0.256, "w": 0.156, "h": 0.011, "color": "accent", "angle": -7},
+      {"field": "issue", "x": 0.811, "y": 0.046, "w": 0.145, "h": 0.027, "face": "body_font", "align": "right", "tracking": -0.01},
+      {"field": "box", "x": 0.797, "y": 0.564, "w": 0.203, "h": 0.282},
+      {"field": "right", "x": 0.851, "y": 0.586, "w": 0.089, "h": 0.235, "color": "paper", "align": "center"},
+      {"field": "box", "x": -0.003, "y": 0.371, "w": 0.213, "h": 0.067, "color": "accent", "angle": -7},
+      {"field": "kicker", "x": 0.019, "y": 0.388, "w": 0.155, "h": 0.032, "color": "paper", "face": "body_font", "align": "center", "tracking": 0.07, "stretch": true, "angle": -7},
+      {"field": "left", "x": 0.039, "y": 0.477, "w": 0.166, "h": 0.062, "face": "body_font", "tracking": 0.04, "stretch": true},
+      {"field": "box", "x": 0.0, "y": 0.962, "w": 1.0, "h": 0.038},
+      {"field": "footer", "x": 0.05, "y": 0.973, "w": 0.9, "h": 0.016, "color": "paper", "face": "body_font", "align": "center", "tracking": 0.11}
+    ]
+  },
+  "贴耳低唱": {
+    "name": "贴耳低唱", "ink": "#FFF1CF", "accent": "#F5B266", "paper": "#280F20",
+    "blocks": [
+      {"field": "masthead", "x": 0.077, "y": 0.025, "w": 0.846, "h": 0.018, "face": "body_font", "align": "center", "tracking": 0.18, "shadow": true},
+      {"field": "feature", "x": 0.061, "y": 0.718, "w": 0.826, "h": 0.135, "color": "accent", "face": "accent_font", "align": "center", "tracking": -0.025, "stretch": true, "angle": -4, "shadow": true},
+      {"field": "kicker", "x": 0.66, "y": 0.859, "w": 0.28, "h": 0.03, "align": "right", "tracking": 0.2, "shadow": true},
+      {"field": "box", "x": 0.0, "y": 0.901, "w": 1.0, "h": 0.099, "color": "paper"},
+      {"field": "line", "x": 0.061, "y": 0.903, "w": 0.878, "h": 0.0015, "color": "accent"},
+      {"field": "subtitle", "x": 0.061, "y": 0.924, "w": 0.561, "h": 0.029, "face": "accent_font", "tracking": 0.04},
+      {"field": "issue", "x": 0.724, "y": 0.919, "w": 0.217, "h": 0.037, "color": "accent", "align": "right", "tracking": 0.07}
+    ]
+  },
+  "弦上的雨": {
+    "name": "弦上的雨", "ink": "#19272A", "accent": "#993B21", "paper": "#EDEBDC",
+    "blocks": [
+      {"field": "box", "x": 0.765, "y": 0.0, "w": 0.235, "h": 1.0, "color": "paper"},
+      {"field": "line", "x": 0.766, "y": 0.0, "w": 0.0014, "h": 1.0},
+      {"field": "line", "x": 0.774, "y": 0.0, "w": 0.0014, "h": 1.0},
+      {"field": "line", "x": 0.782, "y": 0.0, "w": 0.0014, "h": 1.0},
+      {"field": "line", "x": 0.79, "y": 0.0, "w": 0.0014, "h": 1.0},
+      {"field": "issue", "x": 0.821, "y": 0.057, "w": 0.143, "h": 0.026, "face": "accent_font", "align": "center", "tracking": 0.14},
+      {"field": "right", "x": 0.834, "y": 0.151, "w": 0.114, "h": 0.372, "align": "center"},
+      {"field": "right_note", "x": 0.822, "y": 0.586, "w": 0.142, "h": 0.068, "color": "accent", "align": "center", "tracking": 0.19},
+      {"field": "line", "x": 0.883, "y": 0.695, "w": 0.002, "h": 0.095, "color": "accent"},
+      {"field": "kicker", "x": 0.799, "y": 0.843, "w": 0.192, "h": 0.02, "face": "body_font", "align": "center", "tracking": 0.025},
+      {"field": "left", "x": 0.801, "y": 0.901, "w": 0.18, "h": 0.034, "align": "center", "tracking": 0.18},
+      {"field": "box", "x": 0.0, "y": 0.744, "w": 0.766, "h": 0.153},
+      {"field": "masthead", "x": 0.04, "y": 0.767, "w": 0.279, "h": 0.057, "color": "paper", "tracking": 0.08, "stretch": true},
+      {"field": "feature", "x": 0.189, "y": 0.832, "w": 0.537, "h": 0.046, "color": "paper", "face": "accent_font", "align": "right", "tracking": 0.015, "stretch": true},
+      {"field": "subtitle", "x": 0.362, "y": 0.784, "w": 0.362, "h": 0.018, "color": "paper", "face": "body_font", "align": "right", "tracking": 0.18}
+    ]
+  },
+  "折光舞池": {
+    "name": "折光舞池", "ink": "#BFFFF8", "accent": "#FC76E6", "paper": "#1B0846",
+    "blocks": [
+      {"field": "issue", "x": 0.057, "y": 0.062, "w": 0.177, "h": 0.06, "face": "body_font", "tracking": -0.02},
+      {"field": "line", "x": 0.056, "y": 0.154, "w": 0.232, "h": 0.003},
+      {"field": "subtitle", "x": 0.058, "y": 0.179, "w": 0.249, "h": 0.019, "face": "body_font", "tracking": 0.08},
+      {"field": "left", "x": 0.051, "y": 0.415, "w": 0.26, "h": 0.219, "color": "accent", "face": "body_font", "tracking": -0.045, "stretch": true, "effects": {"warp": {"shear": 0.07}, "finish": {"depth": 1.8, "direction": 90, "side": "#321756", "shadow": 2, "shadow_blur": 3, "shadow_color": "#0B0540EE"}}},
+      {"field": "masthead", "x": 0.058, "y": 0.681, "w": 0.528, "h": 0.021, "face": "body_font", "tracking": 0.37, "stretch": true},
+      {"field": "line", "x": 0.058, "y": 0.723, "w": 0.885, "h": 0.002},
+      {"field": "feature", "x": 0.057, "y": 0.761, "w": 0.611, "h": 0.103, "tracking": 0.06, "stretch": true, "effects": {"finish": {"material": "幻彩", "mix": 56, "depth": 2.5, "direction": 145, "side": "#561B89", "glow": 2.5, "glow_color": "#4AD1D69D"}}},
+      {"field": "kicker", "x": 0.704, "y": 0.767, "w": 0.23, "h": 0.042, "color": "accent", "face": "body_font", "align": "right", "tracking": -0.02},
+      {"field": "right", "x": 0.76, "y": 0.828, "w": 0.173, "h": 0.032, "align": "right", "tracking": 0.29},
+      {"field": "footer", "x": 0.058, "y": 0.928, "w": 0.881, "h": 0.016, "face": "body_font", "tracking": 0.11}
+    ]
+  },
+  "慢拍公路": {
+    "name": "慢拍公路", "ink": "#44271D", "accent": "#99552A", "paper": "#FFEDC8",
+    "blocks": [
+      {"field": "masthead", "x": 0.52, "y": 0.07, "w": 0.419, "h": 0.106, "face": "accent_font", "align": "center", "tracking": -0.05, "stretch": true},
+      {"field": "feature", "x": 0.473, "y": 0.199, "w": 0.468, "h": 0.093, "align": "right", "tracking": -0.03, "stretch": true},
+      {"field": "kicker", "x": 0.56, "y": 0.319, "w": 0.378, "h": 0.035, "align": "right", "tracking": 0.18},
+      {"field": "line", "x": 0.735, "y": 0.395, "w": 0.201, "h": 0.002},
+      {"field": "right_note", "x": 0.575, "y": 0.433, "w": 0.362, "h": 0.073, "face": "accent_font", "align": "right", "tracking": 0.02},
+      {"field": "box", "x": 0.666, "y": 0.622, "w": 0.334, "h": 0.313, "color": "paper"},
+      {"field": "issue", "x": 0.704, "y": 0.66, "w": 0.251, "h": 0.059, "color": "accent", "tracking": -0.03},
+      {"field": "subtitle", "x": 0.704, "y": 0.745, "w": 0.251, "h": 0.021, "tracking": 0.21},
+      {"field": "line", "x": 0.693, "y": 0.804, "w": 0.015, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.722, "y": 0.804, "w": 0.015, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.751, "y": 0.804, "w": 0.015, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.78, "y": 0.804, "w": 0.015, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.809, "y": 0.804, "w": 0.015, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.838, "y": 0.804, "w": 0.015, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.867, "y": 0.804, "w": 0.015, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.896, "y": 0.804, "w": 0.015, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.925, "y": 0.804, "w": 0.015, "h": 0.002, "color": "accent"},
+      {"field": "line", "x": 0.954, "y": 0.804, "w": 0.015, "h": 0.002, "color": "accent"},
+      {"field": "right", "x": 0.704, "y": 0.834, "w": 0.252, "h": 0.036, "face": "body_font", "tracking": 0.13},
+      {"field": "footer", "x": 0.704, "y": 0.884, "w": 0.251, "h": 0.016, "face": "body_font", "tracking": 0.02}
+    ]
+  },
+  "鼓声过桥": {
+    "name": "鼓声过桥", "ink": "#FCF9DC", "accent": "#F59949", "paper": "#061D1D",
+    "blocks": [
+      {"field": "masthead", "x": 0.044, "y": 0.043, "w": 0.194, "h": 0.041, "face": "body_font", "tracking": -0.005, "shadow": true},
+      {"field": "issue", "x": 0.746, "y": 0.043, "w": 0.208, "h": 0.041, "color": "accent", "face": "body_font", "align": "right", "tracking": -0.005, "shadow": true},
+      {"field": "line", "x": 0.29, "y": 0.056, "w": 0.013, "h": 0.018, "color": "accent"},
+      {"field": "line", "x": 0.327, "y": 0.047, "w": 0.013, "h": 0.036, "color": "accent"},
+      {"field": "line", "x": 0.364, "y": 0.038, "w": 0.013, "h": 0.054, "color": "accent"},
+      {"field": "line", "x": 0.401, "y": 0.056, "w": 0.013, "h": 0.018, "color": "accent"},
+      {"field": "line", "x": 0.438, "y": 0.0425, "w": 0.013, "h": 0.045, "color": "accent"},
+      {"field": "line", "x": 0.475, "y": 0.052, "w": 0.013, "h": 0.026, "color": "accent"},
+      {"field": "line", "x": 0.512, "y": 0.0585, "w": 0.013, "h": 0.013, "color": "accent"},
+      {"field": "line", "x": 0.549, "y": 0.038, "w": 0.013, "h": 0.054, "color": "accent"},
+      {"field": "line", "x": 0.586, "y": 0.052, "w": 0.013, "h": 0.026, "color": "accent"},
+      {"field": "line", "x": 0.623, "y": 0.0425, "w": 0.013, "h": 0.045, "color": "accent"},
+      {"field": "line", "x": 0.66, "y": 0.056, "w": 0.013, "h": 0.018, "color": "accent"},
+      {"field": "line", "x": 0.697, "y": 0.047, "w": 0.013, "h": 0.036, "color": "accent"},
+      {"field": "box", "x": 0.0, "y": 0.67, "w": 1.0, "h": 0.33, "color": "paper"},
+      {"field": "subtitle", "x": 0.041, "y": 0.697, "w": 0.525, "h": 0.024, "face": "body_font", "tracking": 0.12, "stretch": true},
+      {"field": "kicker", "x": 0.645, "y": 0.692, "w": 0.308, "h": 0.03, "color": "accent", "align": "right", "tracking": 0.18},
+      {"field": "line", "x": 0.041, "y": 0.745, "w": 0.918, "h": 0.0015, "color": "accent"},
+      {"field": "feature", "x": 0.041, "y": 0.779, "w": 0.645, "h": 0.115, "tracking": 0.06, "stretch": true},
+      {"field": "line", "x": 0.724, "y": 0.779, "w": 0.005, "h": 0.115, "color": "accent"},
+      {"field": "right", "x": 0.779, "y": 0.772, "w": 0.124, "h": 0.135, "color": "accent", "face": "body_font", "align": "center", "tracking": -0.06, "stretch": true},
+      {"field": "line", "x": 0.764, "y": 0.838, "w": 0.161, "h": 0.004, "color": "accent"},
+      {"field": "line", "x": 0.04, "y": 0.93, "w": 0.918, "h": 0.002},
+      {"field": "footer", "x": 0.043, "y": 0.952, "w": 0.912, "h": 0.015, "face": "body_font", "align": "center", "tracking": 0.11}
+    ]
+  },
+  "尼罗河的侧颜": {
+    "name": "尼罗河的侧颜", "ink": "#FBF0D5", "accent": "#E3B765", "paper": "#101C25",
+    "blocks": [
+      {"field": "line", "x": 0.052, "y": 0.048, "w": 0.205, "h": 0.003, "color": "accent"},
+      {"field": "masthead", "x": 0.049, "y": 0.073, "w": 0.299, "h": 0.082, "color": "accent", "face": "font", "align": "left", "effects": {"finish": {"material": "鎏金", "mix": 58, "bevel": 1.3, "specular": 32}}, "stretch": true, "tracking": 0.015},
+      {"field": "subtitle", "x": 0.054, "y": 0.173, "w": 0.295, "h": 0.015, "color": "ink", "face": "body_font", "align": "left", "tracking": 0.095},
+      {"field": "issue", "x": 0.762, "y": 0.049, "w": 0.182, "h": 0.02, "color": "ink", "face": "font", "align": "right", "shadow": true, "tracking": 0.2},
+      {"field": "line", "x": 0.055, "y": 0.297, "w": 0.002, "h": 0.223, "color": "accent"},
+      {"field": "left", "x": 0.081, "y": 0.3, "w": 0.039, "h": 0.105, "color": "ink", "face": "font", "align": "center"},
+      {"field": "left_note", "x": 0.082, "y": 0.429, "w": 0.022, "h": 0.126, "color": "accent", "face": "body_font", "align": "center", "angle": -90, "tracking": 0.11},
+      {"field": "feature", "x": 0.052, "y": 0.788, "w": 0.524, "h": 0.078, "color": "ink", "face": "font", "align": "left", "shadow": true, "tracking": 0.032},
+      {"field": "kicker", "x": 0.058, "y": 0.886, "w": 0.529, "h": 0.028, "color": "accent", "face": "accent_font", "align": "left", "shadow": true, "tracking": 0.025},
+      {"field": "box", "x": 0.057, "y": 0.948, "w": 0.036, "h": 0.006, "color": "accent"},
+      {"field": "box", "x": 0.097, "y": 0.948, "w": 0.008, "h": 0.006, "color": "#BD4D2B"},
+      {"field": "box", "x": 0.109, "y": 0.948, "w": 0.022, "h": 0.006, "color": "#3D96A3"},
+      {"field": "box", "x": 0.135, "y": 0.948, "w": 0.008, "h": 0.006, "color": "accent"},
+      {"field": "box", "x": 0.147, "y": 0.948, "w": 0.036, "h": 0.006, "color": "#3D96A3"},
+      {"field": "footer", "x": 0.207, "y": 0.941, "w": 0.308, "h": 0.017, "color": "ink", "face": "body_font", "align": "left", "shadow": true, "tracking": 0.065}
+    ]
+  },
+  "陶土与黑釉": {
+    "name": "陶土与黑釉", "ink": "#FFE1BA", "accent": "#E37D50", "paper": "#181511",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 0.157, "h": 1.0, "color": "accent"},
+      {"field": "masthead", "x": 0.03, "y": 0.057, "w": 0.094, "h": 0.42, "color": "paper", "face": "font", "align": "center", "stretch": true, "angle": -90, "tracking": 0.08},
+      {"field": "line", "x": 0.031, "y": 0.509, "w": 0.093, "h": 0.002, "color": "paper"},
+      {"field": "issue", "x": 0.038, "y": 0.543, "w": 0.082, "h": 0.045, "color": "paper", "face": "font", "align": "center"},
+      {"field": "feature", "x": 0.061, "y": 0.656, "w": 0.028, "h": 0.285, "color": "paper", "face": "body_font", "align": "center", "angle": -90, "tracking": 0.22},
+      {"field": "kicker", "x": 0.216, "y": 0.045, "w": 0.42, "h": 0.022, "color": "ink", "face": "font", "align": "left", "shadow": true, "tracking": 0.24},
+      {"field": "line", "x": 0.216, "y": 0.087, "w": 0.274, "h": 0.002, "color": "accent"},
+      {"field": "right", "x": 0.737, "y": 0.046, "w": 0.211, "h": 0.141, "color": "ink", "face": "font", "align": "right", "shadow": true, "tracking": 0.04},
+      {"field": "box", "x": 0.783, "y": 0.721, "w": 0.217, "h": 0.279, "color": "paper"},
+      {"field": "line", "x": 0.818, "y": 0.938, "w": 0.048, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.818, "y": 0.912, "w": 0.004, "h": 0.029, "color": "accent"},
+      {"field": "line", "x": 0.818, "y": 0.912, "w": 0.036, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.85, "y": 0.912, "w": 0.004, "h": 0.02, "color": "accent"},
+      {"field": "line", "x": 0.83, "y": 0.929, "w": 0.024, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.83, "y": 0.921, "w": 0.004, "h": 0.01, "color": "accent"},
+      {"field": "line", "x": 0.862, "y": 0.912, "w": 0.004, "h": 0.029, "color": "accent"},
+      {"field": "line", "x": 0.872, "y": 0.938, "w": 0.048, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.872, "y": 0.912, "w": 0.004, "h": 0.029, "color": "accent"},
+      {"field": "line", "x": 0.872, "y": 0.912, "w": 0.036, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.904, "y": 0.912, "w": 0.004, "h": 0.02, "color": "accent"},
+      {"field": "line", "x": 0.884, "y": 0.929, "w": 0.024, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.884, "y": 0.921, "w": 0.004, "h": 0.01, "color": "accent"},
+      {"field": "line", "x": 0.916, "y": 0.912, "w": 0.004, "h": 0.029, "color": "accent"},
+      {"field": "line", "x": 0.926, "y": 0.938, "w": 0.048, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.926, "y": 0.912, "w": 0.004, "h": 0.029, "color": "accent"},
+      {"field": "line", "x": 0.926, "y": 0.912, "w": 0.036, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.958, "y": 0.912, "w": 0.004, "h": 0.02, "color": "accent"},
+      {"field": "line", "x": 0.938, "y": 0.929, "w": 0.024, "h": 0.003, "color": "accent"},
+      {"field": "line", "x": 0.938, "y": 0.921, "w": 0.004, "h": 0.01, "color": "accent"},
+      {"field": "line", "x": 0.97, "y": 0.912, "w": 0.004, "h": 0.029, "color": "accent"},
+      {"field": "left_note", "x": 0.804, "y": 0.76, "w": 0.171, "h": 0.112, "color": "ink", "face": "accent_font", "align": "center", "tracking": 0.02},
+      {"field": "left", "x": 0.204, "y": 0.623, "w": 0.057, "h": 0.26, "color": "ink", "face": "font", "align": "center", "shadow": true}
+    ]
+  },
+  "蜡色凝眸": {
+    "name": "蜡色凝眸", "ink": "#35231D", "accent": "#923A2A", "paper": "#FFF0D5",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.718, "w": 0.747, "h": 0.241, "color": "accent"},
+      {"field": "box", "x": 0.0, "y": 0.691, "w": 0.659, "h": 0.245, "color": "paper"},
+      {"field": "issue", "x": 0.679, "y": 0.744, "w": 0.046, "h": 0.116, "color": "paper", "face": "font", "align": "center", "angle": 90, "tracking": 0.08},
+      {"field": "masthead", "x": 0.042, "y": 0.718, "w": 0.551, "h": 0.075, "color": "accent", "face": "font", "align": "left", "stretch": true, "tracking": 0.065},
+      {"field": "line", "x": 0.045, "y": 0.812, "w": 0.568, "h": 0.0018, "color": "ink"},
+      {"field": "feature", "x": 0.044, "y": 0.841, "w": 0.299, "h": 0.053, "color": "ink", "face": "font", "align": "left", "tracking": 0.09},
+      {"field": "right_note", "x": 0.385, "y": 0.831, "w": 0.22, "h": 0.051, "color": "ink", "face": "accent_font", "align": "right"},
+      {"field": "kicker", "x": 0.045, "y": 0.903, "w": 0.212, "h": 0.015, "color": "accent", "face": "body_font", "align": "left", "tracking": 0.19},
+      {"field": "footer", "x": 0.275, "y": 0.903, "w": 0.328, "h": 0.015, "color": "accent", "face": "body_font", "align": "right", "tracking": 0.085},
+      {"field": "box", "x": 0.839, "y": 0.0, "w": 0.096, "h": 0.132, "color": "accent"},
+      {"field": "right", "x": 0.858, "y": 0.019, "w": 0.056, "h": 0.088, "color": "paper", "face": "font", "align": "center"}
+    ]
+  },
+  "长安拢袖": {
+    "name": "长安拢袖", "ink": "#3B352A", "accent": "#AC3C2C", "paper": "#FCF3E0",
+    "blocks": [
+      {"field": "box", "x": 0.714, "y": 0.0, "w": 0.286, "h": 1.0, "color": "paper"},
+      {"field": "line", "x": 0.718, "y": 0.0, "w": 0.003, "h": 1.0, "color": "accent"},
+      {"field": "line", "x": 0.94, "y": 0.056, "w": 0.0016, "h": 0.887, "color": "ink"},
+      {"field": "masthead", "x": 0.961, "y": 0.054, "w": 0.016, "h": 0.192, "color": "ink", "face": "body_font", "align": "center", "angle": 90, "tracking": 0.14},
+      {"field": "right_note", "x": 0.767, "y": 0.07, "w": 0.136, "h": 0.419, "color": "ink", "face": "font", "align": "center"},
+      {"field": "right", "x": 0.821, "y": 0.542, "w": 0.07, "h": 0.205, "color": "accent", "face": "font", "align": "center"},
+      {"field": "box", "x": 0.811, "y": 0.819, "w": 0.089, "h": 0.081, "color": "accent"},
+      {"field": "line", "x": 0.817, "y": 0.824, "w": 0.077, "h": 0.0015, "color": "paper"},
+      {"field": "line", "x": 0.817, "y": 0.8935, "w": 0.077, "h": 0.0015, "color": "paper"},
+      {"field": "line", "x": 0.817, "y": 0.824, "w": 0.0015, "h": 0.071, "color": "paper"},
+      {"field": "line", "x": 0.8925, "y": 0.824, "w": 0.0015, "h": 0.071, "color": "paper"},
+      {"field": "left", "x": 0.826, "y": 0.834, "w": 0.059, "h": 0.048, "color": "paper", "face": "font", "align": "center"},
+      {"field": "feature", "x": 0.748, "y": 0.58, "w": 0.026, "h": 0.326, "color": "ink", "face": "body_font", "align": "center", "angle": 90, "tracking": 0.13},
+      {"field": "issue", "x": 0.059, "y": 0.066, "w": 0.224, "h": 0.033, "color": "ink", "face": "font", "align": "left", "tracking": 0.16},
+      {"field": "line", "x": 0.061, "y": 0.118, "w": 0.104, "h": 0.002, "color": "accent"},
+      {"field": "left_note", "x": 0.061, "y": 0.139, "w": 0.252, "h": 0.024, "color": "ink", "face": "accent_font", "align": "left"},
+      {"field": "footer", "x": 0.057, "y": 0.942, "w": 0.575, "h": 0.019, "color": "ink", "face": "font", "align": "left", "tracking": 0.22}
+    ]
+  },
+  "桧木静观": {
+    "name": "桧木静观", "ink": "#F2E7D6", "accent": "#DB8A43", "paper": "#272320",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 0.026, "h": 1.0, "color": "accent"},
+      {"field": "line", "x": 0.117, "y": 0.0, "w": 0.002, "h": 0.116, "color": "accent"},
+      {"field": "left", "x": 0.059, "y": 0.145, "w": 0.117, "h": 0.18, "color": "ink", "face": "font", "align": "center", "shadow": true},
+      {"field": "line", "x": 0.117, "y": 0.356, "w": 0.002, "h": 0.039, "color": "accent"},
+      {"field": "issue", "x": 0.07, "y": 0.413, "w": 0.096, "h": 0.036, "color": "accent", "face": "font", "align": "center"},
+      {"field": "feature", "x": 0.045, "y": 0.464, "w": 0.147, "h": 0.017, "color": "ink", "face": "font", "align": "center", "tracking": 0.18},
+      {"field": "masthead", "x": 0.206, "y": 0.782, "w": 0.731, "h": 0.126, "color": "ink", "face": "accent_font", "align": "right", "shadow": true, "tracking": 0.02},
+      {"field": "box", "x": 0.026, "y": 0.924, "w": 0.974, "h": 0.076, "color": "#17110D"},
+      {"field": "line", "x": 0.026, "y": 0.924, "w": 0.974, "h": 0.0015, "color": "accent"},
+      {"field": "kicker", "x": 0.079, "y": 0.954, "w": 0.491, "h": 0.016, "color": "ink", "face": "body_font", "align": "left", "tracking": 0.07},
+      {"field": "footer", "x": 0.603, "y": 0.951, "w": 0.335, "h": 0.021, "color": "accent", "face": "font", "align": "right", "tracking": 0.115}
+    ]
+  },
+  "亚麻与珠光": {
+    "name": "亚麻与珠光", "ink": "#FFF9E6", "accent": "#933442", "paper": "#0F322E",
+    "blocks": [
+      {"field": "box", "x": 0.048, "y": 0.048, "w": 0.234, "h": 0.164, "color": "ink"},
+      {"field": "box", "x": 0.058, "y": 0.055, "w": 0.214, "h": 0.15, "color": "paper"},
+      {"field": "line", "x": 0.067, "y": 0.062, "w": 0.196, "h": 0.0015, "color": "ink"},
+      {"field": "line", "x": 0.067, "y": 0.1965, "w": 0.196, "h": 0.0015, "color": "ink"},
+      {"field": "line", "x": 0.067, "y": 0.062, "w": 0.0015, "h": 0.136, "color": "ink"},
+      {"field": "line", "x": 0.2615, "y": 0.062, "w": 0.0015, "h": 0.136, "color": "ink"},
+      {"field": "masthead", "x": 0.076, "y": 0.084, "w": 0.178, "h": 0.058, "color": "ink", "face": "accent_font", "align": "center"},
+      {"field": "issue", "x": 0.079, "y": 0.163, "w": 0.171, "h": 0.015, "color": "ink", "face": "body_font", "align": "center", "tracking": 0.21},
+      {"field": "box", "x": 0.152, "y": 0.202, "w": 0.026, "h": 0.019, "color": "accent", "angle": 45},
+      {"field": "subtitle", "x": 0.042, "y": 0.239, "w": 0.228, "h": 0.016, "color": "ink", "face": "body_font", "align": "center", "shadow": true, "tracking": 0.15},
+      {"field": "box", "x": 0.0, "y": 0.735, "w": 0.721, "h": 0.265, "color": "paper"},
+      {"field": "box", "x": 0.0, "y": 0.735, "w": 0.081, "h": 0.265, "color": "accent"},
+      {"field": "kicker", "x": 0.026, "y": 0.765, "w": 0.025, "h": 0.204, "color": "ink", "face": "body_font", "align": "center", "angle": -90, "tracking": 0.19},
+      {"field": "feature", "x": 0.123, "y": 0.756, "w": 0.535, "h": 0.111, "color": "ink", "face": "font", "align": "left", "shadow": true, "tracking": 0.025},
+      {"field": "left", "x": 0.123, "y": 0.886, "w": 0.206, "h": 0.031, "color": "ink", "face": "font", "align": "left", "shadow": true, "tracking": 0.1},
+      {"field": "line", "x": 0.353, "y": 0.901, "w": 0.074, "h": 0.0017, "color": "ink"},
+      {"field": "left_note", "x": 0.453, "y": 0.886, "w": 0.211, "h": 0.031, "color": "ink", "face": "font", "align": "left", "shadow": true, "tracking": 0.1},
+      {"field": "footer", "x": 0.123, "y": 0.946, "w": 0.546, "h": 0.022, "color": "ink", "face": "accent_font", "align": "left", "shadow": true, "tracking": 0.035}
+    ]
+  },
+  "托斯卡纳蓝": {
+    "name": "托斯卡纳蓝", "ink": "#1B2C38", "accent": "#812D27", "paper": "#FCF4DF",
+    "blocks": [
+      {"field": "line", "x": 0.0, "y": 0.0, "w": 0.014, "h": 0.818, "color": "accent"},
+      {"field": "line", "x": 0.014, "y": 0.0, "w": 0.003, "h": 0.818, "color": "paper"},
+      {"field": "line", "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.006, "color": "accent"},
+      {"field": "masthead", "x": 0.403, "y": 0.044, "w": 0.541, "h": 0.071, "color": "ink", "face": "font", "align": "right", "stretch": true, "tracking": 0.07},
+      {"field": "line", "x": 0.518, "y": 0.134, "w": 0.426, "h": 0.0017, "color": "ink"},
+      {"field": "issue", "x": 0.578, "y": 0.154, "w": 0.363, "h": 0.015, "color": "ink", "face": "body_font", "align": "right", "tracking": 0.22},
+      {"field": "right", "x": 0.844, "y": 0.242, "w": 0.099, "h": 0.148, "color": "accent", "face": "font", "align": "center"},
+      {"field": "right_note", "x": 0.783, "y": 0.244, "w": 0.032, "h": 0.116, "color": "ink", "face": "font", "align": "center"},
+      {"field": "box", "x": 0.0, "y": 0.818, "w": 1.0, "h": 0.182, "color": "paper"},
+      {"field": "line", "x": 0.0, "y": 0.818, "w": 1.0, "h": 0.006, "color": "accent"},
+      {"field": "feature", "x": 0.044, "y": 0.844, "w": 0.549, "h": 0.082, "color": "accent", "face": "accent_font", "align": "left", "tracking": 0.015},
+      {"field": "kicker", "x": 0.636, "y": 0.859, "w": 0.311, "h": 0.042, "color": "ink", "face": "font", "align": "right", "tracking": 0.11},
+      {"field": "line", "x": 0.045, "y": 0.94, "w": 0.904, "h": 0.0014, "color": "#AF8B56"},
+      {"field": "subtitle", "x": 0.045, "y": 0.955, "w": 0.431, "h": 0.015, "color": "ink", "face": "body_font", "align": "left", "tracking": 0.17},
+      {"field": "footer", "x": 0.515, "y": 0.954, "w": 0.432, "h": 0.017, "color": "ink", "face": "font", "align": "right", "tracking": 0.1}
+    ]
+  },
+  "庭中一盏": {
+    "name": "庭中一盏", "ink": "#183C3B", "accent": "#A3462E", "paper": "#F7E7C8",
+    "blocks": [
+      {"field": "line", "x": 0.037, "y": 0.028, "w": 0.926, "h": 0.003, "color": "ink"},
+      {"field": "line", "x": 0.037, "y": 0.969, "w": 0.926, "h": 0.003, "color": "ink"},
+      {"field": "line", "x": 0.037, "y": 0.028, "w": 0.003, "h": 0.944, "color": "ink"},
+      {"field": "line", "x": 0.96, "y": 0.028, "w": 0.003, "h": 0.944, "color": "ink"},
+      {"field": "line", "x": 0.05, "y": 0.038, "w": 0.9, "h": 0.0017, "color": "#B68C48"},
+      {"field": "line", "x": 0.05, "y": 0.9602999999999999, "w": 0.9, "h": 0.0017, "color": "#B68C48"},
+      {"field": "line", "x": 0.05, "y": 0.038, "w": 0.0017, "h": 0.924, "color": "#B68C48"},
+      {"field": "line", "x": 0.9482999999999999, "y": 0.038, "w": 0.0017, "h": 0.924, "color": "#B68C48"},
+      {"field": "box", "x": 0.035, "y": 0.026, "w": 0.026, "h": 0.019, "color": "accent", "angle": 45},
+      {"field": "box", "x": 0.042, "y": 0.031, "w": 0.012, "h": 0.009, "color": "paper", "angle": 45},
+      {"field": "box", "x": 0.035, "y": 0.955, "w": 0.026, "h": 0.019, "color": "accent", "angle": 45},
+      {"field": "box", "x": 0.042, "y": 0.96, "w": 0.012, "h": 0.009, "color": "paper", "angle": 45},
+      {"field": "box", "x": 0.939, "y": 0.026, "w": 0.026, "h": 0.019, "color": "accent", "angle": 45},
+      {"field": "box", "x": 0.946, "y": 0.031, "w": 0.012, "h": 0.009, "color": "paper", "angle": 45},
+      {"field": "box", "x": 0.939, "y": 0.955, "w": 0.026, "h": 0.019, "color": "accent", "angle": 45},
+      {"field": "box", "x": 0.946, "y": 0.96, "w": 0.012, "h": 0.009, "color": "paper", "angle": 45},
+      {"field": "box", "x": 0.075, "y": 0.068, "w": 0.287, "h": 0.277, "color": "paper"},
+      {"field": "line", "x": 0.08, "y": 0.072, "w": 0.277, "h": 0.0017, "color": "accent"},
+      {"field": "line", "x": 0.08, "y": 0.3393, "w": 0.277, "h": 0.0017, "color": "accent"},
+      {"field": "line", "x": 0.08, "y": 0.072, "w": 0.0017, "h": 0.269, "color": "accent"},
+      {"field": "line", "x": 0.3553, "y": 0.072, "w": 0.0017, "h": 0.269, "color": "accent"},
+      {"field": "issue", "x": 0.103, "y": 0.095, "w": 0.226, "h": 0.016, "color": "accent", "face": "body_font", "align": "center", "tracking": 0.24},
+      {"field": "masthead", "x": 0.109, "y": 0.134, "w": 0.216, "h": 0.061, "color": "ink", "face": "accent_font", "align": "center"},
+      {"field": "line", "x": 0.166, "y": 0.211, "w": 0.103, "h": 0.0018, "color": "accent"},
+      {"field": "feature", "x": 0.099, "y": 0.233, "w": 0.24, "h": 0.044, "color": "ink", "face": "font", "align": "center", "tracking": 0.08},
+      {"field": "subtitle", "x": 0.103, "y": 0.295, "w": 0.232, "h": 0.018, "color": "accent", "face": "font", "align": "center", "tracking": 0.18},
+      {"field": "kicker", "x": 0.078, "y": 0.467, "w": 0.02, "h": 0.387, "color": "ink", "face": "body_font", "align": "center", "angle": -90, "tracking": 0.12},
+      {"field": "box", "x": 0.101, "y": 0.93, "w": 0.39, "h": 0.048, "color": "paper"},
+      {"field": "footer", "x": 0.108, "y": 0.944, "w": 0.376, "h": 0.018, "color": "ink", "face": "body_font", "align": "center", "tracking": 0.1}
+    ]
+  },
+  "听松图": {
+    "name": "听松图", "ink": "#252D2C", "accent": "#A12C1D", "paper": "#F7F0DA",
+    "blocks": [
+      {"field": "right_note", "x": 0.073, "y": 0.078, "w": 0.147, "h": 0.348, "color": "ink", "face": "font", "align": "center"},
+      {"field": "right", "x": 0.246, "y": 0.201, "w": 0.066, "h": 0.161, "color": "ink", "face": "font", "align": "center"},
+      {"field": "box", "x": 0.242, "y": 0.39, "w": 0.074, "h": 0.066, "color": "accent"},
+      {"field": "feature", "x": 0.246, "y": 0.393, "w": 0.066, "h": 0.058, "color": "paper", "face": "font", "align": "center"},
+      {"field": "left", "x": 0.115, "y": 0.53, "w": 0.041, "h": 0.117, "color": "ink", "face": "font", "align": "center"},
+      {"field": "left_note", "x": 0.058, "y": 0.58, "w": 0.041, "h": 0.117, "color": "ink", "face": "font", "align": "center"},
+      {"field": "box", "x": 0.0, "y": 0.79, "w": 0.531, "h": 0.187, "color": "paper"},
+      {"field": "line", "x": 0.065, "y": 0.814, "w": 0.191, "h": 0.002, "color": "accent"},
+      {"field": "masthead", "x": 0.061, "y": 0.838, "w": 0.42, "h": 0.053, "color": "ink", "face": "accent_font", "align": "left", "tracking": 0.02},
+      {"field": "kicker", "x": 0.064, "y": 0.921, "w": 0.303, "h": 0.016, "color": "accent", "face": "body_font", "align": "left", "tracking": 0.22},
+      {"field": "box", "x": 0.795, "y": 0.928, "w": 0.205, "h": 0.04, "color": "ink"},
+      {"field": "issue", "x": 0.81, "y": 0.939, "w": 0.176, "h": 0.018, "color": "paper", "face": "font", "align": "center", "tracking": 0.1}
+    ]
+  },
+  "鹰与朱砂": {
+    "name": "鹰与朱砂", "ink": "#16354F", "accent": "#8C2820", "paper": "#F6EABB",
+    "blocks": [
+      {"field": "line", "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.015, "color": "accent"},
+      {"field": "line", "x": 0.0, "y": 0.021, "w": 1.0, "h": 0.002, "color": "accent"},
+      {"field": "box", "x": 0.808, "y": 0.024, "w": 0.131, "h": 0.183, "color": "ink"},
+      {"field": "issue", "x": 0.82, "y": 0.049, "w": 0.107, "h": 0.068, "color": "paper", "face": "font", "align": "center", "tracking": 0.04},
+      {"field": "right", "x": 0.817, "y": 0.143, "w": 0.113, "h": 0.014, "color": "paper", "face": "body_font", "align": "center", "tracking": 0.12},
+      {"field": "masthead", "x": 0.792, "y": 0.244, "w": 0.117, "h": 0.425, "color": "ink", "face": "font", "align": "center", "stretch": true, "angle": 90, "tracking": 0.07},
+      {"field": "kicker", "x": 0.932, "y": 0.244, "w": 0.021, "h": 0.425, "color": "accent", "face": "body_font", "align": "center", "angle": 90, "tracking": 0.25},
+      {"field": "feature", "x": 0.635, "y": 0.692, "w": 0.313, "h": 0.049, "color": "accent", "face": "font", "align": "right", "tracking": 0.15},
+      {"field": "line", "x": 0.712, "y": 0.758, "w": 0.233, "h": 0.0015, "color": "ink"},
+      {"field": "right_note", "x": 0.669, "y": 0.78, "w": 0.275, "h": 0.032, "color": "ink", "face": "accent_font", "align": "right"},
+      {"field": "left", "x": 0.047, "y": 0.049, "w": 0.217, "h": 0.026, "color": "ink", "face": "font", "align": "left", "tracking": 0.19},
+      {"field": "footer", "x": 0.049, "y": 0.095, "w": 0.455, "h": 0.018, "color": "ink", "face": "body_font", "align": "left", "tracking": 0.1}
+    ]
+  },
+  "烛火以北": {
+    "name": "烛火以北", "ink": "#FDF2D9", "accent": "#B55C34", "paper": "#211714",
+    "blocks": [
+      {"field": "masthead", "x": 0.44, "y": 0.053, "w": 0.511, "h": 0.045, "color": "ink", "face": "font", "align": "right", "shadow": true, "tracking": 0.13},
+      {"field": "issue", "x": 0.742, "y": 0.128, "w": 0.204, "h": 0.018, "color": "ink", "face": "body_font", "align": "right", "shadow": true, "tracking": 0.24},
+      {"field": "line", "x": 0.908, "y": 0.192, "w": 0.0018, "h": 0.193, "color": "accent"},
+      {"field": "right", "x": 0.875, "y": 0.415, "w": 0.069, "h": 0.164, "color": "ink", "face": "font", "align": "center", "shadow": true},
+      {"field": "right_note", "x": 0.647, "y": 0.612, "w": 0.304, "h": 0.026, "color": "ink", "face": "accent_font", "align": "right", "shadow": true},
+      {"field": "box", "x": 0.0, "y": 0.899, "w": 1.0, "h": 0.101, "color": "#702D20"},
+      {"field": "line", "x": 0.0, "y": 0.89, "w": 1.0, "h": 0.002, "color": "#CF9359"},
+      {"field": "feature", "x": 0.051, "y": 0.753, "w": 0.899, "h": 0.114, "color": "ink", "face": "font", "align": "center", "shadow": true, "tracking": 0.27},
+      {"field": "kicker", "x": 0.056, "y": 0.936, "w": 0.416, "h": 0.02, "color": "ink", "face": "body_font", "align": "left", "tracking": 0.16},
+      {"field": "box", "x": 0.493, "y": 0.938, "w": 0.015, "h": 0.011, "color": "ink", "angle": 45},
+      {"field": "footer", "x": 0.55, "y": 0.936, "w": 0.395, "h": 0.019, "color": "ink", "face": "font", "align": "right", "tracking": 0.09}
+    ]
+  },
+  "青袍清影": {
+    "name": "青袍清影", "ink": "#153C50", "accent": "#964937", "paper": "#EFF3DC",
+    "blocks": [
+      {"field": "box", "x": 0.057, "y": 0.0, "w": 0.066, "h": 0.286, "color": "ink"},
+      {"field": "left", "x": 0.07, "y": 0.053, "w": 0.04, "h": 0.157, "color": "paper", "face": "font", "align": "center"},
+      {"field": "line", "x": 0.073, "y": 0.239, "w": 0.034, "h": 0.002, "color": "paper"},
+      {"field": "box", "x": 0.875, "y": 0.0, "w": 0.066, "h": 0.197, "color": "accent"},
+      {"field": "right", "x": 0.881, "y": 0.056, "w": 0.054, "h": 0.077, "color": "paper", "face": "font", "align": "center"},
+      {"field": "line", "x": 0.891, "y": 0.155, "w": 0.034, "h": 0.002, "color": "paper"},
+      {"field": "subtitle", "x": 0.898, "y": 0.298, "w": 0.022, "h": 0.234, "color": "ink", "face": "body_font", "align": "center", "angle": 90, "tracking": 0.18},
+      {"field": "kicker", "x": 0.075, "y": 0.417, "w": 0.021, "h": 0.234, "color": "ink", "face": "body_font", "align": "center", "angle": -90, "tracking": 0.14},
+      {"field": "box", "x": 0.0, "y": 0.833, "w": 1.0, "h": 0.167, "color": "ink"},
+      {"field": "line", "x": 0.0, "y": 0.84, "w": 1.0, "h": 0.0016, "color": "#BAA776"},
+      {"field": "feature", "x": 0.048, "y": 0.868, "w": 0.472, "h": 0.073, "color": "paper", "face": "font", "align": "left", "tracking": 0.12},
+      {"field": "line", "x": 0.563, "y": 0.872, "w": 0.0015, "h": 0.09, "color": "#BAA776"},
+      {"field": "masthead", "x": 0.61, "y": 0.878, "w": 0.332, "h": 0.037, "color": "paper", "face": "font", "align": "right", "tracking": 0.11},
+      {"field": "footer", "x": 0.59, "y": 0.94, "w": 0.353, "h": 0.021, "color": "paper", "face": "accent_font", "align": "right", "tracking": 0.07},
+      {"field": "left_note", "x": 0.053, "y": 0.955, "w": 0.463, "h": 0.014, "color": "paper", "face": "body_font", "align": "left", "tracking": 0.23}
+    ]
+  },
+  "梳月": {
+    "name": "梳月", "ink": "#152937", "accent": "#B33429", "paper": "#FEE9D7",
+    "blocks": [
+      {"field": "box", "x": 0.813, "y": 0.045, "w": 0.151, "h": 0.335, "color": "ink"},
+      {"field": "box", "x": 0.805, "y": 0.039, "w": 0.151, "h": 0.335, "color": "paper"},
+      {"field": "line", "x": 0.814, "y": 0.046, "w": 0.133, "h": 0.0025, "color": "accent"},
+      {"field": "line", "x": 0.814, "y": 0.3645, "w": 0.133, "h": 0.0025, "color": "accent"},
+      {"field": "line", "x": 0.814, "y": 0.046, "w": 0.0025, "h": 0.321, "color": "accent"},
+      {"field": "line", "x": 0.9445, "y": 0.046, "w": 0.0025, "h": 0.321, "color": "accent"},
+      {"field": "left_note", "x": 0.824, "y": 0.068, "w": 0.114, "h": 0.197, "color": "ink", "face": "font", "align": "center"},
+      {"field": "line", "x": 0.841, "y": 0.287, "w": 0.079, "h": 0.002, "color": "accent"},
+      {"field": "right", "x": 0.826, "y": 0.313, "w": 0.109, "h": 0.023, "color": "accent", "face": "font", "align": "center", "tracking": 0.12},
+      {"field": "box", "x": 0.884, "y": 0.401, "w": 0.073, "h": 0.143, "color": "accent"},
+      {"field": "left", "x": 0.894, "y": 0.421, "w": 0.053, "h": 0.098, "color": "paper", "face": "font", "align": "center"},
+      {"field": "subtitle", "x": 0.835, "y": 0.452, "w": 0.025, "h": 0.203, "color": "ink", "face": "body_font", "align": "center", "angle": 90, "tracking": 0.09},
+      {"field": "box", "x": 0.0, "y": 0.772, "w": 0.684, "h": 0.118, "color": "ink"},
+      {"field": "masthead", "x": 0.045, "y": 0.792, "w": 0.583, "h": 0.077, "color": "paper", "face": "font", "align": "left", "stretch": true, "tracking": 0.11},
+      {"field": "box", "x": 0.0, "y": 0.89, "w": 0.428, "h": 0.066, "color": "accent"},
+      {"field": "footer", "x": 0.043, "y": 0.91, "w": 0.341, "h": 0.023, "color": "paper", "face": "font", "align": "left", "tracking": 0.13},
+      {"field": "box", "x": 0.428, "y": 0.89, "w": 0.572, "h": 0.066, "color": "paper"},
+      {"field": "feature", "x": 0.48, "y": 0.91, "w": 0.458, "h": 0.027, "color": "ink", "face": "accent_font", "align": "right"}
+    ]
+  },
+  "石青绣云": {
+    "name": "石青绣云", "ink": "#162E43", "accent": "#982D21", "paper": "#F6EAD0",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 0.052, "h": 1.0, "color": "ink"},
+      {"field": "line", "x": 0.025, "y": 0.0, "w": 0.002, "h": 1.0, "color": "#CFA95E"},
+      {"field": "box", "x": 0.948, "y": 0.0, "w": 0.052, "h": 1.0, "color": "ink"},
+      {"field": "line", "x": 0.973, "y": 0.0, "w": 0.002, "h": 1.0, "color": "#CFA95E"},
+      {"field": "line", "x": 0.093, "y": 0.062, "w": 0.099, "h": 0.002, "color": "ink"},
+      {"field": "line", "x": 0.093, "y": 0.289, "w": 0.099, "h": 0.002, "color": "ink"},
+      {"field": "line", "x": 0.093, "y": 0.062, "w": 0.002, "h": 0.229, "color": "ink"},
+      {"field": "line", "x": 0.19, "y": 0.062, "w": 0.002, "h": 0.229, "color": "ink"},
+      {"field": "line", "x": 0.105, "y": 0.073, "w": 0.075, "h": 0.0017, "color": "accent"},
+      {"field": "line", "x": 0.105, "y": 0.278, "w": 0.075, "h": 0.0017, "color": "accent"},
+      {"field": "line", "x": 0.808, "y": 0.062, "w": 0.099, "h": 0.002, "color": "ink"},
+      {"field": "line", "x": 0.808, "y": 0.289, "w": 0.099, "h": 0.002, "color": "ink"},
+      {"field": "line", "x": 0.808, "y": 0.062, "w": 0.002, "h": 0.229, "color": "ink"},
+      {"field": "line", "x": 0.905, "y": 0.062, "w": 0.002, "h": 0.229, "color": "ink"},
+      {"field": "line", "x": 0.82, "y": 0.073, "w": 0.075, "h": 0.0017, "color": "accent"},
+      {"field": "line", "x": 0.82, "y": 0.278, "w": 0.075, "h": 0.0017, "color": "accent"},
+      {"field": "left", "x": 0.105, "y": 0.107, "w": 0.073, "h": 0.139, "color": "ink", "face": "font", "align": "center"},
+      {"field": "right", "x": 0.821, "y": 0.107, "w": 0.073, "h": 0.139, "color": "ink", "face": "font", "align": "center"},
+      {"field": "masthead", "x": 0.265, "y": 0.039, "w": 0.47, "h": 0.051, "color": "ink", "face": "font", "align": "center", "tracking": 0.3},
+      {"field": "subtitle", "x": 0.083, "y": 0.397, "w": 0.024, "h": 0.247, "color": "ink", "face": "body_font", "align": "center", "angle": -90, "tracking": 0.18},
+      {"field": "kicker", "x": 0.894, "y": 0.393, "w": 0.024, "h": 0.258, "color": "ink", "face": "body_font", "align": "center", "angle": 90, "tracking": 0.17},
+      {"field": "box", "x": 0.052, "y": 0.948, "w": 0.896, "h": 0.052, "color": "ink"},
+      {"field": "box", "x": 0.467, "y": 0.104, "w": 0.066, "h": 0.051, "color": "accent"},
+      {"field": "line", "x": 0.472, "y": 0.108, "w": 0.056, "h": 0.0013, "color": "paper"},
+      {"field": "line", "x": 0.472, "y": 0.1497, "w": 0.056, "h": 0.0013, "color": "paper"},
+      {"field": "line", "x": 0.472, "y": 0.108, "w": 0.0013, "h": 0.043, "color": "paper"},
+      {"field": "line", "x": 0.5267000000000001, "y": 0.108, "w": 0.0013, "h": 0.043, "color": "paper"},
+      {"field": "right_note", "x": 0.476, "y": 0.112, "w": 0.048, "h": 0.035, "color": "paper", "face": "font", "align": "center"},
+      {"field": "feature", "x": 0.102, "y": 0.959, "w": 0.326, "h": 0.029, "color": "paper", "face": "font", "align": "center", "tracking": 0.23},
+      {"field": "footer", "x": 0.595, "y": 0.962, "w": 0.316, "h": 0.024, "color": "paper", "face": "accent_font", "align": "center"}
+    ]
+  },
+  "银版午后": {
+    "name": "银版午后", "ink": "#E8E8E3", "accent": "#A2B9CA", "paper": "#1A1F25",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.031, "color": "paper"},
+      {"field": "box", "x": 0.0, "y": 0.969, "w": 1.0, "h": 0.031, "color": "paper"},
+      {"field": "box", "x": 0.0, "y": 0.031, "w": 0.041, "h": 0.938, "color": "paper"},
+      {"field": "box", "x": 0.959, "y": 0.031, "w": 0.041, "h": 0.938, "color": "paper"},
+      {"field": "line", "x": 0.028, "y": 0.021, "w": 0.944, "h": 0.0016, "color": "accent"},
+      {"field": "line", "x": 0.028, "y": 0.9773999999999999, "w": 0.944, "h": 0.0016, "color": "accent"},
+      {"field": "line", "x": 0.028, "y": 0.021, "w": 0.0016, "h": 0.958, "color": "accent"},
+      {"field": "line", "x": 0.9703999999999999, "y": 0.021, "w": 0.0016, "h": 0.958, "color": "accent"},
+      {"field": "box", "x": 0.041, "y": 0.031, "w": 0.105, "h": 0.08, "color": "paper"},
+      {"field": "box", "x": 0.073, "y": 0.055, "w": 0.042, "h": 0.032, "color": "accent", "angle": 45},
+      {"field": "box", "x": 0.085, "y": 0.064, "w": 0.018, "h": 0.014, "color": "paper", "angle": 45},
+      {"field": "box", "x": 0.854, "y": 0.031, "w": 0.105, "h": 0.08, "color": "paper"},
+      {"field": "box", "x": 0.886, "y": 0.055, "w": 0.042, "h": 0.032, "color": "accent", "angle": 45},
+      {"field": "box", "x": 0.898, "y": 0.064, "w": 0.018, "h": 0.014, "color": "paper", "angle": 45},
+      {"field": "box", "x": 0.041, "y": 0.889, "w": 0.105, "h": 0.08, "color": "paper"},
+      {"field": "box", "x": 0.073, "y": 0.913, "w": 0.042, "h": 0.032, "color": "accent", "angle": 45},
+      {"field": "box", "x": 0.085, "y": 0.922, "w": 0.018, "h": 0.014, "color": "paper", "angle": 45},
+      {"field": "box", "x": 0.854, "y": 0.889, "w": 0.105, "h": 0.08, "color": "paper"},
+      {"field": "box", "x": 0.886, "y": 0.913, "w": 0.042, "h": 0.032, "color": "accent", "angle": 45},
+      {"field": "box", "x": 0.898, "y": 0.922, "w": 0.018, "h": 0.014, "color": "paper", "angle": 45},
+      {"field": "masthead", "x": 0.178, "y": 0.049, "w": 0.646, "h": 0.065, "color": "ink", "face": "font", "align": "center", "shadow": true, "effects": {"finish": {"material": "拉丝银", "mix": 48, "bevel": 1.4}}, "tracking": 0.24},
+      {"field": "subtitle", "x": 0.181, "y": 0.135, "w": 0.638, "h": 0.015, "color": "ink", "face": "body_font", "align": "center", "shadow": true, "tracking": 0.23},
+      {"field": "box", "x": 0.041, "y": 0.28, "w": 0.109, "h": 0.241, "color": "paper"},
+      {"field": "issue", "x": 0.073, "y": 0.298, "w": 0.046, "h": 0.201, "color": "accent", "face": "font", "align": "center", "angle": -90, "tracking": 0.075},
+      {"field": "line", "x": 0.168, "y": 0.293, "w": 0.002, "h": 0.217, "color": "accent"},
+      {"field": "box", "x": 0.146, "y": 0.792, "w": 0.708, "h": 0.177, "color": "paper"},
+      {"field": "feature", "x": 0.183, "y": 0.818, "w": 0.634, "h": 0.058, "color": "ink", "face": "font", "align": "center", "tracking": 0.34},
+      {"field": "line", "x": 0.266, "y": 0.898, "w": 0.469, "h": 0.0015, "color": "accent"},
+      {"field": "kicker", "x": 0.205, "y": 0.924, "w": 0.238, "h": 0.019, "color": "ink", "face": "font", "align": "right", "tracking": 0.14},
+      {"field": "footer", "x": 0.494, "y": 0.922, "w": 0.301, "h": 0.022, "color": "accent", "face": "accent_font", "align": "left", "tracking": 0.02}
+    ]
+  },
+  "微光显影": {
+    "name": "微光显影", "ink": "#FFF3DD", "accent": "#EDC399", "paper": "#392625",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.029, "w": 0.506, "h": 0.099, "color": "paper"},
+      {"field": "masthead", "x": 0.056, "y": 0.051, "w": 0.41, "h": 0.05, "color": "ink", "face": "font", "align": "left", "tracking": 0.085},
+      {"field": "issue", "x": 0.71, "y": 0.063, "w": 0.229, "h": 0.03, "color": "ink", "face": "font", "align": "right", "shadow": true, "tracking": 0.09},
+      {"field": "line", "x": 0.0, "y": 0.128, "w": 0.506, "h": 0.002, "color": "accent"},
+      {"field": "subtitle", "x": 0.233, "y": 0.148, "w": 0.212, "h": 0.015, "color": "ink", "face": "body_font", "align": "center", "shadow": true, "tracking": 0.07},
+      {"field": "left", "x": 0.083, "y": 0.334, "w": 0.056, "h": 0.097, "color": "paper", "face": "font", "align": "center"},
+      {"field": "left_note", "x": 0.064, "y": 0.498, "w": 0.094, "h": 0.109, "color": "paper", "face": "font", "align": "center"},
+      {"field": "feature", "x": 0.065, "y": 0.743, "w": 0.873, "h": 0.118, "color": "ink", "face": "accent_font", "align": "center", "shadow": true, "stretch": true, "angle": -6, "tracking": 0.025},
+      {"field": "kicker", "x": 0.07, "y": 0.915, "w": 0.31, "h": 0.033, "color": "ink", "face": "font", "align": "left", "shadow": true, "tracking": 0.24},
+      {"field": "footer", "x": 0.424, "y": 0.923, "w": 0.511, "h": 0.021, "color": "ink", "face": "accent_font", "align": "right", "shadow": true, "tracking": 0.065}
+    ]
+  },
+  "鸢尾回旋": {
+    "name": "鸢尾回旋", "ink": "#354D38", "accent": "#724270", "paper": "#FFF0CF",
+    "blocks": [
+      {"field": "box", "x": 0.679, "y": 0.0, "w": 0.279, "h": 0.283, "color": "paper"},
+      {"field": "line", "x": 0.693, "y": 0.0, "w": 0.251, "h": 0.002, "color": "ink"},
+      {"field": "line", "x": 0.693, "y": 0.269, "w": 0.251, "h": 0.002, "color": "ink"},
+      {"field": "line", "x": 0.693, "y": 0.0, "w": 0.002, "h": 0.271, "color": "ink"},
+      {"field": "line", "x": 0.942, "y": 0.0, "w": 0.002, "h": 0.271, "color": "ink"},
+      {"field": "masthead", "x": 0.708, "y": 0.035, "w": 0.222, "h": 0.083, "color": "accent", "face": "font", "align": "center", "effects": {"warp": {"arc": 0.32}}, "stretch": true, "tracking": 0.03},
+      {"field": "subtitle", "x": 0.706, "y": 0.144, "w": 0.224, "h": 0.016, "color": "ink", "face": "body_font", "align": "center", "tracking": 0.12},
+      {"field": "line", "x": 0.764, "y": 0.183, "w": 0.111, "h": 0.0015, "color": "accent"},
+      {"field": "issue", "x": 0.748, "y": 0.208, "w": 0.142, "h": 0.026, "color": "ink", "face": "accent_font", "align": "center", "tracking": 0.14},
+      {"field": "line", "x": 0.916, "y": 0.282, "w": 0.002, "h": 0.437, "color": "ink"},
+      {"field": "box", "x": 0.906, "y": 0.713, "w": 0.022, "h": 0.017, "color": "accent", "angle": 45},
+      {"field": "right", "x": 0.769, "y": 0.333, "w": 0.118, "h": 0.361, "color": "accent", "face": "font", "align": "center"},
+      {"field": "feature", "x": 0.692, "y": 0.759, "w": 0.239, "h": 0.034, "color": "ink", "face": "accent_font", "align": "right"},
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 0.679, "h": 0.077, "color": "ink"},
+      {"field": "kicker", "x": 0.035, "y": 0.026, "w": 0.215, "h": 0.024, "color": "paper", "face": "font", "align": "left", "tracking": 0.13},
+      {"field": "footer", "x": 0.285, "y": 0.03, "w": 0.357, "h": 0.016, "color": "paper", "face": "body_font", "align": "right", "tracking": 0.09}
+    ]
+  },
+  "金箔方庭": {
+    "name": "金箔方庭", "ink": "#FBEBC7", "accent": "#D1A44F", "paper": "#0D2322",
+    "blocks": [
+      {"field": "box", "x": 0.047, "y": 0.046, "w": 0.14, "h": 0.657, "color": "paper"},
+      {"field": "masthead", "x": 0.074, "y": 0.151, "w": 0.083, "h": 0.445, "color": "accent", "face": "font", "align": "center", "effects": {"finish": {"material": "鎏金", "mix": 42}}, "stretch": true, "angle": -90, "tracking": 0.09},
+      {"field": "box", "x": 0.079, "y": 0.07, "w": 0.021, "h": 0.016, "color": "ink"},
+      {"field": "box", "x": 0.079, "y": 0.619, "w": 0.021, "h": 0.016, "color": "ink"},
+      {"field": "box", "x": 0.079, "y": 0.09, "w": 0.021, "h": 0.016, "color": "#517776"},
+      {"field": "box", "x": 0.079, "y": 0.639, "w": 0.021, "h": 0.016, "color": "#517776"},
+      {"field": "box", "x": 0.079, "y": 0.11, "w": 0.021, "h": 0.016, "color": "accent"},
+      {"field": "box", "x": 0.079, "y": 0.659, "w": 0.021, "h": 0.016, "color": "accent"},
+      {"field": "box", "x": 0.106, "y": 0.07, "w": 0.021, "h": 0.016, "color": "accent"},
+      {"field": "box", "x": 0.106, "y": 0.619, "w": 0.021, "h": 0.016, "color": "accent"},
+      {"field": "box", "x": 0.106, "y": 0.09, "w": 0.021, "h": 0.016, "color": "ink"},
+      {"field": "box", "x": 0.106, "y": 0.639, "w": 0.021, "h": 0.016, "color": "ink"},
+      {"field": "box", "x": 0.106, "y": 0.11, "w": 0.021, "h": 0.016, "color": "#517776"},
+      {"field": "box", "x": 0.106, "y": 0.659, "w": 0.021, "h": 0.016, "color": "#517776"},
+      {"field": "box", "x": 0.133, "y": 0.07, "w": 0.021, "h": 0.016, "color": "#517776"},
+      {"field": "box", "x": 0.133, "y": 0.619, "w": 0.021, "h": 0.016, "color": "#517776"},
+      {"field": "box", "x": 0.133, "y": 0.09, "w": 0.021, "h": 0.016, "color": "accent"},
+      {"field": "box", "x": 0.133, "y": 0.639, "w": 0.021, "h": 0.016, "color": "accent"},
+      {"field": "box", "x": 0.133, "y": 0.11, "w": 0.021, "h": 0.016, "color": "ink"},
+      {"field": "box", "x": 0.133, "y": 0.659, "w": 0.021, "h": 0.016, "color": "ink"},
+      {"field": "box", "x": 0.0, "y": 0.745, "w": 0.773, "h": 0.255, "color": "paper"},
+      {"field": "box", "x": 0.773, "y": 0.745, "w": 0.227, "h": 0.095, "color": "accent"},
+      {"field": "box", "x": 0.773, "y": 0.84, "w": 0.109, "h": 0.081, "color": "paper"},
+      {"field": "box", "x": 0.882, "y": 0.84, "w": 0.118, "h": 0.081, "color": "ink"},
+      {"field": "box", "x": 0.773, "y": 0.921, "w": 0.109, "h": 0.079, "color": "#517776"},
+      {"field": "box", "x": 0.882, "y": 0.921, "w": 0.118, "h": 0.079, "color": "accent"},
+      {"field": "issue", "x": 0.792, "y": 0.771, "w": 0.184, "h": 0.039, "color": "paper", "face": "font", "align": "center", "tracking": 0.08},
+      {"field": "right", "x": 0.898, "y": 0.858, "w": 0.083, "h": 0.047, "color": "paper", "face": "font", "align": "center"},
+      {"field": "kicker", "x": 0.053, "y": 0.777, "w": 0.65, "h": 0.015, "color": "accent", "face": "body_font", "align": "left", "tracking": 0.175},
+      {"field": "feature", "x": 0.048, "y": 0.827, "w": 0.672, "h": 0.095, "color": "ink", "face": "font", "align": "left", "effects": {"finish": {"material": "鎏金", "mix": 44, "scale": 145}}, "tracking": 0.23},
+      {"field": "subtitle", "x": 0.054, "y": 0.951, "w": 0.371, "h": 0.026, "color": "accent", "face": "accent_font", "align": "left"},
+      {"field": "footer", "x": 0.449, "y": 0.954, "w": 0.273, "h": 0.019, "color": "ink", "face": "font", "align": "right", "tracking": 0.16}
+    ]
+  },
+  "斜光习作": {
+    "name": "斜光习作", "ink": "#151817", "accent": "#DE3426", "paper": "#FFFDF4",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 0.387, "h": 0.17, "color": "paper"},
+      {"field": "masthead", "x": 0.034, "y": 0.025, "w": 0.294, "h": 0.088, "color": "ink", "face": "body_font", "align": "left", "stretch": true, "tracking": -0.05},
+      {"field": "issue", "x": 0.037, "y": 0.133, "w": 0.307, "h": 0.015, "color": "ink", "face": "body_font", "align": "left", "tracking": 0.14},
+      {"field": "line", "x": 0.362, "y": 0.0, "w": 0.025, "h": 0.17, "color": "accent"},
+      {"field": "box", "x": 0.0, "y": 0.17, "w": 0.073, "h": 0.384, "color": "ink"},
+      {"field": "subtitle", "x": 0.016, "y": 0.187, "w": 0.036, "h": 0.349, "color": "paper", "face": "body_font", "align": "center", "angle": -90, "tracking": 0.145},
+      {"field": "box", "x": 0.0, "y": 0.554, "w": 0.073, "h": 0.053, "color": "accent"},
+      {"field": "box", "x": 0.0, "y": 0.706, "w": 1.0, "h": 0.103, "color": "accent", "angle": -9, "align": "center"},
+      {"field": "feature", "x": 0.077, "y": 0.743, "w": 0.497, "h": 0.071, "color": "paper", "face": "body_font", "align": "center", "angle": -9, "tracking": 0.15},
+      {"field": "kicker", "x": 0.639, "y": 0.701, "w": 0.303, "h": 0.045, "color": "paper", "face": "body_font", "align": "center", "stretch": true, "angle": -9, "tracking": -0.02},
+      {"field": "box", "x": 0.0, "y": 0.879, "w": 1.0, "h": 0.121, "color": "paper"},
+      {"field": "left", "x": 0.043, "y": 0.903, "w": 0.206, "h": 0.065, "color": "ink", "face": "body_font", "align": "left", "stretch": true, "tracking": -0.015},
+      {"field": "line", "x": 0.281, "y": 0.905, "w": 0.002, "h": 0.062, "color": "ink"},
+      {"field": "left_note", "x": 0.312, "y": 0.904, "w": 0.197, "h": 0.056, "color": "ink", "face": "body_font", "align": "left", "tracking": 0.09},
+      {"field": "footer", "x": 0.537, "y": 0.934, "w": 0.416, "h": 0.019, "color": "ink", "face": "body_font", "align": "right", "tracking": 0.055}
+    ]
+  },
+  "木刻之声": {
+    "name": "木刻之声", "ink": "#211D16", "accent": "#C93121", "paper": "#FFF0D6",
+    "blocks": [
+      {"field": "masthead", "x": 0.055, "y": 0.033, "w": 0.606, "h": 0.083, "color": "ink", "face": "body_font", "align": "left", "effects": {"warp": {"corners": [[0, 0.17], [1, 0], [1, 1], [0, 1]]}}, "stretch": true, "tracking": -0.03},
+      {"field": "issue", "x": 0.768, "y": 0.039, "w": 0.17, "h": 0.075, "color": "accent", "face": "body_font", "align": "right", "stretch": true, "tracking": -0.035},
+      {"field": "line", "x": 0.055, "y": 0.137, "w": 0.885, "h": 0.008, "color": "ink"},
+      {"field": "subtitle", "x": 0.694, "y": 0.209, "w": 0.04, "h": 0.349, "color": "ink", "face": "body_font", "align": "center", "angle": 90, "tracking": 0.01},
+      {"field": "box", "x": 0.771, "y": 0.188, "w": 0.229, "h": 0.487, "color": "accent"},
+      {"field": "left", "x": 0.8, "y": 0.212, "w": 0.167, "h": 0.428, "color": "paper", "face": "body_font", "align": "center"},
+      {"field": "right", "x": 0.769, "y": 0.71, "w": 0.231, "h": 0.04, "color": "ink", "face": "font", "align": "center", "tracking": 0.14},
+      {"field": "feature", "x": 0.76, "y": 0.774, "w": 0.23, "h": 0.029, "color": "accent", "face": "accent_font", "align": "center"},
+      {"field": "box", "x": 0.0, "y": 0.163, "w": 0.625, "h": 0.105, "color": "paper"},
+      {"field": "line", "x": 0.0, "y": 0.25, "w": 0.625, "h": 0.004, "color": "accent"},
+      {"field": "line", "x": 0.0, "y": 0.261, "w": 0.625, "h": 0.008, "color": "accent"},
+      {"field": "kicker", "x": 0.053, "y": 0.187, "w": 0.215, "h": 0.027, "color": "ink", "face": "body_font", "align": "left", "tracking": 0.08},
+      {"field": "footer", "x": 0.292, "y": 0.194, "w": 0.295, "h": 0.016, "color": "ink", "face": "body_font", "align": "right", "tracking": 0.06}
+    ]
+  },
+  "巴马科照相馆": {
+    "name": "巴马科照相馆", "ink": "#161A18", "accent": "#F9CA48", "paper": "#FAECDD",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.064, "color": "accent"},
+      {"field": "masthead", "x": 0.039, "y": 0.007, "w": 0.414, "h": 0.037, "color": "ink", "face": "body_font", "align": "left", "stretch": true, "tracking": -0.01},
+      {"field": "issue", "x": 0.834, "y": 0.013, "w": 0.127, "h": 0.027, "color": "ink", "face": "font", "align": "right", "tracking": 0.04},
+      {"field": "subtitle", "x": 0.502, "y": 0.015, "w": 0.22, "h": 0.02, "color": "ink", "face": "body_font", "align": "right", "tracking": 0.18},
+      {"field": "line", "x": 0.797, "y": 0.009, "w": 0.0017, "h": 0.034, "color": "ink"},
+      {"field": "line", "x": 0.035, "y": 0.051, "w": 0.044, "h": 0.0022, "color": "ink", "angle": -3},
+      {"field": "line", "x": 0.098, "y": 0.051, "w": 0.044, "h": 0.0022, "color": "ink", "angle": -3},
+      {"field": "line", "x": 0.161, "y": 0.051, "w": 0.044, "h": 0.0022, "color": "ink", "angle": -3},
+      {"field": "line", "x": 0.224, "y": 0.051, "w": 0.044, "h": 0.0022, "color": "ink", "angle": -3},
+      {"field": "line", "x": 0.287, "y": 0.051, "w": 0.044, "h": 0.0022, "color": "ink", "angle": -3},
+      {"field": "line", "x": 0.35, "y": 0.051, "w": 0.044, "h": 0.0022, "color": "ink", "angle": -3},
+      {"field": "line", "x": 0.413, "y": 0.051, "w": 0.044, "h": 0.0022, "color": "ink", "angle": -3},
+      {"field": "line", "x": 0.476, "y": 0.051, "w": 0.044, "h": 0.0022, "color": "ink", "angle": -3},
+      {"field": "line", "x": 0.539, "y": 0.051, "w": 0.044, "h": 0.0022, "color": "ink", "angle": -3},
+      {"field": "line", "x": 0.602, "y": 0.051, "w": 0.044, "h": 0.0022, "color": "ink", "angle": -3},
+      {"field": "line", "x": 0.665, "y": 0.051, "w": 0.044, "h": 0.0022, "color": "ink", "angle": -3},
+      {"field": "line", "x": 0.728, "y": 0.051, "w": 0.044, "h": 0.0022, "color": "ink", "angle": -3},
+      {"field": "line", "x": 0.791, "y": 0.051, "w": 0.044, "h": 0.0022, "color": "ink", "angle": -3},
+      {"field": "line", "x": 0.854, "y": 0.051, "w": 0.044, "h": 0.0022, "color": "ink", "angle": -3},
+      {"field": "line", "x": 0.917, "y": 0.051, "w": 0.044, "h": 0.0022, "color": "ink", "angle": -3},
+      {"field": "box", "x": 0.0, "y": 0.59, "w": 0.095, "h": 0.303, "color": "ink"},
+      {"field": "left", "x": 0.024, "y": 0.608, "w": 0.047, "h": 0.256, "color": "paper", "face": "font", "align": "center", "angle": -90, "tracking": 0.15},
+      {"field": "box", "x": 0.758, "y": 0.739, "w": 0.242, "h": 0.117, "color": "paper"},
+      {"field": "feature", "x": 0.779, "y": 0.759, "w": 0.198, "h": 0.041, "color": "ink", "face": "font", "align": "left", "tracking": 0.11},
+      {"field": "right_note", "x": 0.779, "y": 0.815, "w": 0.206, "h": 0.023, "color": "ink", "face": "accent_font", "align": "left", "tracking": 0.03},
+      {"field": "box", "x": 0.0, "y": 0.928, "w": 0.435, "h": 0.072, "color": "ink"},
+      {"field": "kicker", "x": 0.035, "y": 0.936, "w": 0.361, "h": 0.024, "color": "accent", "face": "font", "align": "left", "tracking": 0.14},
+      {"field": "footer", "x": 0.036, "y": 0.974, "w": 0.359, "h": 0.015, "color": "paper", "face": "body_font", "align": "left", "tracking": 0.105}
+    ]
+  },
+  "群青未干": {
+    "name": "群青未干", "ink": "#172D91", "accent": "#F76C52", "paper": "#FFF2D9",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 0.039, "h": 0.685, "color": "ink"},
+      {"field": "box", "x": 0.0, "y": 0.685, "w": 0.039, "h": 0.188, "color": "accent"},
+      {"field": "box", "x": 0.0, "y": 0.873, "w": 0.039, "h": 0.127, "color": "paper"},
+      {"field": "masthead", "x": 0.079, "y": 0.057, "w": 0.231, "h": 0.058, "color": "ink", "face": "body_font", "align": "left", "stretch": true, "tracking": -0.045},
+      {"field": "subtitle", "x": 0.079, "y": 0.127, "w": 0.271, "h": 0.053, "color": "ink", "face": "body_font", "align": "left", "stretch": true, "tracking": -0.045},
+      {"field": "line", "x": 0.08, "y": 0.206, "w": 0.152, "h": 0.005, "color": "ink"},
+      {"field": "issue", "x": 0.08, "y": 0.229, "w": 0.19, "h": 0.021, "color": "ink", "face": "body_font", "align": "left", "tracking": 0.13},
+      {"field": "box", "x": 0.039, "y": 0.659, "w": 0.285, "h": 0.068, "color": "paper"},
+      {"field": "kicker", "x": 0.067, "y": 0.679, "w": 0.232, "h": 0.027, "color": "ink", "face": "font", "align": "center", "tracking": 0.17},
+      {"field": "box", "x": 0.039, "y": 0.727, "w": 0.767, "h": 0.149, "color": "ink"},
+      {"field": "feature", "x": 0.07, "y": 0.749, "w": 0.687, "h": 0.101, "color": "paper", "face": "font", "align": "center", "tracking": 0.15},
+      {"field": "left_note", "x": 0.073, "y": 0.89, "w": 0.634, "h": 0.065, "color": "paper", "face": "accent_font", "align": "left", "shadow": true, "angle": -3, "tracking": 0.01},
+      {"field": "box", "x": 0.85, "y": 0.736, "w": 0.109, "h": 0.219, "color": "accent"},
+      {"field": "right", "x": 0.881, "y": 0.755, "w": 0.047, "h": 0.181, "color": "#071751", "face": "body_font", "align": "center", "angle": 90, "tracking": 0.03}
+    ]
+  },
+  "起跑线": {
+    "name": "起跑线", "ink": "#F3F1DC", "accent": "#FF5426", "paper": "#132744",
+    "blocks": [
+      {"field": "masthead", "x": 0.034, "y": 0.027, "w": 0.932, "h": 0.169, "face": "body_font", "stretch": true, "behind": true, "tracking": -0.065},
+      {"field": "line", "x": 0.035, "y": 0.216, "w": 0.93, "h": 0.003},
+      {"field": "subtitle", "x": 0.036, "y": 0.233, "w": 0.475, "h": 0.019, "face": "body_font", "tracking": 0.15},
+      {"field": "issue", "x": 0.604, "y": 0.243, "w": 0.36, "h": 0.103, "color": "accent", "face": "body_font", "align": "right", "stretch": true, "tracking": -0.075},
+      {"field": "left", "x": 0.039, "y": 0.281, "w": 0.268, "h": 0.051, "face": "body_font"},
+      {"field": "line", "x": 0.04, "y": 0.373, "w": 0.014, "h": 0.068, "color": "accent", "align": "center", "angle": 26},
+      {"field": "line", "x": 0.073, "y": 0.373, "w": 0.014, "h": 0.068, "color": "accent", "align": "center", "angle": 26},
+      {"field": "line", "x": 0.106, "y": 0.373, "w": 0.014, "h": 0.068, "color": "accent", "align": "center", "angle": 26},
+      {"field": "line", "x": 0.139, "y": 0.373, "w": 0.014, "h": 0.068, "color": "accent", "align": "center", "angle": 26},
+      {"field": "line", "x": 0.172, "y": 0.373, "w": 0.014, "h": 0.068, "color": "accent", "align": "center", "angle": 26},
+      {"field": "kicker", "x": 0.038, "y": 0.876, "w": 0.511, "h": 0.018, "face": "body_font", "shadow": true, "tracking": 0.075},
+      {"field": "footer", "x": 0.038, "y": 0.911, "w": 0.505, "h": 0.019, "face": "body_font", "shadow": true},
+      {"field": "feature", "x": 0.572, "y": 0.882, "w": 0.388, "h": 0.06, "face": "body_font", "align": "right", "stretch": true, "shadow": true},
+      {"field": "line", "x": 0.039, "y": 0.957, "w": 0.921, "h": 0.005, "color": "accent"}
+    ]
+  },
+  "十二回合": {
+    "name": "十二回合", "ink": "#FFFCF2", "accent": "#FF3026", "paper": "#161215",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 0.205, "h": 0.251, "color": "accent"},
+      {"field": "issue", "x": 0.015, "y": 0.024, "w": 0.173, "h": 0.133, "face": "body_font", "stretch": true, "tracking": -0.08},
+      {"field": "subtitle", "x": 0.021, "y": 0.193, "w": 0.163, "h": 0.027, "face": "body_font", "stretch": true},
+      {"field": "masthead", "x": 0.809, "y": 0.023, "w": 0.157, "h": 0.338, "face": "body_font", "align": "center", "stretch": true, "shadow": true, "angle": 90, "tracking": -0.035},
+      {"field": "left", "x": 0.043, "y": 0.653, "w": 0.315, "h": 0.088, "face": "body_font", "shadow": true, "tracking": -0.03},
+      {"field": "line", "x": 0.045, "y": 0.765, "w": 0.906, "h": 0.005, "color": "accent"},
+      {"field": "kicker", "x": 0.395, "y": 0.718, "w": 0.56, "h": 0.021, "face": "body_font", "align": "right", "shadow": true, "tracking": 0.12},
+      {"field": "feature", "x": 0.037, "y": 0.793, "w": 0.925, "h": 0.13, "face": "body_font", "stretch": true},
+      {"field": "footer", "x": 0.04, "y": 0.946, "w": 0.924, "h": 0.018, "face": "body_font", "align": "center", "tracking": 0.3}
+    ]
+  },
+  "冰上圆舞": {
+    "name": "冰上圆舞", "ink": "#0E3961", "accent": "#197EA8", "paper": "#F1F8FF",
+    "blocks": [
+      {"field": "masthead", "x": 0.045, "y": 0.036, "w": 0.656, "h": 0.096, "face": "accent_font", "stretch": true, "tracking": -0.044},
+      {"field": "issue", "x": 0.839, "y": 0.034, "w": 0.104, "h": 0.066, "align": "right"},
+      {"field": "line", "x": 0.817, "y": 0.032, "w": 0.002, "h": 0.115, "color": "accent"},
+      {"field": "subtitle", "x": 0.051, "y": 0.154, "w": 0.487, "h": 0.015, "face": "body_font", "tracking": 0.32},
+      {"field": "feature", "x": 0.89, "y": 0.492, "w": 0.026, "h": 0.242, "face": "body_font", "align": "center", "angle": 90, "tracking": 0.16},
+      {"field": "right", "x": 0.76, "y": 0.527, "w": 0.075, "h": 0.306, "color": "accent", "align": "center", "stretch": true, "angle": 0},
+      {"field": "line", "x": 0.729, "y": 0.846, "w": 0.213, "h": 0.002, "color": "accent"},
+      {"field": "footer", "x": 0.05, "y": 0.951, "w": 0.875, "h": 0.015, "face": "body_font", "tracking": 0.21},
+      {"field": "line", "x": 0.05, "y": 0.892, "w": 0.025, "h": 0.002, "color": "accent", "align": "center", "angle": 9},
+      {"field": "line", "x": 0.088, "y": 0.896, "w": 0.025, "h": 0.002, "color": "accent", "align": "center", "angle": 9},
+      {"field": "line", "x": 0.126, "y": 0.9, "w": 0.025, "h": 0.002, "color": "accent", "align": "center", "angle": 9},
+      {"field": "line", "x": 0.164, "y": 0.904, "w": 0.025, "h": 0.002, "color": "accent", "align": "center", "angle": 9},
+      {"field": "line", "x": 0.202, "y": 0.908, "w": 0.025, "h": 0.002, "color": "accent", "align": "center", "angle": 9},
+      {"field": "line", "x": 0.24, "y": 0.912, "w": 0.025, "h": 0.002, "color": "accent", "align": "center", "angle": 9},
+      {"field": "line", "x": 0.278, "y": 0.916, "w": 0.025, "h": 0.002, "color": "accent", "align": "center", "angle": 9}
+    ]
+  },
+  "弓弦之间": {
+    "name": "弓弦之间", "ink": "#FDF7E9", "accent": "#EABD6F", "paper": "#2D1615",
+    "blocks": [
+      {"field": "masthead", "x": 0.047, "y": 0.047, "w": 0.304, "h": 0.108, "stretch": true},
+      {"field": "issue", "x": 0.477, "y": 0.048, "w": 0.164, "h": 0.025, "color": "accent", "align": "right", "tracking": 0.22},
+      {"field": "line", "x": 0.051, "y": 0.188, "w": 0.116, "h": 0.003, "color": "accent"},
+      {"field": "feature", "x": 0.051, "y": 0.212, "w": 0.201, "h": 0.02, "face": "body_font", "tracking": 0.42},
+      {"field": "box", "x": 0.872, "y": 0.0, "w": 0.084, "h": 0.493, "color": "paper"},
+      {"field": "right", "x": 0.889, "y": 0.053, "w": 0.05, "h": 0.347, "align": "center", "stretch": true, "angle": 0},
+      {"field": "kicker", "x": 0.878, "y": 0.431, "w": 0.071, "h": 0.019, "color": "accent", "align": "center"},
+      {"field": "box", "x": 0.0, "y": 0.929, "w": 0.638, "h": 0.071, "color": "paper"},
+      {"field": "footer", "x": 0.046, "y": 0.954, "w": 0.546, "h": 0.017, "face": "body_font", "tracking": 0.2}
+    ]
+  },
+  "浪脊": {
+    "name": "浪脊", "ink": "#102B2C", "accent": "#FCEE73", "paper": "#FFFDEB",
+    "blocks": [
+      {"field": "box", "x": 0.03, "y": 0.025, "w": 0.938, "h": 0.115, "color": "accent"},
+      {"field": "masthead", "x": 0.042, "y": 0.035, "w": 0.664, "h": 0.094, "face": "body_font", "stretch": true, "tracking": -0.08},
+      {"field": "line", "x": 0.745, "y": 0.039, "w": 0.003, "h": 0.087},
+      {"field": "issue", "x": 0.78, "y": 0.047, "w": 0.155, "h": 0.033, "face": "body_font", "stretch": true},
+      {"field": "subtitle", "x": 0.782, "y": 0.094, "w": 0.146, "h": 0.015, "face": "body_font", "stretch": true},
+      {"field": "kicker", "x": 0.046, "y": 0.198, "w": 0.29, "h": 0.024, "color": "paper", "face": "body_font", "shadow": true, "tracking": 0.17},
+      {"field": "feature", "x": 0.049, "y": 0.753, "w": 0.887, "h": 0.116, "color": "paper", "face": "accent_font", "align": "center", "stretch": true, "shadow": true, "angle": -10, "tracking": -0.04},
+      {"field": "box", "x": 0.0, "y": 0.938, "w": 1.0, "h": 0.062},
+      {"field": "footer", "x": 0.043, "y": 0.957, "w": 0.908, "h": 0.023, "color": "accent", "face": "body_font", "align": "center", "tracking": 0.27}
+    ]
+  },
+  "弯道零点": {
+    "name": "弯道零点", "ink": "#F4EFE3", "accent": "#F57A28", "paper": "#0A1015",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 0.048, "h": 1.0, "color": "accent"},
+      {"field": "subtitle", "x": 0.013, "y": 0.058, "w": 0.02, "h": 0.295, "color": "paper", "face": "body_font", "align": "center", "angle": -90, "tracking": 0.22},
+      {"field": "line", "x": 0.012, "y": 0.411, "w": 0.025, "h": 0.004, "color": "paper"},
+      {"field": "footer", "x": 0.011, "y": 0.539, "w": 0.021, "h": 0.419, "color": "paper", "face": "body_font", "align": "center", "angle": -90, "tracking": 0.11},
+      {"field": "left", "x": 0.093, "y": 0.643, "w": 0.227, "h": 0.033, "face": "body_font", "shadow": true},
+      {"field": "right", "x": 0.793, "y": 0.6, "w": 0.167, "h": 0.085, "color": "accent", "face": "body_font", "align": "right", "stretch": true, "tracking": -0.08},
+      {"field": "line", "x": 0.092, "y": 0.703, "w": 0.861, "h": 0.004},
+      {"field": "masthead", "x": 0.083, "y": 0.732, "w": 0.62, "h": 0.164, "face": "body_font", "stretch": true, "tracking": -0.09, "effects": {"warp": {"shear": 0.18}}},
+      {"field": "feature", "x": 0.716, "y": 0.765, "w": 0.242, "h": 0.049, "color": "accent", "face": "body_font", "stretch": true},
+      {"field": "issue", "x": 0.723, "y": 0.846, "w": 0.235, "h": 0.045, "face": "body_font", "stretch": true},
+      {"field": "kicker", "x": 0.095, "y": 0.929, "w": 0.815, "h": 0.019, "face": "body_font", "tracking": 0.21}
+    ]
+  },
+  "红土赛点": {
+    "name": "红土赛点", "ink": "#F8EDCD", "accent": "#CDFF50", "paper": "#91351D",
+    "blocks": [
+      {"field": "box", "x": 0.039, "y": 0.042, "w": 0.102, "h": 0.102, "color": "accent"},
+      {"field": "literal", "x": 0.058, "y": 0.053, "w": 0.064, "h": 0.065, "color": "paper", "face": "body_font", "align": "center", "stretch": true, "text": "+"},
+      {"field": "masthead", "x": 0.17, "y": 0.044, "w": 0.63, "h": 0.118, "face": "body_font", "stretch": true, "tracking": -0.05},
+      {"field": "issue", "x": 0.83, "y": 0.048, "w": 0.131, "h": 0.034, "face": "body_font", "stretch": true},
+      {"field": "subtitle", "x": 0.176, "y": 0.184, "w": 0.452, "h": 0.017, "face": "body_font", "tracking": 0.18},
+      {"field": "line", "x": 0.732, "y": 0.217, "w": 0.22, "h": 0.003, "color": "accent"},
+      {"field": "kicker", "x": 0.601, "y": 0.239, "w": 0.353, "h": 0.018, "face": "body_font", "align": "right", "tracking": 0.15},
+      {"field": "feature", "x": 0.039, "y": 0.815, "w": 0.917, "h": 0.102, "color": "accent", "face": "accent_font", "align": "center", "stretch": true, "shadow": true, "angle": -3, "tracking": -0.027},
+      {"field": "footer", "x": 0.055, "y": 0.947, "w": 0.881, "h": 0.019, "face": "body_font", "align": "center", "shadow": true, "tracking": 0.24}
+    ]
+  },
+  "镁粉": {
+    "name": "镁粉", "ink": "#EFEDE6", "accent": "#F0B443", "paper": "#1B2021",
+    "blocks": [
+      {"field": "line", "x": 0.033, "y": 0.028, "w": 0.934, "h": 0.002},
+      {"field": "masthead", "x": 0.044, "y": 0.049, "w": 0.538, "h": 0.052, "face": "body_font", "stretch": true, "shadow": true},
+      {"field": "issue", "x": 0.767, "y": 0.049, "w": 0.182, "h": 0.056, "color": "accent", "face": "body_font", "align": "right", "stretch": true, "shadow": true},
+      {"field": "subtitle", "x": 0.046, "y": 0.132, "w": 0.032, "h": 0.243, "face": "body_font", "align": "center", "shadow": true, "angle": -90, "tracking": 0.25},
+      {"field": "box", "x": 0.0, "y": 0.663, "w": 0.078, "h": 0.337, "color": "accent"},
+      {"field": "literal", "x": 0.012, "y": 0.692, "w": 0.051, "h": 0.06, "color": "paper", "face": "body_font", "stretch": true, "text": "II"},
+      {"field": "feature", "x": 0.115, "y": 0.733, "w": 0.402, "h": 0.168, "stretch": true, "shadow": true},
+      {"field": "left", "x": 0.558, "y": 0.769, "w": 0.381, "h": 0.107, "color": "accent", "face": "body_font", "align": "right", "shadow": true, "tracking": 0.08},
+      {"field": "line", "x": 0.125, "y": 0.931, "w": 0.803, "h": 0.002},
+      {"field": "kicker", "x": 0.13, "y": 0.952, "w": 0.415, "h": 0.016, "face": "body_font", "shadow": true},
+      {"field": "footer", "x": 0.536, "y": 0.952, "w": 0.396, "h": 0.016, "face": "body_font", "align": "right", "shadow": true}
+    ]
+  },
+  "向量剧场": {
+    "name": "向量剧场", "ink": "#191914", "accent": "#C62514", "paper": "#F3D475",
+    "blocks": [
+      {"field": "masthead", "x": 0.038, "y": 0.039, "w": 0.684, "h": 0.144, "face": "body_font", "stretch": true, "tracking": -0.08},
+      {"field": "box", "x": 0.759, "y": 0.0, "w": 0.201, "h": 0.252, "color": "accent"},
+      {"field": "issue", "x": 0.778, "y": 0.033, "w": 0.166, "h": 0.111, "color": "paper", "face": "body_font", "stretch": true},
+      {"field": "subtitle", "x": 0.779, "y": 0.183, "w": 0.168, "h": 0.025, "color": "paper", "face": "body_font", "stretch": true},
+      {"field": "line", "x": 0.047, "y": 0.209, "w": 0.593, "h": 0.007},
+      {"field": "left", "x": 0.047, "y": 0.236, "w": 0.203, "h": 0.032, "face": "body_font"},
+      {"field": "right", "x": 0.066, "y": 0.382, "w": 0.109, "h": 0.429, "align": "center", "stretch": true, "angle": 0},
+      {"field": "feature", "x": 0.214, "y": 0.438, "w": 0.025, "h": 0.369, "face": "body_font", "align": "center", "angle": 90, "tracking": 0.14},
+      {"field": "line", "x": 0.044, "y": 0.919, "w": 0.149, "h": 0.011, "color": "accent"},
+      {"field": "footer", "x": 0.041, "y": 0.951, "w": 0.613, "h": 0.015, "face": "body_font", "tracking": 0.2}
+    ]
+  },
+  "像素来客": {
+    "name": "像素来客", "ink": "#80F5FF", "accent": "#F1FFFA", "paper": "#071520",
+    "blocks": [
+      {"field": "box", "x": 0.046, "y": 0.038, "w": 0.021, "h": 0.016},
+      {"field": "box", "x": 0.114, "y": 0.038, "w": 0.021, "h": 0.016},
+      {"field": "box", "x": 0.046, "y": 0.09, "w": 0.021, "h": 0.016},
+      {"field": "box", "x": 0.08, "y": 0.064, "w": 0.021, "h": 0.016},
+      {"field": "box", "x": 0.114, "y": 0.064, "w": 0.021, "h": 0.016},
+      {"field": "box", "x": 0.08, "y": 0.116, "w": 0.021, "h": 0.016},
+      {"field": "box", "x": 0.148, "y": 0.09, "w": 0.021, "h": 0.016},
+      {"field": "box", "x": 0.148, "y": 0.116, "w": 0.021, "h": 0.016},
+      {"field": "issue", "x": 0.746, "y": 0.042, "w": 0.214, "h": 0.029, "color": "accent", "face": "body_font", "align": "right", "shadow": true, "tracking": 0.085},
+      {"field": "subtitle", "x": 0.039, "y": 0.275, "w": 0.019, "h": 0.241, "face": "body_font", "align": "center", "shadow": true, "angle": -90, "tracking": 0.18},
+      {"field": "kicker", "x": 0.939, "y": 0.319, "w": 0.019, "h": 0.296, "face": "body_font", "align": "center", "shadow": true, "angle": 90, "tracking": 0.18},
+      {"field": "box", "x": 0.024, "y": 0.752, "w": 0.952, "h": 0.213, "color": "paper"},
+      {"field": "masthead", "x": 0.043, "y": 0.773, "w": 0.627, "h": 0.119, "face": "body_font", "stretch": true, "tracking": -0.06},
+      {"field": "feature", "x": 0.685, "y": 0.767, "w": 0.267, "h": 0.048, "color": "accent", "face": "body_font", "align": "right", "stretch": true},
+      {"field": "footer", "x": 0.695, "y": 0.854, "w": 0.256, "h": 0.019, "color": "accent", "face": "body_font", "align": "right"},
+      {"field": "box", "x": 0.042, "y": 0.913, "w": 0.024, "h": 0.021, "color": "accent"},
+      {"field": "box", "x": 0.08, "y": 0.913, "w": 0.024, "h": 0.021},
+      {"field": "box", "x": 0.118, "y": 0.913, "w": 0.024, "h": 0.021},
+      {"field": "box", "x": 0.156, "y": 0.913, "w": 0.024, "h": 0.021, "color": "accent"},
+      {"field": "box", "x": 0.194, "y": 0.913, "w": 0.024, "h": 0.021},
+      {"field": "box", "x": 0.232, "y": 0.913, "w": 0.024, "h": 0.021},
+      {"field": "box", "x": 0.27, "y": 0.913, "w": 0.024, "h": 0.021, "color": "accent"},
+      {"field": "box", "x": 0.308, "y": 0.913, "w": 0.024, "h": 0.021},
+      {"field": "box", "x": 0.346, "y": 0.913, "w": 0.024, "h": 0.021},
+      {"field": "box", "x": 0.384, "y": 0.913, "w": 0.024, "h": 0.021, "color": "accent"},
+      {"field": "box", "x": 0.422, "y": 0.913, "w": 0.024, "h": 0.021},
+      {"field": "box", "x": 0.46, "y": 0.913, "w": 0.024, "h": 0.021},
+      {"field": "box", "x": 0.498, "y": 0.913, "w": 0.024, "h": 0.021, "color": "accent"},
+      {"field": "box", "x": 0.536, "y": 0.913, "w": 0.024, "h": 0.021},
+      {"field": "box", "x": 0.574, "y": 0.913, "w": 0.024, "h": 0.021},
+      {"field": "box", "x": 0.612, "y": 0.913, "w": 0.024, "h": 0.021, "color": "accent"},
+      {"field": "box", "x": 0.65, "y": 0.913, "w": 0.024, "h": 0.021},
+      {"field": "box", "x": 0.688, "y": 0.913, "w": 0.024, "h": 0.021},
+      {"field": "box", "x": 0.726, "y": 0.913, "w": 0.024, "h": 0.021, "color": "accent"},
+      {"field": "box", "x": 0.764, "y": 0.913, "w": 0.024, "h": 0.021},
+      {"field": "box", "x": 0.802, "y": 0.913, "w": 0.024, "h": 0.021},
+      {"field": "box", "x": 0.84, "y": 0.913, "w": 0.024, "h": 0.021, "color": "accent"},
+      {"field": "box", "x": 0.878, "y": 0.913, "w": 0.024, "h": 0.021},
+      {"field": "box", "x": 0.916, "y": 0.913, "w": 0.024, "h": 0.021}
+    ]
+  },
+  "坐标偏移": {
+    "name": "坐标偏移", "ink": "#171717", "accent": "#2237C3", "paper": "#F8F1DE",
+    "blocks": [
+      {"field": "box", "x": 0.043, "y": 0.0, "w": 0.122, "h": 0.245},
+      {"field": "box", "x": 0.165, "y": 0.122, "w": 0.173, "h": 0.123, "color": "accent"},
+      {"field": "issue", "x": 0.062, "y": 0.036, "w": 0.084, "h": 0.041, "color": "paper", "face": "body_font", "stretch": true},
+      {"field": "line", "x": 0.044, "y": 0.269, "w": 0.551, "h": 0.006},
+      {"field": "subtitle", "x": 0.043, "y": 0.304, "w": 0.451, "h": 0.035, "color": "paper", "face": "body_font", "tracking": 0.12},
+      {"field": "left", "x": 0.036, "y": 0.373, "w": 0.483, "h": 0.155, "face": "body_font", "tracking": -0.055},
+      {"field": "kicker", "x": 0.044, "y": 0.561, "w": 0.37, "h": 0.019, "color": "paper", "face": "body_font", "tracking": 0.15},
+      {"field": "footer", "x": 0.039, "y": 0.659, "w": 0.272, "h": 0.019, "color": "paper", "face": "body_font", "tracking": 0.03},
+      {"field": "box", "x": 0.331, "y": 0.63, "w": 0.669, "h": 0.088, "color": "accent"},
+      {"field": "feature", "x": 0.356, "y": 0.645, "w": 0.598, "h": 0.054, "color": "paper", "face": "body_font", "stretch": true},
+      {"field": "masthead", "x": 0.028, "y": 0.754, "w": 0.948, "h": 0.19, "face": "body_font", "stretch": true, "tracking": -0.076}
+    ]
+  },
+  "空间旅人": {
+    "name": "空间旅人", "ink": "#40303B", "accent": "#B63423", "paper": "#FDF3DA",
+    "blocks": [
+      {"field": "issue", "x": 0.039, "y": 0.038, "w": 0.215, "h": 0.019, "color": "paper", "face": "body_font", "shadow": true, "tracking": 0.27},
+      {"field": "subtitle", "x": 0.591, "y": 0.038, "w": 0.362, "h": 0.019, "color": "paper", "face": "body_font", "align": "right", "shadow": true, "tracking": 0.13},
+      {"field": "masthead", "x": 0.143, "y": 0.094, "w": 0.731, "h": 0.082, "color": "paper", "align": "center", "stretch": true, "tracking": 0.27},
+      {"field": "line", "x": 0.499, "y": 0.207, "w": 0.002, "h": 0.155, "color": "paper"},
+      {"field": "literal", "x": 0.475, "y": 0.361, "w": 0.048, "h": 0.032, "color": "paper", "face": "body_font", "align": "center", "text": "+"},
+      {"field": "feature", "x": 0.286, "y": 0.736, "w": 0.429, "h": 0.054, "align": "center", "stretch": true, "tracking": 0.24},
+      {"field": "kicker", "x": 0.281, "y": 0.819, "w": 0.439, "h": 0.014, "face": "body_font", "align": "center", "tracking": 0.28},
+      {"field": "line", "x": 0.039, "y": 0.92, "w": 0.922, "h": 0.002},
+      {"field": "footer", "x": 0.075, "y": 0.942, "w": 0.85, "h": 0.014, "face": "body_font", "align": "center", "tracking": 0.17},
+      {"field": "line", "x": 0.039, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.085, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.131, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.177, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.223, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.269, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.315, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.361, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.407, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.453, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.499, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.545, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.591, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.637, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.683, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.729, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.775, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.821, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.867, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.913, "y": 0.905, "w": 0.002, "h": 0.014},
+      {"field": "line", "x": 0.959, "y": 0.905, "w": 0.002, "h": 0.014}
+    ]
+  },
+  "信号测试": {
+    "name": "信号测试", "ink": "#151511", "accent": "#E14A10", "paper": "#F9EAD1",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 0.11, "h": 1.0},
+      {"field": "masthead", "x": 0.021, "y": 0.029, "w": 0.071, "h": 0.392, "color": "paper", "face": "body_font", "align": "center", "stretch": true, "angle": -90},
+      {"field": "issue", "x": 0.02, "y": 0.889, "w": 0.074, "h": 0.073, "color": "accent", "face": "body_font", "align": "center", "stretch": true, "angle": -90},
+      {"field": "line", "x": 0.032, "y": 0.472, "w": 0.053, "h": 0.006, "color": "accent"},
+      {"field": "line", "x": 0.032, "y": 0.491, "w": 0.04, "h": 0.006, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.51, "w": 0.028, "h": 0.006, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.529, "w": 0.016, "h": 0.006, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.548, "w": 0.028, "h": 0.006, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.567, "w": 0.04, "h": 0.006, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.586, "w": 0.053, "h": 0.006, "color": "accent"},
+      {"field": "line", "x": 0.032, "y": 0.605, "w": 0.04, "h": 0.006, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.624, "w": 0.028, "h": 0.006, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.643, "w": 0.016, "h": 0.006, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.662, "w": 0.028, "h": 0.006, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.681, "w": 0.04, "h": 0.006, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.7, "w": 0.053, "h": 0.006, "color": "accent"},
+      {"field": "line", "x": 0.032, "y": 0.719, "w": 0.04, "h": 0.006, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.738, "w": 0.028, "h": 0.006, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.757, "w": 0.016, "h": 0.006, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.776, "w": 0.028, "h": 0.006, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.795, "w": 0.04, "h": 0.006, "color": "paper"},
+      {"field": "line", "x": 0.032, "y": 0.814, "w": 0.053, "h": 0.006, "color": "accent"},
+      {"field": "line", "x": 0.032, "y": 0.833, "w": 0.04, "h": 0.006, "color": "paper"},
+      {"field": "box", "x": 0.143, "y": 0.704, "w": 0.816, "h": 0.253, "color": "paper"},
+      {"field": "subtitle", "x": 0.174, "y": 0.727, "w": 0.385, "h": 0.021, "face": "body_font", "tracking": 0.13},
+      {"field": "kicker", "x": 0.647, "y": 0.727, "w": 0.286, "h": 0.021, "color": "accent", "face": "body_font", "align": "right"},
+      {"field": "line", "x": 0.174, "y": 0.769, "w": 0.75, "h": 0.003},
+      {"field": "feature", "x": 0.163, "y": 0.79, "w": 0.558, "h": 0.113, "face": "body_font", "stretch": true},
+      {"field": "footer", "x": 0.174, "y": 0.919, "w": 0.497, "h": 0.014, "face": "body_font", "tracking": 0.19},
+      {"field": "code", "x": 0.763, "y": 0.827, "w": 0.16, "h": 0.083}
+    ]
+  },
+  "明日标本": {
+    "name": "明日标本", "ink": "#102D21", "accent": "#BFFF4D", "paper": "#E3F8EF",
+    "blocks": [
+      {"field": "box", "x": 0.039, "y": 0.032, "w": 0.293, "h": 0.147},
+      {"field": "left", "x": 0.054, "y": 0.057, "w": 0.225, "h": 0.069, "color": "paper", "face": "body_font", "tracking": 0.075},
+      {"field": "issue", "x": 0.055, "y": 0.145, "w": 0.151, "h": 0.018, "color": "accent", "face": "body_font"},
+      {"field": "subtitle", "x": 0.887, "y": 0.055, "w": 0.044, "h": 0.204, "face": "body_font", "align": "center", "angle": 90},
+      {"field": "box", "x": 0.572, "y": 0.477, "w": 0.428, "h": 0.192, "color": "accent"},
+      {"field": "kicker", "x": 0.606, "y": 0.498, "w": 0.338, "h": 0.017, "face": "body_font", "tracking": 0.14},
+      {"field": "line", "x": 0.606, "y": 0.535, "w": 0.355, "h": 0.002},
+      {"field": "feature", "x": 0.599, "y": 0.566, "w": 0.36, "h": 0.069, "stretch": true},
+      {"field": "masthead", "x": 0.035, "y": 0.785, "w": 0.928, "h": 0.105, "stretch": true, "tracking": -0.04},
+      {"field": "line", "x": 0.043, "y": 0.909, "w": 0.916, "h": 0.003},
+      {"field": "footer", "x": 0.044, "y": 0.936, "w": 0.914, "h": 0.02, "align": "center", "tracking": 0.21}
+    ]
+  },
+  "晶体折射": {
+    "name": "晶体折射", "ink": "#FFFEF2", "accent": "#FF460B", "paper": "#161119",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 0.108, "h": 1.0, "color": "paper"},
+      {"field": "masthead", "x": 0.018, "y": 0.036, "w": 0.074, "h": 0.358, "align": "center", "stretch": true, "angle": -90},
+      {"field": "issue", "x": 0.028, "y": 0.911, "w": 0.056, "h": 0.039, "face": "body_font", "stretch": true},
+      {"field": "subtitle", "x": 0.035, "y": 0.494, "w": 0.03, "h": 0.307, "face": "body_font", "align": "center", "angle": -90, "tracking": 0.12},
+      {"field": "box", "x": 0.108, "y": 0.038, "w": 0.156, "h": 0.022, "color": "#EC3818"},
+      {"field": "box", "x": 0.108, "y": 0.069, "w": 0.137, "h": 0.022, "color": "#FFA32D"},
+      {"field": "box", "x": 0.108, "y": 0.1, "w": 0.118, "h": 0.022, "color": "#ECE345"},
+      {"field": "box", "x": 0.108, "y": 0.131, "w": 0.099, "h": 0.022, "color": "#20BBB3"},
+      {"field": "box", "x": 0.108, "y": 0.162, "w": 0.08, "h": 0.022, "color": "#286ADD"},
+      {"field": "box", "x": 0.108, "y": 0.193, "w": 0.061, "h": 0.022, "color": "#7045E4"},
+      {"field": "feature", "x": 0.212, "y": 0.711, "w": 0.687, "h": 0.114, "align": "center", "stretch": true, "shadow": true, "angle": -12, "tracking": 0.05},
+      {"field": "kicker", "x": 0.521, "y": 0.872, "w": 0.433, "h": 0.021, "color": "accent", "face": "body_font", "align": "right", "tracking": 0.16},
+      {"field": "line", "x": 0.254, "y": 0.917, "w": 0.7, "h": 0.002},
+      {"field": "footer", "x": 0.256, "y": 0.942, "w": 0.702, "h": 0.013, "face": "body_font", "align": "right", "tracking": 0.1}
+    ]
+  },
+  "城市切片": {
+    "name": "城市切片", "ink": "#101312", "accent": "#C4F341", "paper": "#ECFBEB",
+    "blocks": [
+      {"field": "box", "x": -0.012, "y": 0.025, "w": 0.79, "h": 0.197},
+      {"field": "masthead", "x": 0.021, "y": 0.057, "w": 0.72, "h": 0.101, "color": "accent", "face": "body_font", "stretch": true, "tracking": -0.045},
+      {"field": "subtitle", "x": 0.032, "y": 0.18, "w": 0.531, "h": 0.019, "color": "paper", "face": "body_font", "tracking": 0.27},
+      {"field": "box", "x": 0.805, "y": 0.025, "w": 0.169, "h": 0.12, "color": "accent"},
+      {"field": "issue", "x": 0.821, "y": 0.046, "w": 0.134, "h": 0.079, "face": "body_font", "stretch": true},
+      {"field": "box", "x": 0.039, "y": 0.344, "w": 0.11, "h": 0.37},
+      {"field": "right", "x": 0.061, "y": 0.362, "w": 0.063, "h": 0.325, "color": "paper", "face": "body_font", "align": "center", "stretch": true, "angle": 0},
+      {"field": "box", "x": 0.0, "y": 0.837, "w": 1.0, "h": 0.073, "color": "accent", "align": "center", "angle": 12},
+      {"field": "feature", "x": 0.134, "y": 0.843, "w": 0.484, "h": 0.029, "face": "body_font", "align": "center", "angle": 12, "tracking": 0.085},
+      {"field": "box", "x": 0.594, "y": 0.698, "w": 0.406, "h": 0.086},
+      {"field": "footer", "x": 0.611, "y": 0.727, "w": 0.371, "h": 0.024, "color": "paper", "face": "body_font"}
+    ]
+  },
+  "泥与火": {
+    "name": "泥与火", "ink": "#F6E9CF", "accent": "#E59553", "paper": "#33261E",
+    "blocks": [
+      {"field": "masthead", "x": 0.049, "y": 0.047, "w": 0.227, "h": 0.084, "stretch": true, "shadow": true},
+      {"field": "line", "x": 0.31, "y": 0.048, "w": 0.002, "h": 0.079, "color": "accent"},
+      {"field": "subtitle", "x": 0.343, "y": 0.061, "w": 0.419, "h": 0.018, "face": "body_font", "shadow": true, "tracking": 0.18},
+      {"field": "issue", "x": 0.343, "y": 0.097, "w": 0.139, "h": 0.022, "color": "accent", "shadow": true, "tracking": 0.28},
+      {"field": "box", "x": 0.0, "y": 0.746, "w": 0.428, "h": 0.254, "color": "paper"},
+      {"field": "kicker", "x": 0.041, "y": 0.779, "w": 0.335, "h": 0.019, "color": "accent", "tracking": 0.13},
+      {"field": "feature", "x": 0.038, "y": 0.83, "w": 0.344, "h": 0.081, "stretch": true},
+      {"field": "footer", "x": 0.043, "y": 0.946, "w": 0.335, "h": 0.017},
+      {"field": "left", "x": 0.613, "y": 0.814, "w": 0.329, "h": 0.116, "face": "accent_font", "align": "right", "shadow": true, "tracking": -0.025}
+    ]
+  },
+  "北纬六十": {
+    "name": "北纬六十", "ink": "#16242D", "accent": "#FFCA31", "paper": "#F5F1E7",
+    "blocks": [
+      {"field": "masthead", "x": 0.043, "y": 0.035, "w": 0.553, "h": 0.057, "face": "body_font", "stretch": true, "tracking": 0.1},
+      {"field": "issue", "x": 0.706, "y": 0.035, "w": 0.247, "h": 0.055, "align": "right", "stretch": true, "tracking": -0.01},
+      {"field": "line", "x": 0.039, "y": 0.113, "w": 0.918, "h": 0.003},
+      {"field": "box", "x": 0.042, "y": 0.658, "w": 0.06, "h": 0.247, "color": "accent"},
+      {"field": "subtitle", "x": 0.059, "y": 0.676, "w": 0.022, "h": 0.209, "face": "body_font", "align": "center", "angle": -90, "tracking": 0.18},
+      {"field": "kicker", "x": 0.167, "y": 0.732, "w": 0.688, "h": 0.021, "color": "accent", "face": "body_font", "shadow": true, "tracking": 0.2},
+      {"field": "feature", "x": 0.154, "y": 0.78, "w": 0.755, "h": 0.129, "color": "paper", "stretch": true, "shadow": true, "tracking": 0.18},
+      {"field": "footer", "x": 0.172, "y": 0.943, "w": 0.749, "h": 0.017, "color": "paper", "face": "body_font", "shadow": true, "tracking": 0.12}
+    ]
+  },
+  "追花人": {
+    "name": "追花人", "ink": "#37321D", "accent": "#FFCE27", "paper": "#FCF9ED",
+    "blocks": [
+      {"field": "issue", "x": 0.043, "y": 0.034, "w": 0.114, "h": 0.081, "stretch": true},
+      {"field": "subtitle", "x": 0.187, "y": 0.038, "w": 0.345, "h": 0.019, "face": "body_font", "tracking": 0.18},
+      {"field": "kicker", "x": 0.187, "y": 0.085, "w": 0.552, "h": 0.026, "face": "accent_font"},
+      {"field": "line", "x": 0.039, "y": 0.134, "w": 0.922, "h": 0.002},
+      {"field": "masthead", "x": 0.039, "y": 0.161, "w": 0.922, "h": 0.109, "stretch": true, "tracking": -0.032},
+      {"field": "box", "x": 0.718, "y": 0.477, "w": 0.229, "h": 0.204, "color": "accent"},
+      {"field": "feature", "x": 0.733, "y": 0.512, "w": 0.191, "h": 0.055, "stretch": true},
+      {"field": "line", "x": 0.75, "y": 0.593, "w": 0.156, "h": 0.003},
+      {"field": "line", "x": 0.75, "y": 0.605, "w": 0.156, "h": 0.003},
+      {"field": "line", "x": 0.75, "y": 0.617, "w": 0.156, "h": 0.003},
+      {"field": "line", "x": 0.75, "y": 0.629, "w": 0.156, "h": 0.003},
+      {"field": "footer", "x": 0.043, "y": 0.938, "w": 0.917, "h": 0.02, "color": "paper", "align": "center", "shadow": true, "tracking": 0.25}
+    ]
+  },
+  "石阶之上": {
+    "name": "石阶之上", "ink": "#131414", "accent": "#DE4023", "paper": "#F3F0EA",
+    "blocks": [
+      {"field": "box", "x": 0.522, "y": 0.0, "w": 0.478, "h": 0.296, "color": "paper"},
+      {"field": "masthead", "x": 0.546, "y": 0.029, "w": 0.419, "h": 0.091, "face": "body_font", "stretch": true, "tracking": -0.06},
+      {"field": "subtitle", "x": 0.554, "y": 0.149, "w": 0.375, "h": 0.019, "face": "body_font", "tracking": 0.2},
+      {"field": "line", "x": 0.554, "y": 0.196, "w": 0.404, "h": 0.002},
+      {"field": "issue", "x": 0.554, "y": 0.216, "w": 0.142, "h": 0.054, "color": "accent", "face": "body_font", "stretch": true},
+      {"field": "feature", "x": 0.732, "y": 0.247, "w": 0.227, "h": 0.019, "face": "body_font", "align": "right"},
+      {"field": "box", "x": 0.648, "y": 0.328, "w": 0.106, "h": 0.41},
+      {"field": "right", "x": 0.674, "y": 0.361, "w": 0.053, "h": 0.343, "color": "paper", "align": "center", "stretch": true, "angle": 0},
+      {"field": "line", "x": 0.649, "y": 0.744, "w": 0.104, "h": 0.011, "color": "accent"},
+      {"field": "footer", "x": 0.045, "y": 0.942, "w": 0.562, "h": 0.014, "color": "paper", "face": "body_font", "shadow": true, "tracking": 0.045}
+    ]
+  },
+  "高原的风": {
+    "name": "高原的风", "ink": "#422224", "accent": "#AE1529", "paper": "#FBF2D5",
+    "blocks": [
+      {"field": "box", "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.162, "color": "paper"},
+      {"field": "masthead", "x": 0.04, "y": 0.032, "w": 0.925, "h": 0.073, "color": "accent", "stretch": true, "tracking": 0.04},
+      {"field": "issue", "x": 0.046, "y": 0.122, "w": 0.177, "h": 0.017, "face": "body_font"},
+      {"field": "subtitle", "x": 0.256, "y": 0.121, "w": 0.699, "h": 0.018, "face": "body_font", "align": "right", "tracking": 0.16},
+      {"field": "box", "x": 0.031, "y": 0.681, "w": 0.017, "h": 0.012, "color": "paper"},
+      {"field": "box", "x": 0.056, "y": 0.694, "w": 0.017, "h": 0.012, "color": "accent"},
+      {"field": "box", "x": 0.081, "y": 0.681, "w": 0.017, "h": 0.012, "color": "paper"},
+      {"field": "box", "x": 0.106, "y": 0.694, "w": 0.017, "h": 0.012, "color": "accent"},
+      {"field": "box", "x": 0.131, "y": 0.681, "w": 0.017, "h": 0.012, "color": "paper"},
+      {"field": "box", "x": 0.156, "y": 0.694, "w": 0.017, "h": 0.012, "color": "accent"},
+      {"field": "box", "x": 0.181, "y": 0.681, "w": 0.017, "h": 0.012, "color": "paper"},
+      {"field": "box", "x": 0.206, "y": 0.694, "w": 0.017, "h": 0.012, "color": "accent"},
+      {"field": "box", "x": 0.231, "y": 0.681, "w": 0.017, "h": 0.012, "color": "paper"},
+      {"field": "box", "x": 0.256, "y": 0.694, "w": 0.017, "h": 0.012, "color": "accent"},
+      {"field": "box", "x": 0.281, "y": 0.681, "w": 0.017, "h": 0.012, "color": "paper"},
+      {"field": "kicker", "x": 0.039, "y": 0.741, "w": 0.318, "h": 0.023, "color": "paper", "shadow": true, "tracking": 0.27},
+      {"field": "feature", "x": 0.032, "y": 0.79, "w": 0.721, "h": 0.119, "color": "paper", "stretch": true, "shadow": true, "tracking": 0.1},
+      {"field": "footer", "x": 0.041, "y": 0.936, "w": 0.708, "h": 0.015, "color": "paper", "face": "body_font", "shadow": true, "tracking": 0.135}
+    ]
+  },
+  "灯塔值夜": {
+    "name": "灯塔值夜", "ink": "#F8F0DB", "accent": "#F69D58", "paper": "#151E2C",
+    "blocks": [
+      {"field": "box", "x": 0.027, "y": 0.028, "w": 0.125, "h": 0.1, "color": "accent"},
+      {"field": "issue", "x": 0.039, "y": 0.05, "w": 0.102, "h": 0.051, "color": "paper", "face": "body_font", "stretch": true},
+      {"field": "masthead", "x": 0.176, "y": 0.029, "w": 0.777, "h": 0.071, "stretch": true, "tracking": 0.04},
+      {"field": "subtitle", "x": 0.179, "y": 0.123, "w": 0.545, "h": 0.017, "face": "body_font", "shadow": true, "tracking": 0.27},
+      {"field": "line", "x": 0.128, "y": 0.196, "w": 0.829, "h": 0.002},
+      {"field": "left", "x": 0.698, "y": 0.219, "w": 0.268, "h": 0.054, "color": "accent", "align": "right", "shadow": true},
+      {"field": "kicker", "x": 0.042, "y": 0.752, "w": 0.738, "h": 0.019, "color": "accent", "face": "body_font", "shadow": true, "tracking": 0.25},
+      {"field": "feature", "x": 0.035, "y": 0.798, "w": 0.622, "h": 0.105, "stretch": true, "shadow": true},
+      {"field": "footer", "x": 0.043, "y": 0.938, "w": 0.662, "h": 0.02, "shadow": true, "tracking": 0.27},
+      {"field": "code", "x": 0.788, "y": 0.896, "w": 0.166, "h": 0.064}
+    ]
   }
 }

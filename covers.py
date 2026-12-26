@@ -27,6 +27,7 @@ PAINTS = ("ink", "accent", "paper")
 RATIOS = {"原图": None, "3:4": .75, "4:5": .8, "2:3": 2/3, "1:1": 1.}
 MODES = ["原图", "白底扩版", "铺满裁切"]
 BUILTINS = json.loads((Path(__file__).parent / "config/covers.json").read_text(encoding="utf-8"))
+CATALOG = json.loads((Path(__file__).parent / "config/cover_catalog.json").read_text(encoding="utf-8"))
 HEX = re.compile(r"#[0-9a-fA-F]{6}")
 LIMITS = {**PLACEMENT, "tracking": (-.15, 1)}
 

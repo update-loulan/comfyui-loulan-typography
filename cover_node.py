@@ -10,7 +10,7 @@ from comfy.utils import ProgressBar
 from PIL import Image
 import torch
 
-from .covers import BUILTINS, MODES, RATIOS, TEXT, draw_cover
+from .covers import BUILTINS, CATALOG, MODES, RATIOS, TEXT, draw_cover
 from .studio import bitmap, tensor
 from .typography import UNSET, font_names
 
@@ -22,7 +22,7 @@ class ArtCover(io.ComfyNode):
         others = ["同主字体", *[font for font in fonts if font != UNSET]]
         return io.Schema(
             node_id="LoulanArtCover", display_name="楼兰艺术字 · 杂志封面", category="Loulan / 楼兰艺术字",
-            description="接入图片后可直接运行。打开封面工作室可换字体或版式。白底人物可用白底扩版，其他照片可接白色主体遮罩。",
+            description="接入图片即可运行。在封面工作室按分类或景别浏览 100 套人像版式，可选用示例文案。白底人物可用白底扩版，其他照片可接白色主体遮罩。",
             search_aliases=["杂志", "时尚海报", "Magazine Cover", "Loulan Cover", "SVG 贴纸", "Emoji", "PNG 贴纸", "立体字"],
             inputs=[
                 io.Image.Input("image", display_name="模特图"),
@@ -96,6 +96,10 @@ def register_cover_routes(routes, validate):
     @routes.get("/loulan-art/covers")
     async def covers(request):
         return web.json_response(BUILTINS)
+
+    @routes.get("/loulan-art/cover-catalog")
+    async def cover_catalog(request):
+        return web.json_response(CATALOG)
 
     @routes.post("/loulan-art/cover-proof")
     async def proof(request):

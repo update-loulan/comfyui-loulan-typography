@@ -1,0 +1,1404 @@
+{
+  "经典双栏": {
+    "id": 1,
+    "group": "经典原版",
+    "shot": "半身",
+    "copy": {
+      "masthead": "AURELLE",
+      "subtitle": "THE PORTRAIT EDIT",
+      "issue": "SPRING    /    01",
+      "left": "THE\nCUT",
+      "left_note": "A line in\nivory",
+      "right": "SILK\nROAD",
+      "right_note": "A knot of\nrouge",
+      "feature": "Quiet Luxury",
+      "kicker": "AN ODE TO TAILORING",
+      "footer": "ATELIER    /    PARIS    /    STUDIES"
+    }
+  },
+  "黑金典藏": {
+    "id": 2,
+    "group": "经典原版",
+    "shot": "特写",
+    "copy": {
+      "masthead": "SOLENE",
+      "subtitle": "OBJECTS",
+      "issue": "NO. 02    /    ORNAMENT",
+      "left": "GOLD\nLEAF",
+      "left_note": "The craft\nof light",
+      "right": "THE\nMUSE",
+      "right_note": "A study\nin velvet",
+      "feature": "Black Opal",
+      "kicker": "THE JEWELRY EDIT",
+      "footer": "PORTRAITS     /     AFTER DARK"
+    }
+  },
+  "赤色宣言": {
+    "id": 3,
+    "group": "经典原版",
+    "shot": "全身",
+    "copy": {
+      "masthead": "ARCHIVE",
+      "issue": "NO. 03    /    STAGE",
+      "feature": "In Motion",
+      "footer": "DANCE AS A SECOND LANGUAGE"
+    }
+  },
+  "蓝调特写": {
+    "id": 4,
+    "group": "经典原版",
+    "shot": "半身",
+    "copy": {
+      "masthead": "BLUEPRINT",
+      "subtitle": "HOUSES & PEOPLE",
+      "issue": "TOKYO    /    04",
+      "left": "CITY\nPLAN",
+      "left_note": "A room of\nour own",
+      "right": "IN THE\nOPEN",
+      "right_note": "Rooms for\ndaylight",
+      "feature": "Clear Lines",
+      "kicker": "THE ARCHITECT"
+    }
+  },
+  "留白画报": {
+    "id": 5,
+    "group": "经典原版",
+    "shot": "半身",
+    "copy": {
+      "masthead": "FOLIO",
+      "subtitle": "NOTES ON PAINTING",
+      "issue": "STUDIO VISIT     05",
+      "left": "Slow\nHours",
+      "feature": "The Quiet Wall",
+      "kicker": "INSIDE THE STUDIO",
+      "footer": "PIGMENT     /     LINEN     /     DAYLIGHT"
+    }
+  },
+  "霓虹夜刊": {
+    "id": 6,
+    "group": "经典原版",
+    "shot": "特写",
+    "copy": {
+      "masthead": "VOLT",
+      "subtitle": "SOUND CULTURE",
+      "issue": "SESSION 06",
+      "right": "HIGH\nBEAM",
+      "right_note": "Night drive\nat 2 a.m.",
+      "feature": "Afterparty",
+      "kicker": "LIVE FROM THE BASEMENT",
+      "footer": "NIGHT EDITION     /     SIDE B"
+    }
+  },
+  "电影银幕": {
+    "id": 7,
+    "group": "经典原版",
+    "shot": "半身",
+    "copy": {
+      "masthead": "NORTHBOUND",
+      "subtitle": "A FILM BY R. SEN",
+      "issue": "REEL  07",
+      "feature": "The Last Berth",
+      "kicker": "A TICKET TO THE END OF THE LINE",
+      "footer": "MIRA RAO    /    DEV GHOSH      IN A NIGHT TRAIN PRODUCTION"
+    }
+  },
+  "玫瑰手札": {
+    "id": 8,
+    "group": "经典原版",
+    "shot": "全身",
+    "copy": {
+      "masthead": "ROSERA",
+      "subtitle": "THE COUTURE DIARY",
+      "issue": "N° 08    /    MAY",
+      "left": "PETAL\nFALL",
+      "left_note": "Volume\nin pink",
+      "right": "SOFT\nFOLD",
+      "right_note": "A dress\nof air",
+      "feature": "En Fleur",
+      "footer": "THE SPRING COLLECTION"
+    }
+  },
+  "独立设计": {
+    "id": 9,
+    "group": "经典原版",
+    "shot": "半身",
+    "copy": {
+      "masthead": "OBJECTS",
+      "subtitle": "MODERN CRAFT",
+      "issue": "08   /   LAB",
+      "right": "ON\nFORM",
+      "right_note": "A pair of\norbits",
+      "feature": "Round Trip",
+      "footer": "A FIELD GUIDE TO EYEWEAR"
+    }
+  },
+  "单色副刊": {
+    "id": 10,
+    "group": "经典原版",
+    "shot": "全身",
+    "copy": {
+      "masthead": "SILVER",
+      "subtitle": "BLACK AND WHITE",
+      "issue": "ISSUE   10",
+      "left": "One\nMan",
+      "right": "One\nRoom",
+      "feature": "Gallery Walk",
+      "footer": "ARCHITECTURE     /     A STUDY IN SCALE"
+    }
+  },
+  "紫罗兰": {
+    "id": 11,
+    "group": "经典原版",
+    "shot": "半身",
+    "copy": {
+      "masthead": "VIOLET",
+      "subtitle": "BEAUTY ISSUE",
+      "issue": "N° 11",
+      "right": "COOL\nTONE",
+      "right_note": "A softer\nedge",
+      "feature": "Amethyst",
+      "footer": "A PORTRAIT IN ONE COLOR"
+    }
+  },
+  "现代主义": {
+    "id": 12,
+    "group": "经典原版",
+    "shot": "半身",
+    "copy": {
+      "masthead": "MODERN",
+      "subtitle": "THE SHAPE ISSUE",
+      "issue": "EDITION    12",
+      "left": "ARC\n01",
+      "left_note": "A frame\nfor light",
+      "right": "SUN\nRED",
+      "right_note": "By the\nsea",
+      "feature": "Pure Form",
+      "kicker": "THE PORTRAIT",
+      "footer": "COLOUR      /      TEXTURE      /      SHAPE"
+    }
+  },
+  "绛红侧影": {
+    "id": 13,
+    "group": "时尚杂志",
+    "shot": "半身",
+    "copy": {
+      "masthead": "VERLIS",
+      "subtitle": "COSTUME & CHARACTER",
+      "issue": "VOL. 03   /   MAR",
+      "left": "Red\nSilk",
+      "left_note": "A cape made\nfor the stage",
+      "kicker": "BEHIND THE CURTAIN",
+      "feature": "Curtain Call",
+      "footer": "THE LAST FITTING BEFORE OPENING NIGHT"
+    }
+  },
+  "风的褶页": {
+    "id": 14,
+    "group": "时尚杂志",
+    "shot": "全身",
+    "copy": {
+      "masthead": "ENDLESS",
+      "issue": "N. 09   /   SPRING",
+      "subtitle": "THE MOVEMENT ISSUE",
+      "feature": "In Flight",
+      "left": "Salt\nplains",
+      "left_note": "A dance in\nthe open air",
+      "footer": "STUDIES IN PLEATS   /   I–VI"
+    }
+  },
+  "钴蓝耳语": {
+    "id": 15,
+    "group": "时尚杂志",
+    "shot": "特写",
+    "copy": {
+      "masthead": "SILT",
+      "issue": "WINTER  12",
+      "subtitle": "STUDIO VISITS",
+      "feature": "Kiln Blue",
+      "kicker": "THE COLOUR OF FIRED CLAY",
+      "footer": "CERAMICS   /   PORTRAIT   /   CORK"
+    }
+  },
+  "裁线之间": {
+    "id": 16,
+    "group": "时尚杂志",
+    "shot": "半身",
+    "copy": {
+      "masthead": "SARTO",
+      "issue": "N. 014   /   26",
+      "subtitle": "PALERMO",
+      "right": "A finer\nstripe",
+      "right_note": "Wool from\nthe archive",
+      "kicker": "THE CUTTER AT WORK",
+      "feature": "By Hand",
+      "footer": "CUT   /   BASTE   /   FIT"
+    }
+  },
+  "柠色登场": {
+    "id": 17,
+    "group": "时尚杂志",
+    "shot": "全身",
+    "copy": {
+      "masthead": "NUON!",
+      "subtitle": "SOUND CHECK",
+      "issue": "#07   JUL",
+      "feature": "Bassline",
+      "kicker": "FROM THE FRONT ROW",
+      "footer": "TOKYO   /   LIVE AT SIX"
+    }
+  },
+  "珍珠潮汐": {
+    "id": 18,
+    "group": "时尚杂志",
+    "shot": "特写",
+    "copy": {
+      "masthead": "Lyrène",
+      "issue": "AUTUMN   /   08",
+      "subtitle": "POETRY IN PROFILE",
+      "left": "Sea\nGlass",
+      "left_note": "Three new\npoems",
+      "feature": "Pearl Light",
+      "footer": "AN INTERVIEW IN VERSE"
+    }
+  },
+  "峡谷来信": {
+    "id": 19,
+    "group": "时尚杂志",
+    "shot": "全身",
+    "copy": {
+      "masthead": "ALTURA",
+      "subtitle": "LANDSCAPE LETTERS",
+      "issue": "VOL 06   /   FIELD NOTES",
+      "right": "Under\ncanvas",
+      "right_note": "The return of\nthe wide brim",
+      "feature": "High Desert",
+      "kicker": "A WALK WITH AN ARCHITECT",
+      "footer": "SANDSTONE   /   WIND   /   OCHRE"
+    }
+  },
+  "银幕背面": {
+    "id": 20,
+    "group": "时尚杂志",
+    "shot": "半身",
+    "copy": {
+      "masthead": "REELFORM",
+      "issue": "REEL 04   /   24 FPS",
+      "subtitle": "THE EDITING ROOM",
+      "right": "One\ncut",
+      "right_note": "A new way\nto tell time",
+      "feature": "Afterimage",
+      "kicker": "LIGHT ON SILVER",
+      "footer": "SEOUL   •   MIDNIGHT SCREENING"
+    }
+  },
+  "樱桃节拍": {
+    "id": 21,
+    "group": "时尚杂志",
+    "shot": "特写",
+    "copy": {
+      "masthead": "BOP!",
+      "issue": "NO. 7   /   26",
+      "kicker": "HEADPHONE DIARIES",
+      "feature": "Cherry Pop",
+      "footer": "ONE NIGHT ON THE DANCE FLOOR"
+    }
+  },
+  "雨后长街": {
+    "id": 22,
+    "group": "时尚杂志",
+    "shot": "全身",
+    "copy": {
+      "masthead": "DRY RUN",
+      "subtitle": "THE CITY UNIFORM",
+      "issue": "FALL  /  06",
+      "left": "Rain\ncheck",
+      "left_note": "The long\ncoat edit",
+      "feature": "Off Duty",
+      "kicker": "FIRST TRAIN AT SIX",
+      "footer": "MENSWEAR    •    LONDON   /   6 AM"
+    }
+  },
+  "云上羊绒": {
+    "id": 23,
+    "group": "时尚杂志",
+    "shot": "半身",
+    "copy": {
+      "masthead": "素织",
+      "issue": "冬季号   06",
+      "subtitle": "A CASHMERE JOURNAL",
+      "right": "雪\n落\n肩\n头",
+      "right_note": "山间的风\n穿过纤维",
+      "feature": "Wool & Wind",
+      "footer": "草原手记    /    冬牧场"
+    }
+  },
+  "留声孔雀": {
+    "id": 24,
+    "group": "时尚杂志",
+    "shot": "特写",
+    "copy": {
+      "masthead": "SONORA",
+      "subtitle": "THE PIANO ISSUE",
+      "issue": "VOL. XIV",
+      "feature": "Blue Hour",
+      "kicker": "A PORTRAIT IN SIX KEYS",
+      "footer": "IN CONVERSATION   /   LAGOS"
+    }
+  },
+  "罂粟花园": {
+    "id": 25,
+    "group": "时尚杂志",
+    "shot": "全身",
+    "copy": {
+      "masthead": "Pavots",
+      "issue": "AVRIL   05",
+      "subtitle": "THE FLOWER SHOP",
+      "left": "Rouge\nvif",
+      "left_note": "Thirty stems\nin full bloom",
+      "feature": "Petal by Petal",
+      "kicker": "A FLORIST AT DAWN",
+      "footer": "AT THE FLOWER MARKET IN LYON"
+    }
+  },
+  "碎光骑行": {
+    "id": 26,
+    "group": "时尚杂志",
+    "shot": "半身",
+    "copy": {
+      "masthead": "PEDAL",
+      "issue": "NIGHT   /   008",
+      "subtitle": "STREET DISPATCHES",
+      "right": "Last\nmile",
+      "right_note": "One rider,\nsix boroughs",
+      "feature": "Fast Lane",
+      "footer": "COURIER LOG    /    22.15"
+    }
+  },
+  "石膏与墨": {
+    "id": 27,
+    "group": "时尚杂志",
+    "shot": "特写",
+    "copy": {
+      "masthead": "间墨",
+      "issue": "卷二   /   初夏",
+      "subtitle": "THE CALLIGRAPHER",
+      "feature": "纸上留白",
+      "kicker": "一支笔的轻重",
+      "footer": "书家访谈"
+    }
+  },
+  "日落球场": {
+    "id": 28,
+    "group": "时尚杂志",
+    "shot": "全身",
+    "copy": {
+      "masthead": "DEUCE",
+      "issue": "SET   /   04",
+      "subtitle": "THE CLAY EDIT",
+      "right": "Long\nrally",
+      "right_note": "The art of\nslowing down",
+      "feature": "Side Spin",
+      "kicker": "AN EVENING LESSON",
+      "footer": "FINAL SET   •   6–4   7–5"
+    }
+  },
+  "爵士散场": {
+    "id": 29,
+    "group": "时尚杂志",
+    "shot": "半身",
+    "copy": {
+      "masthead": "CADENZA",
+      "issue": "VOL. 3   /   09",
+      "subtitle": "BRASS AFTER DARK",
+      "left": "Blue\nnotes",
+      "left_note": "After the\nlast set",
+      "kicker": "THE ENCORE",
+      "feature": "Last Call",
+      "footer": "ONE BOOTH   •   ONE LAST TUNE"
+    }
+  },
+  "薄荷胶片": {
+    "id": 30,
+    "group": "时尚杂志",
+    "shot": "特写",
+    "copy": {
+      "masthead": "MINTED",
+      "issue": "08   /   SUMMER",
+      "subtitle": "IN THE SHADE",
+      "feature": "Tinted",
+      "kicker": "SUNGLASSES IN COLOUR",
+      "footer": "EYEWEAR    /    BANGKOK"
+    }
+  },
+  "海岸建筑": {
+    "id": 31,
+    "group": "时尚杂志",
+    "shot": "全身",
+    "copy": {
+      "masthead": "FORMA",
+      "issue": "VOL 18   /   COAST",
+      "subtitle": "SPACE & DRESS",
+      "left": "Sun\nwall",
+      "left_note": "A house\nby the sea",
+      "feature": "Sea Steps",
+      "footer": "STUDIO VISIT   /   NAOSHIMA"
+    }
+  },
+  "丝绒夜宴": {
+    "id": 32,
+    "group": "时尚杂志",
+    "shot": "半身",
+    "copy": {
+      "masthead": "OPALE",
+      "subtitle": "THE THEATRE ISSUE",
+      "issue": "N. 07   /   HIVER",
+      "feature": "Velvet",
+      "kicker": "A DIRECTOR IN PRIVATE",
+      "footer": "AT THE FOOTLIGHTS"
+    }
+  },
+  "冰河日记": {
+    "id": 33,
+    "group": "时尚杂志",
+    "shot": "特写",
+    "copy": {
+      "masthead": "ICE LOG",
+      "subtitle": "THE EXPEDITION ISSUE",
+      "issue": "N° 17   /   FEB",
+      "feature": "Cold Front",
+      "kicker": "A WINTER ON ICE",
+      "footer": "FIELD RECORD   /   78° N"
+    }
+  },
+  "紫罗兰时间": {
+    "id": 34,
+    "group": "时尚杂志",
+    "shot": "全身",
+    "copy": {
+      "masthead": "QUATRE",
+      "subtitle": "BODY IN SPACE",
+      "issue": "VI   /   SPRING",
+      "left": "Still\nlife",
+      "left_note": "A solo for\na chair",
+      "feature": "In Repose",
+      "kicker": "AFTER REHEARSAL",
+      "footer": "DANCE   /   FORM   /   COLOUR"
+    }
+  },
+  "零点退房": {
+    "id": 35,
+    "group": "电影海报",
+    "shot": "半身",
+    "copy": {
+      "masthead": "HOTEL    /    NUIT",
+      "issue": "307",
+      "subtitle": "房卡已失效",
+      "left_note": "The key still turns.",
+      "left": "零点\n退房",
+      "feature": "MIDNIGHT CHECKOUT",
+      "footer": "北廊影业  出品      /      夜班三部曲   第一部",
+      "right": "10   /   17"
+    }
+  },
+  "盐湖列车": {
+    "id": 36,
+    "group": "电影海报",
+    "shot": "全身",
+    "copy": {
+      "issue": "35 MM",
+      "masthead": "A  SOUTHERN  CROSSING",
+      "subtitle": "112 MIN",
+      "feature": "SALT LINE",
+      "kicker": "盐湖列车",
+      "left": "终点站以西",
+      "footer": "ONLY THE RAILS REMEMBER THE WAY."
+    }
+  },
+  "雾中来信": {
+    "id": 37,
+    "group": "电影海报",
+    "shot": "特写",
+    "copy": {
+      "right_note": "三\n月\n十\n六\n日",
+      "right": "雾\n中\n来\n信",
+      "masthead": "LETTERS IN THE FOG",
+      "issue": "寄自海上",
+      "feature": "收信人不详",
+      "footer": "潮汐电影   /   岛屿书简",
+      "subtitle": "A STORY IN THREE LETTERS"
+    }
+  },
+  "井底来电": {
+    "id": 38,
+    "group": "电影海报",
+    "shot": "全身",
+    "copy": {
+      "masthead": "0 0 1",
+      "issue": "02:13:08",
+      "subtitle": "地下七层，电话又响了。",
+      "feature": "BELOW",
+      "kicker": "井 底 来 电",
+      "footer": "A SINGLE TAKE     /     SEVENTY-EIGHT MINUTES     /     NO SIGNAL"
+    }
+  },
+  "青梅熟时": {
+    "id": 39,
+    "group": "电影海报",
+    "shot": "半身",
+    "copy": {
+      "masthead": "PLUM",
+      "feature": "season",
+      "issue": "七月初七",
+      "right": "青\n梅\n熟\n时",
+      "right_note": "雨停了\n就回家",
+      "subtitle": "夏 日 影 展"
+    }
+  },
+  "尾灯以北": {
+    "id": 40,
+    "group": "电影海报",
+    "shot": "特写",
+    "copy": {
+      "issue": "23:58",
+      "subtitle": "RING ROAD  /  KM 83",
+      "kicker": "没有出口的那一晚",
+      "feature": "RED SHIFT",
+      "masthead": "尾灯以北",
+      "footer": "A NIGHT DRIVE IN REAL TIME     /     94 MIN"
+    }
+  },
+  "最后一班渡船": {
+    "id": 41,
+    "group": "电影海报",
+    "shot": "全身",
+    "copy": {
+      "issue": "PIER  08",
+      "subtitle": "单程   /   末班",
+      "masthead": "THE",
+      "feature": "LAST",
+      "left": "Ferry",
+      "kicker": "最后一班渡船",
+      "left_note": "There is no service\non the way back.",
+      "right": "05 : 40",
+      "footer": "首映   /   海港露天影院"
+    }
+  },
+  "失重练习": {
+    "id": 42,
+    "group": "电影海报",
+    "shot": "半身",
+    "copy": {
+      "masthead": "A P O G E E",
+      "left": "01\n03",
+      "issue": "T + 001:17:24",
+      "feature": "ZERO G",
+      "kicker": "失 重 练 习",
+      "subtitle": "A MANUAL FOR FALLING",
+      "footer": "研究舱   /   飞行手记     001    +    002    +    003"
+    }
+  },
+  "未显影": {
+    "id": 43,
+    "group": "电影海报",
+    "shot": "特写",
+    "copy": {
+      "feature": "LATENT",
+      "issue": "36 EXP.",
+      "masthead": "未显影",
+      "kicker": "一张没有日期的底片",
+      "right": "400",
+      "footer": "BLACK AND WHITE    /    1.66    /    OPTICAL SOUND"
+    }
+  },
+  "赤土邮路": {
+    "id": 44,
+    "group": "电影海报",
+    "shot": "全身",
+    "copy": {
+      "masthead": "DUST",
+      "feature": "MAIL",
+      "issue": "N° 19",
+      "subtitle": "请勿转寄",
+      "right": "赤\n土\n邮\n路",
+      "footer": "一封走了三千里的信"
+    }
+  },
+  "窗下的雪": {
+    "id": 45,
+    "group": "电影海报",
+    "shot": "半身",
+    "copy": {
+      "masthead": "WINTER   /   OPUS  2",
+      "kicker": "三次落雪    两封回信",
+      "feature": "窗下的雪",
+      "subtitle": "Snow at the Window",
+      "footer": "白昼映画   出品            摄影   沈岭            剪辑   姚亭            导演   温岚川"
+    }
+  },
+  "醒在潮汐之前": {
+    "id": 46,
+    "group": "电影海报",
+    "shot": "特写",
+    "copy": {
+      "issue": "04:51",
+      "subtitle": "LOW WATER",
+      "right": "醒\n在\n潮\n汐\n之\n前",
+      "masthead": "Before",
+      "feature": "THE TIDE",
+      "footer": "潮水带走了他的名字"
+    }
+  },
+  "一人巡演": {
+    "id": 47,
+    "group": "电影海报",
+    "shot": "全身",
+    "copy": {
+      "masthead": "A COMEDY IN TWO ACTS",
+      "feature": "一人巡演",
+      "subtitle": "The One-Man Tour",
+      "left": "1",
+      "left_note": "演员",
+      "right": "0",
+      "right_note": "观众",
+      "kicker": "今晚七点半    /    欢迎对号入座"
+    }
+  },
+  "八月旧址": {
+    "id": 48,
+    "group": "电影海报",
+    "shot": "半身",
+    "copy": {
+      "masthead": "AUGUST",
+      "issue": "08",
+      "subtitle": "旧城测绘",
+      "feature": "REMAINS",
+      "kicker": "八月旧址",
+      "footer": "图纸以外，仍有一户人家。"
+    }
+  },
+  "镜后有人": {
+    "id": 49,
+    "group": "电影海报",
+    "shot": "半身",
+    "copy": {
+      "masthead": "A HOUSE WITH NO WINDOWS",
+      "kicker": "灯熄以后，先别转身。",
+      "feature": "镜后有人",
+      "subtitle": "The Other Side of the Glass",
+      "footer": "夜映场     /     十月三十一日"
+    }
+  },
+  "夜场蓝调": {
+    "id": 50,
+    "group": "音乐现场",
+    "shot": "半身",
+    "copy": {
+      "masthead": "MID",
+      "feature": "NIGHT",
+      "left": "BLUE",
+      "kicker": "夜场蓝调",
+      "left_note": "Tenor saxophone\n& rhythm section",
+      "issue": "22:30",
+      "subtitle": "南巷俱乐部     /    星期六",
+      "footer": "SOUTH LANE    /    LIVE SESSION  06"
+    }
+  },
+  "荒原电流": {
+    "id": 51,
+    "group": "音乐现场",
+    "shot": "全身",
+    "copy": {
+      "masthead": "DESERT",
+      "feature": "STATIC",
+      "issue": "07/09",
+      "right": "荒\n原\n电\n流",
+      "kicker": "19:00",
+      "left": "WEST\nSTAGE",
+      "footer": "荒原公路巡演     +     砂石场站     +     一把吉他与两组音箱"
+    }
+  },
+  "贴耳低唱": {
+    "id": 52,
+    "group": "音乐现场",
+    "shot": "特写",
+    "copy": {
+      "masthead": "A VOICE   +   A MICROPHONE",
+      "feature": "Whisper",
+      "kicker": "贴耳低唱",
+      "subtitle": "Acoustic • In the Round",
+      "issue": "09.21"
+    }
+  },
+  "弦上的雨": {
+    "id": 53,
+    "group": "音乐现场",
+    "shot": "半身",
+    "copy": {
+      "issue": "N°  IV",
+      "right": "弦\n上\n的\n雨",
+      "right_note": "大提琴\n独奏会",
+      "kicker": "04  /  16",
+      "left": "清湖小厅",
+      "masthead": "RAIN",
+      "feature": "on the Strings",
+      "subtitle": "SOLO CELLO"
+    }
+  },
+  "折光舞池": {
+    "id": 54,
+    "group": "音乐现场",
+    "shot": "特写",
+    "copy": {
+      "issue": "003",
+      "subtitle": "23:00   UTC+8",
+      "left": "UV\nSET",
+      "masthead": "PRISM LIVE",
+      "feature": "折光舞池",
+      "kicker": "A / V",
+      "right": "现场",
+      "footer": "LIGHT WORKS     +     LIVE ELECTRONICS     /     ROOM B"
+    }
+  },
+  "慢拍公路": {
+    "id": 55,
+    "group": "音乐现场",
+    "shot": "全身",
+    "copy": {
+      "masthead": "Slow",
+      "feature": "ROAD",
+      "kicker": "慢 拍 公 路",
+      "right_note": "Two sets.\nOne guitar.",
+      "issue": "18:20",
+      "subtitle": "日落前开场",
+      "right": "25   MAY",
+      "footer": "松岭露台   /   露天席"
+    }
+  },
+  "鼓声过桥": {
+    "id": 56,
+    "group": "音乐现场",
+    "shot": "半身",
+    "copy": {
+      "masthead": "LIVE",
+      "issue": "20:00",
+      "subtitle": "UNDER THE BRIDGE",
+      "kicker": "打击乐现场",
+      "feature": "鼓声过桥",
+      "right": "4\n4",
+      "footer": "北桥仓库    /    鼓手独奏      +      NORTH BRIDGE    /    PERCUSSION SET"
+    }
+  },
+  "尼罗河的侧颜": {
+    "id": 57,
+    "group": "艺术特刊",
+    "shot": "特写",
+    "copy": {
+      "masthead": "NILE",
+      "subtitle": "THE SCULPTED FACE",
+      "issue": "卷 一",
+      "left": "古\n埃\n及",
+      "left_note": "NEW KINGDOM",
+      "feature": "尼罗河的侧颜",
+      "kicker": "Painted limestone",
+      "footer": "雕塑图录   /   颜料与石材"
+    }
+  },
+  "陶土与黑釉": {
+    "id": 58,
+    "group": "艺术特刊",
+    "shot": "全身",
+    "copy": {
+      "masthead": "ATTICA",
+      "issue": "05",
+      "feature": "RED FIGURE",
+      "kicker": "古 希 腊 瓶 画",
+      "right": "陶土\n黑釉",
+      "left_note": "The\nWeaver",
+      "left": "织\n女\n手\n中\n的\n镜\n子"
+    }
+  },
+  "蜡色凝眸": {
+    "id": 59,
+    "group": "艺术特刊",
+    "shot": "半身",
+    "copy": {
+      "issue": "III",
+      "masthead": "FAYUM",
+      "feature": "蜡色凝眸",
+      "right_note": "Portraits\non wood",
+      "kicker": "蜂蜡与木板",
+      "footer": "ROMAN EGYPT",
+      "right": "肖\n像"
+    }
+  },
+  "长安拢袖": {
+    "id": 60,
+    "group": "东方美学",
+    "shot": "全身",
+    "copy": {
+      "masthead": "CHANG’AN",
+      "right_note": "长\n安\n拢\n袖",
+      "right": "唐\n代\n彩\n绘\n陶\n俑",
+      "left": "唐",
+      "feature": "THE COURT MUSICIAN",
+      "issue": "卷一  衣褶",
+      "left_note": "Lines in clay",
+      "footer": "陶衣之下，尚有余音。"
+    }
+  },
+  "桧木静观": {
+    "id": 61,
+    "group": "东方美学",
+    "shot": "半身",
+    "copy": {
+      "left": "静\n观",
+      "issue": "XIII",
+      "feature": "镰仓木雕",
+      "masthead": "Stillness",
+      "kicker": "WOOD    /    LACQUER    /    LIGHT",
+      "footer": "桧木上的眼神"
+    }
+  },
+  "亚麻与珠光": {
+    "id": 62,
+    "group": "艺术特刊",
+    "shot": "特写",
+    "copy": {
+      "masthead": "Linen",
+      "issue": "Nº  02",
+      "subtitle": "EARLY OILS",
+      "kicker": "FLANDERS",
+      "feature": "Veil",
+      "left": "一层亚麻",
+      "left_note": "一线珠光",
+      "footer": "The lacemaker’s portrait"
+    }
+  },
+  "托斯卡纳蓝": {
+    "id": 63,
+    "group": "艺术特刊",
+    "shot": "半身",
+    "copy": {
+      "masthead": "FIRENZE",
+      "issue": "QUATTROCENTO",
+      "right": "侧\n影",
+      "right_note": "佛\n罗\n伦\n萨",
+      "feature": "In profile",
+      "kicker": "托斯卡纳蓝",
+      "subtitle": "TEMPERA   ON   PANEL",
+      "footer": "珍珠发带与远山的颜色"
+    }
+  },
+  "庭中一盏": {
+    "id": 64,
+    "group": "东方美学",
+    "shot": "全身",
+    "copy": {
+      "issue": "FOLIO   4",
+      "masthead": "Divan",
+      "feature": "庭中一盏",
+      "subtitle": "波斯人物册页",
+      "kicker": "THE POET IN THE GARDEN",
+      "footer": "ISFAHAN    /    金彩与水色"
+    }
+  },
+  "听松图": {
+    "id": 65,
+    "group": "东方美学",
+    "shot": "半身",
+    "copy": {
+      "right_note": "听\n松\n图",
+      "right": "明\n代\n文\n士\n像",
+      "feature": "清赏",
+      "left": "一\n庭\n风",
+      "left_note": "半\n日\n闲",
+      "masthead": "Pine Song",
+      "kicker": "INK   ON   SILK",
+      "issue": "山中集   卷二"
+    }
+  },
+  "鹰与朱砂": {
+    "id": 66,
+    "group": "东方美学",
+    "shot": "全身",
+    "copy": {
+      "issue": "VI",
+      "right": "ALBUM",
+      "masthead": "MUGHAL",
+      "kicker": "STUDIES  IN  MINIATURE",
+      "feature": "鹰与朱砂",
+      "right_note": "The falconer",
+      "left": "细密画",
+      "footer": "颜料   /   金粉   /   纸本"
+    }
+  },
+  "烛火以北": {
+    "id": 67,
+    "group": "艺术特刊",
+    "shot": "半身",
+    "copy": {
+      "masthead": "NOCTURNE",
+      "issue": "X V I I",
+      "right": "明\n暗\n法",
+      "right_note": "Chiaroscuro",
+      "feature": "烛火以北",
+      "kicker": "A STUDY IN UMBER",
+      "footer": "造船匠的肖像   /   布面油画"
+    }
+  },
+  "青袍清影": {
+    "id": 68,
+    "group": "东方美学",
+    "shot": "半身",
+    "copy": {
+      "left": "朝\n鲜\n王\n朝",
+      "right": "卷\n三",
+      "subtitle": "COURT  DRESS",
+      "kicker": "SILK  PORTRAITS",
+      "feature": "青袍清影",
+      "masthead": "JOSEON",
+      "footer": "A likeness in silk",
+      "left_note": "丝绢上的衣纹与神情"
+    }
+  },
+  "梳月": {
+    "id": 69,
+    "group": "东方美学",
+    "shot": "特写",
+    "copy": {
+      "left_note": "梳\n月",
+      "right": "浮世绘",
+      "left": "江\n户",
+      "subtitle": "WOODBLOCK",
+      "masthead": "MICA",
+      "footer": "云母粉里的月光",
+      "feature": "The amber comb"
+    }
+  },
+  "石青绣云": {
+    "id": 70,
+    "group": "东方美学",
+    "shot": "全身",
+    "copy": {
+      "left": "石\n青",
+      "right": "绣\n云",
+      "masthead": "QING",
+      "subtitle": "COURT   DRESS",
+      "kicker": "SILK   AND   GOLD",
+      "right_note": "清",
+      "feature": "衣上云纹",
+      "footer": "Patterns of rank"
+    }
+  },
+  "银版午后": {
+    "id": 71,
+    "group": "艺术特刊",
+    "shot": "半身",
+    "copy": {
+      "masthead": "SILVER",
+      "subtitle": "THE DAGUERREOTYPE",
+      "issue": "1840s",
+      "feature": "银版午后",
+      "kicker": "装帧师小像",
+      "footer": "The bookbinder"
+    }
+  },
+  "微光显影": {
+    "id": 72,
+    "group": "艺术特刊",
+    "shot": "特写",
+    "copy": {
+      "masthead": "ALBUMEN",
+      "issue": "Nº  7",
+      "subtitle": "LIGHT  ON  PAPER",
+      "left": "北\n窗",
+      "left_note": "一\n八\n六\n五",
+      "feature": "Afterlight",
+      "kicker": "微光显影",
+      "footer": "A portrait in soft focus"
+    }
+  },
+  "鸢尾回旋": {
+    "id": 73,
+    "group": "艺术特刊",
+    "shot": "全身",
+    "copy": {
+      "masthead": "IRIS",
+      "subtitle": "ART  NOUVEAU",
+      "issue": "1898",
+      "right": "鸢\n尾\n回\n旋",
+      "feature": "The botanist",
+      "kicker": "花卉与人物",
+      "footer": "COLOUR   LITHOGRAPH"
+    }
+  },
+  "金箔方庭": {
+    "id": 74,
+    "group": "艺术特刊",
+    "shot": "半身",
+    "copy": {
+      "masthead": "SECESSION",
+      "issue": "1907",
+      "right": "金",
+      "kicker": "VIENNA    /    PORTRAIT SERIES",
+      "feature": "金箔方庭",
+      "subtitle": "A field of gold",
+      "footer": "建筑师肖像"
+    }
+  },
+  "斜光习作": {
+    "id": 75,
+    "group": "艺术特刊",
+    "shot": "特写",
+    "copy": {
+      "masthead": "NEU",
+      "issue": "1929   /   04",
+      "subtitle": "NEW VISION",
+      "feature": "斜光习作",
+      "kicker": "OBLIQUE",
+      "left": "45°",
+      "left_note": "从低处看\n摄影实验室",
+      "footer": "GELATIN SILVER PRINT"
+    }
+  },
+  "木刻之声": {
+    "id": 76,
+    "group": "艺术特刊",
+    "shot": "全身",
+    "copy": {
+      "masthead": "TALLER",
+      "issue": "06",
+      "subtitle": "GRÁFICA  MEXICANA",
+      "left": "木\n刻\n之\n声",
+      "right": "卖花人",
+      "feature": "La florista",
+      "kicker": "墨西哥版画",
+      "footer": "INK   /   PAPER   /   GOUGE"
+    }
+  },
+  "巴马科照相馆": {
+    "id": 77,
+    "group": "艺术特刊",
+    "shot": "全身",
+    "copy": {
+      "masthead": "BAMAKO",
+      "issue": "1958",
+      "subtitle": "STUDIO",
+      "left": "西非影室",
+      "feature": "裁缝师",
+      "right_note": "Le tailleur",
+      "kicker": "花布与条纹",
+      "footer": "PORTRAITS  FROM  MALI"
+    }
+  },
+  "群青未干": {
+    "id": 78,
+    "group": "艺术特刊",
+    "shot": "半身",
+    "copy": {
+      "masthead": "WET",
+      "subtitle": "PAINT",
+      "issue": "NO. 24",
+      "kicker": "画室访问",
+      "feature": "群青未干",
+      "left_note": "Ultramarine",
+      "right": "OIL  ON  LINEN"
+    }
+  },
+  "起跑线": {
+    "id": 79,
+    "group": "运动先锋",
+    "shot": "全身",
+    "copy": {
+      "masthead": "SPRINT",
+      "feature": "起跑线",
+      "issue": "09.82",
+      "subtitle": "TRACK  /  FIELD",
+      "left": "100 M",
+      "kicker": "A FRACTION OF A SECOND",
+      "footer": "LANE FOUR    +    STANDING START"
+    }
+  },
+  "十二回合": {
+    "id": 80,
+    "group": "运动先锋",
+    "shot": "特写",
+    "copy": {
+      "masthead": "RINGSIDE",
+      "feature": "十二回合",
+      "issue": "12",
+      "subtitle": "FIGHT JOURNAL",
+      "left": "THE\nBELL",
+      "kicker": "A BOXER BETWEEN ROUNDS",
+      "footer": "手套之内，一场与自己的比赛"
+    }
+  },
+  "冰上圆舞": {
+    "id": 81,
+    "group": "运动先锋",
+    "shot": "全身",
+    "copy": {
+      "masthead": "Glissade",
+      "feature": "EDGE STUDIES",
+      "issue": "03",
+      "subtitle": "FIGURE SKATING",
+      "right": "冰\n上\n圆\n舞",
+      "footer": "CHOREOGRAPHY   /   THE FREE PROGRAM"
+    }
+  },
+  "弓弦之间": {
+    "id": 82,
+    "group": "运动先锋",
+    "shot": "半身",
+    "copy": {
+      "masthead": "弓道",
+      "feature": "KYUDO",
+      "issue": "二十七",
+      "right": "弓\n弦\n之\n间",
+      "kicker": "一射",
+      "footer": "THE STILL POINT    /    ARCHERY"
+    }
+  },
+  "浪脊": {
+    "id": 83,
+    "group": "运动先锋",
+    "shot": "半身",
+    "copy": {
+      "masthead": "SWELL",
+      "feature": "The Break",
+      "issue": "NO   17",
+      "subtitle": "PACIFIC COAST",
+      "kicker": "SURF NOTES",
+      "footer": "潮水退去之前   /   追浪者手记"
+    }
+  },
+  "弯道零点": {
+    "id": 84,
+    "group": "运动先锋",
+    "shot": "特写",
+    "copy": {
+      "masthead": "APEX",
+      "feature": "弯道零点",
+      "issue": "01:24.8",
+      "subtitle": "GRAND PRIX",
+      "left": "POLE",
+      "right": "P1",
+      "kicker": "PIT WALL   /   DRIVER FILE",
+      "footer": "SECTION   03     +     LATE BRAKING"
+    }
+  },
+  "红土赛点": {
+    "id": 85,
+    "group": "运动先锋",
+    "shot": "全身",
+    "copy": {
+      "masthead": "CLAY",
+      "feature": "Match Point",
+      "issue": "15 / 40",
+      "subtitle": "SURFACE JOURNAL",
+      "kicker": "TERRE BATTUE",
+      "footer": "A GAME OF INCHES   /   SINGLES"
+    }
+  },
+  "镁粉": {
+    "id": 86,
+    "group": "运动先锋",
+    "shot": "特写",
+    "copy": {
+      "masthead": "ASCENT",
+      "feature": "镁粉",
+      "issue": "086",
+      "subtitle": "CLIMBING",
+      "left": "HOLD\nSTILL",
+      "kicker": "BEFORE THE FIRST MOVE",
+      "footer": "A PORTRAIT OF CONCENTRATION"
+    }
+  },
+  "向量剧场": {
+    "id": 87,
+    "group": "未来设计",
+    "shot": "全身",
+    "copy": {
+      "masthead": "FORM",
+      "feature": "A STUDY OF BALANCE",
+      "issue": "27",
+      "subtitle": "STAGE LAB",
+      "left": "FIG. 1",
+      "right": "向\n量\n剧\n场",
+      "footer": "BODY    /    SPACE    /    MOTION"
+    }
+  },
+  "像素来客": {
+    "id": 88,
+    "group": "未来设计",
+    "shot": "特写",
+    "copy": {
+      "masthead": "INDEX",
+      "feature": "像素来客",
+      "issue": "V. 01",
+      "subtitle": "NEW MEDIA",
+      "kicker": "BINARY PORTRAITS",
+      "footer": "SCAN   /   0001    +    0320"
+    }
+  },
+  "坐标偏移": {
+    "id": 89,
+    "group": "未来设计",
+    "shot": "半身",
+    "copy": {
+      "masthead": "OFFSET",
+      "feature": "坐标偏移",
+      "issue": "N° 09",
+      "subtitle": "DESIGN REVIEW",
+      "left": "Grid\nStudies",
+      "kicker": "THE NEW ORDER",
+      "footer": "ZURICH   +   BASEL"
+    }
+  },
+  "空间旅人": {
+    "id": 90,
+    "group": "未来设计",
+    "shot": "全身",
+    "copy": {
+      "masthead": "ORBIT",
+      "feature": "空间旅人",
+      "issue": "SOL 142",
+      "subtitle": "FIELD RECORDINGS",
+      "kicker": "THE DISTANT TERRAIN",
+      "footer": "BEYOND THE BASIN    /    A PHOTOGRAPHIC SURVEY"
+    }
+  },
+  "信号测试": {
+    "id": 91,
+    "group": "未来设计",
+    "shot": "特写",
+    "copy": {
+      "masthead": "STEREO",
+      "feature": "信号测试",
+      "issue": "02",
+      "subtitle": "LISTENING CLUB",
+      "kicker": "HI-FI   /   OVER EAR",
+      "footer": "STUDIO MONITOR SERIES"
+    }
+  },
+  "明日标本": {
+    "id": 92,
+    "group": "未来设计",
+    "shot": "半身",
+    "copy": {
+      "masthead": "HERBARIUM",
+      "feature": "明日标本",
+      "issue": "Nº 04",
+      "subtitle": "BOTANY LAB",
+      "left": "PLANT\nINDEX",
+      "kicker": "A LIVING ARCHIVE",
+      "footer": "基因与叶脉     /     一株植物的档案"
+    }
+  },
+  "晶体折射": {
+    "id": 93,
+    "group": "未来设计",
+    "shot": "特写",
+    "copy": {
+      "masthead": "PRISM",
+      "feature": "晶体折射",
+      "issue": "03",
+      "subtitle": "OPTICAL TESTS",
+      "kicker": "THE THIRD COLOUR",
+      "footer": "CHROMATIC ABERRATION    /    LIGHT ON GLASS"
+    }
+  },
+  "城市切片": {
+    "id": 94,
+    "group": "未来设计",
+    "shot": "全身",
+    "copy": {
+      "masthead": "CROSSING",
+      "feature": "ONE PEDESTRIAN",
+      "issue": "48",
+      "subtitle": "STREET STUDIES",
+      "right": "城\n市\n切\n片",
+      "footer": "WALKING THE CITY   +   AFTER RAIN"
+    }
+  },
+  "泥与火": {
+    "id": 95,
+    "group": "人文纪实",
+    "shot": "半身",
+    "copy": {
+      "masthead": "匠人",
+      "feature": "泥与火",
+      "issue": "卷五",
+      "subtitle": "THE CRAFT JOURNAL",
+      "left": "Clay\n& Fire",
+      "kicker": "手工志    /    陶器",
+      "footer": "一把泥土，从指尖走向窑火"
+    }
+  },
+  "北纬六十": {
+    "id": 96,
+    "group": "人文纪实",
+    "shot": "特写",
+    "copy": {
+      "masthead": "NORTH",
+      "feature": "北纬六十",
+      "issue": "60° N",
+      "subtitle": "SEA LOG",
+      "kicker": "ATLANTIC PORTRAITS",
+      "footer": "A LIFE ON THE WATER    /    NORTH ATLANTIC"
+    }
+  },
+  "追花人": {
+    "id": 97,
+    "group": "人文纪实",
+    "shot": "全身",
+    "copy": {
+      "masthead": "MEADOW",
+      "feature": "追花人",
+      "issue": "07",
+      "subtitle": "FIELD NOTES",
+      "kicker": "THE BEEKEEPER",
+      "footer": "春天的第一批蜂蜜   /   田野日记"
+    }
+  },
+  "石阶之上": {
+    "id": 98,
+    "group": "人文纪实",
+    "shot": "半身",
+    "copy": {
+      "masthead": "AXIS",
+      "feature": "LIGHT AT NOON",
+      "issue": "04",
+      "subtitle": "ARCHITECTURE",
+      "right": "石\n阶\n之\n上",
+      "footer": "CONCRETE     /     NAIROBI     /     A CONVERSATION"
+    }
+  },
+  "高原的风": {
+    "id": 99,
+    "group": "人文纪实",
+    "shot": "半身",
+    "copy": {
+      "masthead": "CORDILLERA",
+      "feature": "高原的风",
+      "issue": "VOL. 9",
+      "subtitle": "PEOPLE OF THE ANDES",
+      "kicker": "口述山川",
+      "footer": "A PORTRAIT   /   THE HIGH PLATEAU"
+    }
+  },
+  "灯塔值夜": {
+    "id": 100,
+    "group": "人文纪实",
+    "shot": "半身",
+    "copy": {
+      "masthead": "NIGHT WATCH",
+      "feature": "灯塔值夜",
+      "issue": "100",
+      "subtitle": "COASTAL JOURNAL",
+      "left": "23:58",
+      "kicker": "KEEPERS OF THE LIGHT",
+      "footer": "在最后一班渡船离岸之后"
+    }
+  }
+}

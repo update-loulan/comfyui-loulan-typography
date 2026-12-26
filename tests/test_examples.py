@@ -52,7 +52,7 @@ class ExampleTests(unittest.TestCase):
                     if node["type"].startswith("LoulanArt"):
                         self.assertEqual(node["properties"]["cnr_id"], project["name"])
                         # Retain the saved versions of the original workflows to exercise compatibility.
-                        version = {"10": "1.2.0", "11": project["version"], "12": project["version"]}.get(path.name[:2], "1.1.1")
+                        version = {"10": "1.2.0", "11": "1.3.0", "12": "1.3.0"}.get(path.name[:2], "1.1.1")
                         self.assertEqual(node["properties"]["ver"], version)
                     values = node.get("widgets_values_named", {})
                     self.assertEqual(node.get("widgets_values", []), list(values.values()), node["type"])

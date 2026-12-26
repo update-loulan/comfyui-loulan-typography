@@ -1,19 +1,42 @@
 # comfyui楼兰艺术字
 
-**ComfyUI Loulan Typography**　·　[v1.3.0 更新说明](CHANGELOG.md)　·　[下载插件](https://github.com/update-loulan/comfyui-loulan-typography/releases/download/v1.3.0/loulan-artistic-words-1.3.0.zip)　·　[单独下载 12 个工作流](https://github.com/update-loulan/comfyui-loulan-typography/releases/download/v1.3.0/loulan-workflows-1.3.0.zip)　·　[使用手册](GUIDE.md)
+**ComfyUI Loulan Typography**　·　[下载 v1.4.0 安装包](https://github.com/update-loulan/comfyui-loulan-typography/releases/download/v1.4.0/loulan-artistic-words-1.4.0.zip)　·　[下载 12 个示例工作流](https://github.com/update-loulan/comfyui-loulan-typography/releases/download/v1.4.0/loulan-workflows-1.4.0.zip)　·　[使用手册](GUIDE.md)
 
-在 ComfyUI 里排中英文艺术字、制作杂志封面、批量导出透明 PNG。8 个节点都能在 CPU 上离线运行，无需下载模型。
+在 ComfyUI 里给图片加字、做海报和杂志封面，支持 PNG、SVG、Emoji 贴纸和透明字层导出。8 个节点都可以用 CPU 离线运行。
 
-**v1.3.0 支持 PNG、SVG 和 Emoji 贴纸。** 排版台和封面工作室新增文字自由变形、立体字、材质填充、光影特效，以及撤销与重做。[查看新版示例](#变形与字效)
+## v1.4.0 重大更新 · 杂志封面从 12 套增加到 100 套
 
-<p align="center">
-  <a href="docs/covers/01.webp"><img src="docs/covers/01.webp" width="24%" alt="经典双栏"></a>
-  <a href="docs/covers/02.webp"><img src="docs/covers/02.webp" width="24%" alt="黑金典藏"></a>
-  <a href="docs/covers/03.webp"><img src="docs/covers/03.webp" width="24%" alt="赤色宣言"></a>
-  <a href="docs/covers/04.webp"><img src="docs/covers/04.webp" width="24%" alt="蓝调特写"></a>
-</p>
+**新增 88 套版式，原来的 12 套全部保留。** 每套都有预览图和可编辑的示例文案。接入自己的图片就能排版，不需要下载生图模型或 LoRA。
 
-<p align="center">经典双栏　 · 　黑金典藏　 · 　赤色宣言　 · 　蓝调特写</p>
+**[下载 100 张封面高清总览](https://github.com/update-loulan/comfyui-loulan-typography/releases/download/v1.4.0/loulan-100-covers.jpg)**　JPG 单文件，2663 × 3833，约 5 MB　·　[在线查看](docs/covers/loulan-100-covers.jpg)　·　[分类和编号](docs/portraits.md)
+
+<details>
+<summary><strong>展开看 9 张封面样片</strong>　每个分类随机抽 1 张</summary>
+
+[![九宫格封面预览，包含全身、半身和特写](docs/covers/gallery-nine.jpg)](docs/covers/gallery-nine.jpg)
+
+| 左 | 中 | 右 |
+| --- | --- | --- |
+| 066 鹰与朱砂 | 062 亚麻与珠光 | 056 鼓声过桥 |
+| 080 十二回合 | 003 赤色宣言 | 042 失重练习 |
+| 088 像素来客 | 028 日落球场 | 095 泥与火 |
+
+在图库里输入三位编号，可以找到对应的版式。
+
+</details>
+
+### 新图库怎么用
+
+1. 将图片接到「楼兰艺术字 · 杂志封面」，点 **封面工作室 → 浏览 100 套封面**。
+2. 按分类或景别筛选，也能搜名称和编号。点图片看大图，点「结果内随机」只会从当前筛选结果中选一套。
+3. 默认只换版式，保留你的文字、字体和裁切设置。勾选「同时套用示例文案和字体」可一起换文案和本机已有的字体。按 Ctrl+Z 可以撤销。
+4. 调整刊名、标题、位置和颜色，点「应用到节点」并运行。可以输出合成封面、透明版面和遮罩。
+
+**9 个分类**　时尚杂志 22 套、电影海报 15 套、艺术特刊 14 套、经典原版 12 套、东方美学 8 套、运动先锋 8 套、未来设计 8 套、音乐现场 7 套、人文纪实 6 套。
+
+**3 种景别**　全身 33 张、半身 40 张、特写 27 张。安装包包含 100 套版式和 12 个示例工作流。高清总览把 100 张成片排在一张图里，方便按编号选版式。
+
+**升级提示**　更新后重启 ComfyUI，按 Ctrl+F5 刷新页面。旧工作流按名称选择的版式保持不变。「随机版式」的范围扩大了，旧种子可能选到不同版式。[查看更新说明](CHANGELOG.md)
 
 ## 第一次使用
 
@@ -86,11 +109,23 @@ git clone https://github.com/update-loulan/comfyui-loulan-typography.git loulan-
 
 ## 封面工作室
 
-![封面工作室，左侧选版式，中间拖动图层，右侧编辑字体与画幅](docs/covers/studio.webp)
+![图库可按题材和景别筛选，点卡片预览大图](docs/covers/gallery.webp)
 
-左侧提供 **12 套版式**。可以手动点选，也可以随机抽取并固定种子复现。画布上可拖动、缩放、旋转文字，单独设置刊名、正文与强调字体。编辑后的版式能另存、导入、导出，也能从个人收藏中随机选择。
+图库提供 **9 类、100 套版式**。选中缩略图可放大查看，也可以在筛选结果里随机抽取。点「选用版式」回到当前底图，拖动、缩放或旋转文字，分别调整刊名、正文和强调字体。编辑后的版式能另存、导入、导出，也能从个人收藏中随机选择。
 
-除了页首的四套，还有以下八套。
+![封面工作室，左侧选版式，中间拖动图层，右侧编辑字体与画幅](docs/covers/portrait-studio.webp)
+
+<details>
+<summary>查看原来的 12 套经典版式</summary>
+
+<p align="center">
+  <a href="docs/covers/01.webp"><img src="docs/covers/01.webp" width="24%" alt="经典双栏"></a>
+  <a href="docs/covers/02.webp"><img src="docs/covers/02.webp" width="24%" alt="黑金典藏"></a>
+  <a href="docs/covers/03.webp"><img src="docs/covers/03.webp" width="24%" alt="赤色宣言"></a>
+  <a href="docs/covers/04.webp"><img src="docs/covers/04.webp" width="24%" alt="蓝调特写"></a>
+</p>
+
+<p align="center">经典双栏　 · 　黑金典藏　 · 　赤色宣言　 · 　蓝调特写</p>
 
 <p align="center">
   <a href="docs/covers/05.webp"><img src="docs/covers/05.webp" width="24%" alt="留白画报"></a>
@@ -109,6 +144,8 @@ git clone https://github.com/update-loulan/comfyui-loulan-typography.git loulan-
 </p>
 
 <p align="center">独立设计　 · 　单色副刊　 · 　紫罗兰　 · 　现代主义</p>
+
+</details>
 
 封面样片使用了自选字体。安装包附带 [思源宋体 CN SemiBold 与 SIL OFL 1.1 许可](fonts/README.md)，不包含样片中的模特原图和其他字体。可在节点中选择本机字体。
 
