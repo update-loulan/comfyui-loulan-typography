@@ -23,7 +23,7 @@ class ArtCover(io.ComfyNode):
         return io.Schema(
             node_id="LoulanArtCover", display_name="楼兰艺术字 · 杂志封面", category="Loulan / 楼兰艺术字",
             description="接入图片后可直接运行。打开封面工作室可换字体或版式。白底人物可用白底扩版，其他照片可接白色主体遮罩。",
-            search_aliases=["杂志", "时尚海报", "Magazine Cover", "Loulan Cover", "SVG 贴纸", "Emoji"],
+            search_aliases=["杂志", "时尚海报", "Magazine Cover", "Loulan Cover", "SVG 贴纸", "Emoji", "PNG 贴纸", "立体字"],
             inputs=[
                 io.Image.Input("image", display_name="模特图"),
                 io.Mask.Input("protect", display_name="主体遮罩", optional=True,

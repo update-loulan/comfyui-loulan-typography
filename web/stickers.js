@@ -2,11 +2,14 @@
 const prefix = "data:image/png;base64,";
 const maxURL = 450000;
 const svgLimit = 512 * 1024;
+const pngLimit = 8 * 1024 * 1024;
 const ns = "http://www.w3.org/2000/svg";
 const maxSide = 1536;
+const kinds = {svg:"SVG", emoji:"Emoji", png:"PNG"};
+export const stickerKind = kind => kinds[kind];
 
 export function checkSticker(b) {
-  if (!b || !["svg", "emoji"].includes(b.kind) || typeof b.label !== "string" ||
+  if (!b || typeof b.kind !== "string" || !Object.hasOwn(kinds, b.kind) || typeof b.label !== "string" ||
       !b.label.trim() || b.label.length > 64 || !Number.isFinite(b.opacity) || b.opacity < 0 || b.opacity > 1 ||
       typeof b.png !== "string" || b.png.length > maxURL || !b.png.startsWith(prefix + "iVBORw0KGgo")) return false;
   const encoded = b.png.slice(prefix.length);
@@ -48,10 +51,56 @@ function pack(kind, label, source) {
   for (let i = 3; i < data.length; i += 4) {
     if (data[i]) { visible = true; break; }
   }
-  if (!visible) throw Error("没有可见图案，请检查图形、颜色和画布范围。");
-  const asset = {field:"sticker", kind, label, png, aspect:c.width / c.height};
+  if (!visible) throw Error(kind === "png" ? "预览中的 PNG 完全透明，请检查图层可见性或裁去多余的透明区域。"
+    : "没有可见图案，请检查图形、颜色和画布范围。");
+  const asset = {field:"sticker", kind, label, png, aspect:c.width / c.height, width:c.width, height:c.height};
   if (!checkSticker({...asset, opacity:1})) throw Error("贴纸生成失败，请换一份素材。");
   return asset;
+}
+
+// Check the PNG header and walk chunk boundaries before allocating any decoded pixels.
+function checkPNG(buffer) {
+  const data = new DataView(buffer);
+  const invalid = () => { throw Error("PNG 文件损坏或格式不符，请重新导出静态 PNG。"); };
+  if (data.byteLength < 33 || data.getUint32(0) !== 0x89504e47 || data.getUint32(4) !== 0x0d0a1a0a ||
+      data.getUint32(8) !== 13 || data.getUint32(12) !== 0x49484452) invalid();
+  const w = data.getUint32(16), h = data.getUint32(20);
+  if (!w || !h) invalid();
+  if (Math.max(w,h) > 8192 || w*h > 4096*4096)
+    throw Error("PNG 尺寸过大，请裁剪或缩小图片。最长边不得超过 8192 像素，总像素数不得超过 4096 × 4096。");
+  let hasPixels = false;
+  for (let offset = 33; offset + 12 <= data.byteLength; offset += data.getUint32(offset) + 12) {
+    const tag = data.getUint32(offset + 4);
+    if (tag === 0x6163544c) throw Error("暂不支持动画 PNG，请将需要的一帧导出为静态 PNG。"); // acTL
+    if (tag === 0x49444154) hasPixels = true; // IDAT
+    if (tag === 0x49454e44 && hasPixels && data.getUint32(offset) === 0) return; // IEND
+  }
+  invalid();
+}
+
+export async function pngArt(file) {
+  if (file.size > pngLimit) throw Error("PNG 文件过大，请压缩到 8 MB 以内再导入。");
+  let buffer;
+  try { buffer = await file.arrayBuffer(); }
+  catch { throw Error("无法读取 PNG 文件，请确认文件仍在本地并重新选择。"); }
+  checkPNG(buffer);
+  // Re-encode locally on a transparent canvas. Source metadata stays out of the workflow.
+  const url = URL.createObjectURL(new Blob([buffer], {type:"image/png"}));
+  const img = new Image();
+  let c;
+  try {
+    img.src = url;
+    await img.decode();
+    const w = img.naturalWidth, h = img.naturalHeight;
+    const scale = Math.min(1, maxSide / Math.max(w, h));
+    c = canvas(w * scale, h * scale);
+    const ctx = c.getContext("2d");
+    ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(img, 0, 0, c.width, c.height);
+  } catch {
+    throw Error("浏览器无法读取此 PNG，请重新导出静态 PNG。");
+  } finally { URL.revokeObjectURL(url); }
+  return pack("png", file.name?.trim().slice(0,60) || "PNG 图片", c);
 }
 
 const emojiFont = '"Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", emoji, sans-serif';
@@ -184,17 +233,21 @@ function btn(parent, text, action, cls) {
   return n;
 }
 const looksSVG = t => /^(?:<\?xml\b|<!doctype\s+svg|<!--[\s\S]{0,4096}?-->\s*<svg\b|<svg(?:\s|>))/i.test(t);
-const isFile = f => f && (f.type === "image/svg+xml" || /\.svg$/i.test(f.name));
+const isSVG = f => f.type === "image/svg+xml" || /\.svg$/i.test(f.name);
+const isPNG = f => f.type === "image/png" || f.type === "image/apng" || /\.a?png$/i.test(f.name);
+const importHint = "请拖入或粘贴 PNG、SVG 文件或 Emoji。";
 async function readFile(f) {
-  if (!isFile(f)) throw Error("请选择 .svg 文件。");
+  if (!isSVG(f)) throw Error("请选择 .svg 文件。");
   if (f.size > svgLimit) throw Error("SVG 文件请控制在 512 KB 以内。");
   return f.text();
 }
 function sourceFrom(event) {
   const data = event.clipboardData ?? event.dataTransfer;
   if (!data) return;
-  const file = Array.from(data.files || []).find(isFile);
-  if (file) return {file, kind:"svg"};
+  const files = data.files?.length ? Array.from(data.files)
+    : Array.from(data.items || []).filter(i => i.kind === "file").map(i => i.getAsFile()).filter(Boolean);
+  const file = files.find(f => isSVG(f) || isPNG(f));
+  if (file) return {file, kind:isSVG(file) ? "svg" : "png"};
   const text = (data.getData("image/svg+xml") || data.getData("text/plain")).trim();
   if (looksSVG(text)) return {text, kind:"svg"};
   if (isEmoji(text)) return {text, kind:"emoji"};
@@ -217,6 +270,7 @@ function picker({dialog, submit}) {
   const tabs = el(left,"div","ls-tabs");
   const emojiTab = btn(tabs,"Emoji",()=>show("emoji"));
   const svgTab = btn(tabs,"SVG 图形",()=>show("svg"));
+  const pngTab = btn(tabs,"PNG 图片",()=>show("png"));
   const emojis = el(left,"div","ls-emojis");
   const input = el(emojis,"input","ls-input");
   input.placeholder = "粘贴表情，可组合多个 Emoji";
@@ -247,6 +301,15 @@ function picker({dialog, submit}) {
   color.setAttribute("aria-label","贴纸颜色");
   mono.onchange = prepare;
   color.oninput = () => { mono.checked = true; prepare(); };
+  const images = el(left,"div","ls-png");
+  const pngInput = el(images,"input");
+  pngInput.type = "file";
+  pngInput.accept = ".png,image/png";
+  pngInput.hidden = true;
+  const choosePNG = btn(images,"选择或拖入 .png 文件",()=>pngInput.click(),"ls-import");
+  el(choosePNG,"small","","也可以直接粘贴图片");
+  el(images,"small","","仅支持静态 PNG，单个文件不超过 8 MB。");
+  el(images,"small","","保留透明背景，最长边自动缩至 1536 像素以内。");
   const right = el(body,"section","ls-view");
   const mat = el(right,"div","ls-mat");
   const image = el(mat,"img");
@@ -263,7 +326,7 @@ function picker({dialog, submit}) {
     catch (e) { fail(e.message); }
   },"ls-apply");
 
-  let mode, seq = 0, timer, asset, fileName = "";
+  let mode, seq = 0, timer, asset, fileName = "", pngFile;
   function fail(message) {
     hint.textContent = message;
     hint.dataset.error = "true";
@@ -279,35 +342,40 @@ function picker({dialog, submit}) {
     delete hint.dataset.error;
     insert.disabled = true;
     for (const item of grid.children) item.setAttribute("aria-pressed",String(item.textContent === input.value));
-    const value = (mode === "svg" ? source : input).value.trim();
+    const value = mode === "png" ? pngFile : (mode === "svg" ? source : input).value.trim();
     if (!value) {
-      caption.textContent = mode === "svg" ? "选择文件或粘贴源码" : "选择或粘贴表情";
+      caption.textContent = mode === "png" ? "选择或粘贴 PNG 图片" :
+        mode === "svg" ? "选择文件或粘贴源码" : "选择或粘贴表情";
       return;
     }
     caption.textContent = "正在生成预览…";
     timer = setTimeout(async()=>{
       try {
-        const art = mode === "svg" ? await svgArt(value,fileName,mono.checked ? color.value : null) : emojiArt(value);
+        const art = mode === "png" ? await pngArt(value) :
+          mode === "svg" ? await svgArt(value,fileName,mono.checked ? color.value : null) : emojiArt(value);
         if (seq !== n || !panel.open) return;
         asset = art;
         image.src = art.png;
         image.hidden = false;
         caption.textContent = art.label;
-        details.textContent = "透明 PNG  ·  " + Math.ceil((art.png.length-prefix.length)*.75/1024) + " KB";
+        details.textContent = art.width + " × " + art.height + " px  ·  " +
+          Math.ceil((art.png.length-prefix.length)*.75/1024) + " KB";
         insert.disabled = false;
       } catch (e) {
         if (seq !== n) return;
         caption.textContent = "无法预览";
         fail(e.message);
       }
-    }, mode === "emoji" ? 0 : 130);
+    }, mode === "svg" ? 130 : 0);
   }
   function show(kind) {
     mode = kind;
     emojiTab.setAttribute("aria-pressed",String(kind === "emoji"));
     svgTab.setAttribute("aria-pressed",String(kind === "svg"));
+    pngTab.setAttribute("aria-pressed",String(kind === "png"));
     emojis.hidden = kind !== "emoji";
-    files.hidden = !emojis.hidden;
+    files.hidden = kind !== "svg";
+    images.hidden = kind !== "png";
     prepare();
   }
   function category(label) {
@@ -339,7 +407,8 @@ function picker({dialog, submit}) {
   input.addEventListener("focus",()=>input.select());
   async function receive({file, text, kind}) {
     try {
-      if (file) loadSVG(await readFile(file), file.name);
+      if (kind === "png") { pngFile = file; show("png"); }
+      else if (file) loadSVG(await readFile(file), file.name);
       else if (kind === "svg") loadSVG(text);
       else { input.value = text; show("emoji"); }
     } catch (e) {fail(e.message);}
@@ -348,10 +417,15 @@ function picker({dialog, submit}) {
     if (file.files[0]) receive({file:file.files[0]});
     file.value = "";
   };
+  pngInput.onchange = () => {
+    if (pngInput.files[0]) receive({file:pngInput.files[0], kind:"png"});
+    pngInput.value = "";
+  };
   panel.onpaste = event => {
     event.stopPropagation();
     const src = sourceFrom(event);
-    if (!src) return;
+    if (!src && !event.clipboardData?.files?.length) return;
+    if (!src) { trap(event); return fail(importHint); }
     if (event.target === input && src.kind === "emoji") return;
     trap(event);
     receive(src);
@@ -361,7 +435,7 @@ function picker({dialog, submit}) {
     trap(event);
     const src = sourceFrom(event);
     if (src) receive(src);
-    else fail("请拖入 SVG 文件或 Emoji。");
+    else fail(importHint);
   };
   panel.onkeydown = event => {
     event.stopPropagation();
@@ -405,11 +479,12 @@ export function installStickers({dialog, stage, paper, onAdd, onError, disabled}
     const drop = event.type === "drop";
     if (drop && !stage.contains(event.target)) return;
     const src = sourceFrom(event);
-    if (!src && !drop) return;
+    if (!src && !drop && !event.clipboardData?.files?.length) return;
     trap(event);
-    if (!src) return onError("请拖入 SVG 文件或 Emoji。");
+    if (!src) return onError(importHint);
     try {
-      const asset = src.kind === "emoji" ? emojiArt(src.text)
+      const asset = src.kind === "png" ? await pngArt(src.file)
+        : src.kind === "emoji" ? emojiArt(src.text)
         : await svgArt(src.file ? await readFile(src.file) : src.text,src.file?.name);
       if (drop) {
         const r = paper.getBoundingClientRect();

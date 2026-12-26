@@ -1,13 +1,16 @@
 import { app } from "../../scripts/app.js";
 import { api } from "../../scripts/api.js";
-import { installStickers, checkSticker, fitSticker } from "./stickers.js";
+import { installStickers, checkSticker, fitSticker, stickerKind } from "./stickers.js";
+import { editHistory } from "./history.js";
+import { treatments, checkEffects } from "./treatments.js";
 
 const fields = {
   masthead: "刊名", subtitle: "副标题", issue: "期号",
   left: "左栏标题", left_note: "左栏说明", right: "右栏标题", right_note: "右栏说明",
   feature: "主标题", kicker: "引题", footer: "页脚",
 };
-const types = { ...fields, literal: "自由文字", line: "线条", box: "色块", code: "条码", sticker: "贴纸 · SVG / Emoji" };
+const types = { ...fields, literal: "自由文字", line: "线条", box: "色块", code: "条码", sticker: "贴纸 · PNG / SVG / Emoji" };
+const isText = b => b && (Object.hasOwn(fields,b.field) || b.field==="literal");
 const faces = {font: "主字体", body_font: "正文字体", accent_font: "强调字体"};
 const palette = {ink: "正文", accent: "强调", paper: "底纸"};
 const custom = "自定义版式";
@@ -18,7 +21,7 @@ const constrain = (n, min, max) => +Math.min(max, Math.max(min, n)).toFixed(5);
 const widget = (node, key) => node.widgets?.find(item => item.name === key);
 const hex = c => typeof c === "string" && /^#[\da-f]{6}$/i.test(c);
 const sticker = b => b.field === "sticker";
-const layerName = (b,i) => (i+1)+" · "+(sticker(b) ? (b.kind==="svg" ? "SVG " : "Emoji ")+b.label : types[b.field]);
+const layerName = (b,i) => (i+1)+" · "+(sticker(b) ? stickerKind(b.kind)+" "+b.label : types[b.field]);
 let schema;
 
 function block(field) {
@@ -42,11 +45,14 @@ function checkTemplate(t) {
   let stickerCount = 0;
   const blocks = t.blocks.map(source => {
     if (typeof source?.field !== "string" || !Object.hasOwn(types, source.field)) bad();
-    checkKeys(source, Object.keys(block(sticker(source) ? "sticker" : "literal")));
+    const keys = Object.keys(block(sticker(source) ? "sticker" : "literal"));
+    if (isText(source)) keys.push("effects");
+    checkKeys(source, keys);
+    if (source.effects !== undefined) checkEffects(source.effects);
     const b = { ...block(source.field), ...source };
     if (sticker(b)) {
       if (++stickerCount > 12) throw Error("每套封面最多可添加 12 张贴纸。");
-      if (!checkSticker(b)) throw Error("贴纸数据无效，请重新添加 SVG 或 Emoji。");
+      if (!checkSticker(b)) throw Error("贴纸数据无效，请重新添加 PNG、SVG 或 Emoji。");
     }
     const valid = (k,min,max) => Number.isFinite(b[k]) && b[k] >= min && b[k] <= max;
     if (!valid("x",-1,1.5) || !valid("y",-1,1.5) || !valid("w",.001,1.5) || !valid("h",.001,1.5) ||
@@ -169,6 +175,8 @@ async function open(node) {
   let ratio = photo?.ratio || .75;
   let avoidRepeat = null;
   const changed = new Set();
+  const fxPrefs = {};
+  let record;
   for (const key of Object.keys(faces)) {
     const choices = options(key);
     if (!Object.hasOwn(choices,values[key])) {
@@ -186,7 +194,7 @@ async function open(node) {
   add(header, "strong", "楼兰  /  封面工作室");
   add(header, "span", "COVER  STUDIO");
   const addSticker = button(header,"＋ 贴纸",() => stickers.open(),"lc-add-sticker");
-  addSticker.title = locked ? "请先断开封面版式和自定义版式的连线" : "添加 SVG 或 Emoji 贴纸";
+  addSticker.title = locked ? "请先断开封面版式和自定义版式的连线" : "添加 PNG、SVG 或 Emoji 贴纸";
   addSticker.disabled = locked;
   button(header,"取消",() => dialog.close());
   button(header,"应用到节点",apply,"lc-primary");
@@ -201,7 +209,7 @@ async function open(node) {
   name.placeholder = "自定义版式名";
   name.setAttribute("aria-label",name.placeholder);
   name.value = values.layout === custom ? design.name : "";
-  name.oninput = () => { if (values.layout===custom) changed.add("template_json"); };
+  name.oninput = () => { if (values.layout===custom) changed.add("template_json"); record(name); };
   const libraryActions = add(tools,"div","","lc-row");
   button(libraryActions,"保存",saveTemplate);
   button(libraryActions,"导入",() => file.click());
@@ -251,12 +259,12 @@ async function open(node) {
   if (!photo) hints.push("未取得上游缩略图，先用占位底图试排。");
   if (connected("protect")) hints.push("前景遮罩在运行时生效。");
   if (Object.keys(values).some(connected)) hints.push("连线参数由上游提供，以运行结果为准。");
-  hints.push(locked ? "版式由上游提供。" : "拖动线框移位，拖右下角缩放。可粘贴 Emoji 或拖入 SVG。");
+  hints.push(locked ? "版式由上游提供。" : "拖动线框移位，拖右下角缩放。可粘贴 Emoji 或拖入 PNG、SVG。");
   add(center,"p",hints.join(" "));
 
   const right = add(body,"section");
   const tabs = add(right,"div","","lc-tabs");
-  for (const [key,label] of [["photo","底图与字体"],["blocks","图层"],["words","文案"]]) {
+  for (const [key,label] of [["photo","底图与字体"],["blocks","图层"],["words","文案"],["fx","字效"]]) {
     button(tabs,label,() => inspector(key)).dataset.tab = key;
   }
   const pane = add(right,"div","","lc-pane");
@@ -289,6 +297,7 @@ async function open(node) {
     redrawLibrary();
     inspector(tab);
     preview();
+    record();
   }
 
   function templateName() {
@@ -399,7 +408,7 @@ async function open(node) {
     }
   }
 
-  function changeDesign(rebuild=false) {
+  function changeDesign(rebuild=false, input) {
     if (locked) return;
     if (values.layout!==custom) {
       values.layout=custom;
@@ -411,6 +420,7 @@ async function open(node) {
     changed.add("template_json");
     if (rebuild) inspector(tab);
     preview();
+    record(input);
   }
 
   function update(key, value) {
@@ -418,6 +428,7 @@ async function open(node) {
     values[key]=value;
     changed.add(key);
     preview();
+    record();
   }
 
   function place(el,b) {
@@ -447,7 +458,7 @@ async function open(node) {
     selected=index;
     drag={id:event.pointerId,x:event.clientX,y:event.clientY,original:{...design.blocks[index]},size};
     overlay.setPointerCapture(event.pointerId);
-    inspector("blocks");
+    inspector(tab==="fx" && isText(design.blocks[index]) ? "fx" : "blocks");
     outlines();
   };
   overlay.onpointermove = event => {
@@ -548,6 +559,25 @@ async function open(node) {
     pane.scrollTop=0;
     if (which==="words") {
       for (const [key,title] of Object.entries(fields)) field(pane,key,title);
+    } else if (which==="fx") {
+      if (locked) return add(pane,"p","版式由上游提供，无法编辑字效。");
+      const titles=design.blocks.map((b,i)=>[i,b]).filter(([,b])=>isText(b));
+      if (!titles.length) return add(pane,"p","请先在图层中添加文字。");
+      if (!isText(design.blocks[selected])) {
+        selected=(titles.find(([,b])=>b.field==="masthead") ?? titles[0])[0];
+      }
+      const choices=Object.fromEntries(titles.map(([i,b])=>[i,layerName(b,i)+" · "+(b.text??values[b.field]??"").replaceAll("\n"," ").slice(0,15)]));
+      select(pane,"字效图层",choices,selected,i=>{
+        selected=Number(i);
+        inspector("fx");
+      }).className="lc-effects-select";
+      outlines();
+      const b=design.blocks[selected];
+      treatments(pane,b.effects,(effect,input)=>{
+        if (Object.keys(effect).length) b.effects=effect;
+        else delete b.effects;
+        changeDesign(false,input);
+      },fxPrefs);
     } else if (which==="photo") {
       for (const [key,title] of Object.entries(faces)) field(pane,key,title);
       const paletteRow=add(pane,"div","","lc-row");
@@ -613,7 +643,7 @@ async function open(node) {
         icon.alt="";
         icon.src=b.png;
         const caption=add(card,"div");
-        add(caption,"small",b.kind==="svg" ? "SVG" : "Emoji");
+        add(caption,"small",stickerKind(b.kind));
         add(caption,"strong",b.label).title=b.label;
       }
       if(Object.hasOwn(fields,b.field)) field(pane,b.field,fields[b.field]);
@@ -640,7 +670,7 @@ async function open(node) {
       } else {
         field(pane, "barcode", "显示装饰条码");
       }
-      const hasText = Object.hasOwn(fields,b.field) || b.field==="literal";
+      const hasText = isText(b);
       if(hasText) {
         const line=add(pane,"div","","lc-row");
         select(row(line,"字体"),"字体",faces,b.face,v=>change("face",v));
@@ -703,11 +733,12 @@ async function open(node) {
         if(values.layout===random && names[dimensions.index]) {
           design=checkTemplate(presets[names[dimensions.index]]);
           outlines();
-          if(tab==="blocks")inspector(tab);
+          if(tab==="blocks" || tab==="fx")inspector(tab);
           if(tab==="photo") {
             const colors=pane.querySelectorAll('input[type=color]');
             Object.keys(palette).forEach((k,i)=>{colors[i].value=design[k];});
           }
+          record.resolve();
         }
         status.textContent=dimensions.width+" × "+dimensions.height+"  /  "+design.name;
       }catch(error){
@@ -740,6 +771,31 @@ async function open(node) {
     }
   }
 
+  // Effects are replaced atomically. Images and immutable settings can be shared across steps.
+  const copyDesign = item => ({...item,blocks:item.blocks.map(b=>({...b}))});
+  record = editHistory(dialog,addSticker,()=>({
+    values:{...values}, design:copyDesign(design), changed:[...changed], selected, tab,
+    title:name.value, savedName, dirty, fxTab:fxPrefs.tab,
+  }),state=>{
+    const scroll=right.scrollTop;
+    const editingEffect=tab==="fx" && isText(design.blocks[selected]) &&
+      design.blocks[selected].field===state.design.blocks[selected]?.field &&
+      design.blocks[selected].effects!==state.design.blocks[selected].effects;
+    Object.assign(values,state.values);
+    design=copyDesign(state.design);
+    if(!editingEffect) selected=state.selected;
+    savedName=state.savedName;
+    dirty=state.dirty;
+    name.value=state.title;
+    if(!editingEffect) fxPrefs.tab=state.fxTab;
+    changed.clear();
+    state.changed.forEach(k=>changed.add(k));
+    avoidRepeat=null;
+    redrawLibrary();
+    inspector(editingEffect?"fx":state.tab);
+    right.scrollTop=scroll;
+    preview();
+  },()=>!!drag);
   dialog.addEventListener("keydown",event=>event.stopPropagation());
   dialog.onclose=()=>{
     clearTimeout(timer);

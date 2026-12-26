@@ -49,6 +49,42 @@ def render(*blocks, text="", layout=None, **args):
 
 
 class StickerTests(unittest.TestCase):
+    def test_png_transparency_and_transform_round_trip(self):
+        image = Image.new("RGBA", (64, 64), (255, 255, 255, 0))
+        image.paste((0, 255, 0, 128), (0, 0, 32, 64))
+        art = sticker(kind="png", label="树叶.png", png=encoded(image), angle=90, opacity=.5, behind=True)
+        saved = json.dumps([art])
+        self.assertEqual(stickers.read_stickers(saved), [art])
+        _, rgba, alpha, glyph, info = render(art)
+        self.assertFalse(glyph.any())
+        self.assertTrue(torch.equal(alpha, rgba[..., 3]))
+        self.assertEqual(studio.bitmap(alpha[0]).getbbox(), (0, 0, 64, 32))
+        self.assertEqual(studio.bitmap(rgba[0]).getpixel((16, 16)), (0, 255, 0, 64))
+        self.assertEqual(json.loads(info)[0]["stickers"], [{k: v for k, v in art.items() if k != "png"}])
+        photo = Image.new("RGB", (64, 64), "black")
+        _, layer, _ = covers.draw_cover(photo, **cover_options(art))
+        self.assertEqual(layer.tobytes(), studio.bitmap(rgba[0]).tobytes())
+
+    def test_png_palette_transparency(self):
+        image = Image.new("P", (8, 8))
+        image.putpalette([255, 255, 255, 0, 0, 255])
+        image.info["transparency"] = 0
+        image.paste(1, (2, 2, 6, 6))
+        art = sticker(kind="png", png=encoded(image), w=.125, h=.125, x=.5, y=.5)
+        _, rgba, alpha, _, _ = render(art)
+        self.assertEqual(studio.bitmap(alpha[0]).getbbox(), (34, 34, 38, 38))
+        self.assertEqual(studio.bitmap(rgba[0]).getpixel((35, 35)), (0, 0, 255, 255))
+
+    def test_png_rejects_animation_and_invisible_art(self):
+        with self.assertRaisesRegex(ValueError, "完全透明"):
+            render(sticker((255, 0, 0, 0), kind="png"))
+        data = BytesIO()
+        Image.new("RGB", (8, 8), "red").save(data, "PNG", save_all=True,
+                                             append_images=[Image.new("RGB", (8, 8), "blue")])
+        animated = stickers.PNG_PREFIX + b64encode(data.getvalue()).decode("ascii")
+        with self.assertRaisesRegex(ValueError, "静态 PNG"):
+            render(sticker(kind="png", png=animated))
+
     def test_contain_rotation_and_bleed(self):
         im = Image.new("RGBA", (16, 8), "red")
         im.paste("blue", (8, 0, 16, 8))
@@ -122,7 +158,7 @@ class StickerTests(unittest.TestCase):
 @unittest.skipUnless(has_comfy, "Run with ComfyUI on PYTHONPATH to test the V3 nodes")
 class StickerNodeTests(unittest.TestCase):
     def test_text_optional_input_and_empty_text(self):
-        field = nodes.ArtText.GET_SCHEMA().inputs[-1]
+        field = next(f for f in nodes.ArtText.GET_SCHEMA().inputs if f.id == "stickers_json")
         self.assertEqual((field.id, field.default, field.optional), ("stickers_json", "", True))
         args = dict(text="", style="纯白", width=64, height=64, background="#000000", seed=1, mode="整段")
         self.assertFalse(nodes.ArtText.execute(**args).args[2].any())
@@ -132,7 +168,7 @@ class StickerNodeTests(unittest.TestCase):
         self.assertTrue(torch.equal(result, layer[..., :3]))
 
     def test_cover_proof_matches_execution(self):
-        args = cover_options(sticker(angle=35, opacity=.6, x=-.2))
+        args = cover_options(sticker(angle=35, opacity=.6, x=-.2), sticker(kind="png", w=.3, h=.5, angle=-30))
         png, meta = cover_node.cover_proof(args, preview._values)
         output, rgba, alpha, _ = nodes.ArtCover.execute(torch.ones(1, 800, 600, 3), **args).args
         self.assertEqual((meta["width"], meta["height"]), (600, 800))

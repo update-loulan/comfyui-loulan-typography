@@ -9,6 +9,8 @@ from PIL import Image, ImageChops, ImageColor, ImageDraw, ImageFilter, ImageOps
 from scipy.ndimage import binary_propagation
 
 from .stickers import MAX_JSON, MAX_STICKERS, PLACEMENT, paint_sticker, validate_sticker
+from .effects import Style
+from .treatments import Treatment, paint_lettering, parse_effects
 from .typography import rasterize
 
 
@@ -51,6 +53,8 @@ def template_for(name, seed, source=""):
     for i, block in enumerate(design["blocks"], 1):
         if not isinstance(block, dict):
             raise ValueError(f"图层 {i} 应为对象。")
+        if "effects" in block and block.get("field") not in (*TEXT, "literal"):
+            raise ValueError(f"图层 {i} 的变形与字效仅适用于文字。")
         if block.get("field") == "sticker":
             sticker_count += 1
             if sticker_count > MAX_STICKERS:
@@ -168,9 +172,16 @@ def _block_image(block, text, fonts, design, w, h):
     else:
         font = fonts[block.get("face", "font")]
         align = {"left":"居左", "center":"居中", "right":"居右"}[block.get("align", "left")]
-        mask, _ = rasterize(text, font, *size, tracking=block.get("tracking", 0), leading=0, wrap=False, align=align)
+        mask, data = rasterize(text, font, *size, tracking=block.get("tracking", 0), leading=0, wrap=False, align=align)
         if block.get("stretch"):
             mask = mask.resize(size, Image.Resampling.LANCZOS)
+        if "effects" in block:
+            effects = parse_effects(block["effects"])
+            if effects:
+                if block.get("metal") and effects.finish.get("material", "原样") == "原样":
+                    effects = Treatment(effects.warp, {**effects.finish, "material": "外接贴图"},
+                                        _foil(mask.size, color))
+                return paint_lettering(mask, max(1, data["size"]), Style(fill=(color,)), angle, w, h, effects)[0]
         art = _foil(mask.size,color) if block.get("metal") else Image.new("RGBA", mask.size, color)
         art.putalpha(mask)
     if angle:

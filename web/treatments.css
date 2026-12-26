@@ -1,0 +1,46 @@
+/* Shared by the typography and magazine inspectors. */
+:is(.ll-art-editor,.ll-cover) .ll-history {display:flex; gap:4px; flex:none}
+:is(.ll-art-editor,.ll-cover) .ll-history button {padding:7px 10px; font-size:13px; white-space:nowrap}
+:is(.ll-art-editor,.ll-cover) .ll-history button:disabled {opacity:.38}
+:is(.ll-art-editor,.ll-cover) .ll-fx {--amber:#fac578; font-size:13px; padding:0 1px 8px}
+:is(.ll-art-editor,.ll-cover) .ll-fx p {font:12px/1.55 "Segoe UI","Microsoft YaHei",sans-serif; color:#adb6c1; margin:8px 0}
+.ll-fx .ll-fx-head, .ll-fx .ll-fx-row {display:flex; justify-content:space-between; align-items:center; gap:8px; margin:14px 0}
+.ll-fx > .ll-fx-head:first-child {margin:0 0 12px}
+.ll-fx .ll-fx-head button, .ll-fx .ll-fx-clear {padding:4px 9px; font-size:12px; color:#c4cbd3}
+.ll-fx .ll-fx-row select {flex:1; margin:0; font-size:13px; min-width:0}
+.ll-fx .ll-fx-row button {display:flex; align-items:center; gap:6px; font-size:12px; padding:6px 9px}
+.ll-fx .ll-fx-row img {width:24px; height:20px; object-fit:cover; border-radius:3px}
+.ll-fx .ll-fx-row + input[hidden] {display:none}
+.ll-fx-tabs, .ll-text-tabs {display:flex; padding:4px; gap:2px; border-radius:10px; background:#101319; margin-bottom:14px}
+.ll-fx .ll-fx-tabs button,.ll-art-editor .ll-text-tabs button {flex:auto; padding:6px 3px; background:none; border-color:transparent; color:#bec5cf; white-space:nowrap; font-size:12px}
+.ll-fx .ll-fx-tabs button[aria-pressed=true],.ll-art-editor .ll-text-tabs button[aria-pressed=true] {background:#413426; border-color:#624936; color:#fac578}
+.ll-art-editor .ll-text-tabs button {font-size:13px}
+.ll-fx .ll-fx-looks {display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:4px}
+.ll-fx .ll-fx-looks button {background:#212631; font-size:11px; padding:0 0 6px; overflow:hidden; white-space:nowrap}
+.ll-fx-looks i {display:block; aspect-ratio:1.12; background:url("./finishes.webp") center/500% 100% no-repeat; margin-bottom:4px}
+:is(.ll-art-editor,.ll-cover) .ll-fx .ll-fx-slider {display:grid; grid-template-columns:4.4em minmax(60px,1fr) 3.3em; align-items:center; font-size:12px; gap:6px; margin:12px 0}
+.ll-fx .ll-fx-slider span,.ll-fx .ll-fx-color span {color:#c2c9d3; margin:0}
+.ll-fx .ll-fx-slider input[type=range] {padding:0; border:none; margin:0; height:22px; accent-color:var(--amber); cursor:pointer; width:100%; min-width:0}
+.ll-fx .ll-fx-slider output {color:var(--amber); text-align:right; font-variant-numeric:tabular-nums; font-size:12px}
+.ll-fx .ll-fx-color {display:flex; align-items:center; gap:6px; flex:none; margin:0; font-size:12px}
+.ll-fx .ll-fx-color input[type=color] {padding:2px; width:44px; height:26px; margin:0; cursor:pointer}
+.ll-fx .ll-fx-clear {width:100%; margin-top:10px}
+.ll-fx .ll-warp-grid {position:relative; margin:16px 9px; background:radial-gradient(#40454f 1px, transparent 1px) 0 0/12px 12px,#101319; border-radius:6px; touch-action:none; user-select:none}
+.ll-fx .ll-warp-grid canvas {display:block; width:100%; height:auto; pointer-events:none; aspect-ratio:480/268}
+.ll-fx .ll-warp-grid button {position:absolute; transform:translate(-50%,-50%); width:14px; height:14px; padding:0; background:var(--amber); border:2px solid #181719; box-shadow:0 0 0 1px #ffc379; cursor:move; touch-action:none}
+.ll-fx .ll-warp-grid button:hover {background:#fff4d4}
+:is(.ll-cover,.ll-art-editor) .ll-fx .ll-fx-warning {color:#ffac99}
+.ll-fx .ll-fx-warning:empty {display:none}
+.ll-cover .lc-effects-select {margin-bottom:16px}
+.ll-cover .lc-tabs button {font-size:12px; padding-inline:5px}
+@media (max-width:800px) {
+  .ll-cover header span,.ll-art-editor header span {font-size:0}
+  :is(.ll-art-editor,.ll-cover) .ll-history button {padding:6px; font-size:12px}
+}
+@media (max-width:570px) {
+  :is(.ll-art-editor,.ll-cover) .ll-history button {width:29px; font-size:0}
+  :is(.ll-art-editor,.ll-cover) .ll-history button::first-letter {font-size:15px}
+  :is(.ll-art-editor,.ll-cover) header strong {min-width:0; text-overflow:ellipsis; overflow:hidden; white-space:nowrap}
+  :is(.ll-art-editor,.ll-cover) header {gap:4px}
+  :is(.ll-cover,.ll-art-editor) .ll-fx .ll-fx-slider {gap:3px}
+}

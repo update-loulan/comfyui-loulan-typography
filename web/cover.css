@@ -70,7 +70,10 @@ dialog.ll-cover {
 .ll-cover main { display:flex; flex-direction:column; background:#101216; }
 .ll-cover .lc-stage {
   flex:1;
+  min-height:0;
   display:grid;
+  grid-template-columns:minmax(0,1fr);
+  grid-template-rows:minmax(0,1fr);
   place-items:center;
   background:radial-gradient(#34373e 1px,transparent 1px) 0 0/14px 14px;
 }
@@ -160,6 +163,11 @@ dialog.ll-cover {
   .ll-cover .lc-tools .lc-row button { flex:auto; }
 }
 @media (max-width:460px) {
+  .ll-cover .lc-body { grid-template-columns:minmax(0,1fr) minmax(0,1.9fr); }
+  .ll-cover aside { padding:7px; }
+  .ll-cover .lc-choices button { padding:4px; gap:4px; }
+  .ll-cover .lc-mini { width:19px; height:27px; }
+  .ll-cover .lc-info { margin-top:6px; }
   .ll-cover header { gap:5px; padding:9px 6px; }
   .ll-cover header button { padding:6px; font-size:12px; }
   .ll-cover header strong { overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }

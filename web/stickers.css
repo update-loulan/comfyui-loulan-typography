@@ -59,6 +59,8 @@ dialog.ls-picker {
 .ls-picker .ls-grid button[aria-pressed=true] { background: #413729; border-color: var(--gold); }
 .ls-picker .ls-import { color: var(--gold); background: #252932; width: 100%; padding: 11px; border: 1px dashed #616875; }
 .ls-picker .ls-import:hover { background: #303441; border-color: var(--gold); }
+.ls-picker .ls-png .ls-import { padding: 42px 12px; margin-bottom: 12px; }
+.ls-picker .ls-png small { margin-top: 5px; }
 .ls-picker small { display: block; color: var(--faint); font-size: 12px; }
 .ls-picker .ls-source { margin: 12px 0; height: 106px; display: block; resize: vertical; font: 13px/1.45 Consolas, monospace; }
 .ls-picker .ls-samples { color: var(--faint); font-size: 12px; gap: 8px; }
@@ -88,6 +90,8 @@ dialog.ls-picker {
   .ls-picker .ls-mat { grid-row: span 2; }
   .ls-picker .ls-grid { grid-template-columns: repeat(6, minmax(0,1fr)); }
   .ls-picker .ls-grid button { height: 40px; width: 100%; }
+  .ls-picker .ls-tabs button { padding-inline: 3px; white-space: nowrap; }
+  .ls-picker .ls-png .ls-import { padding-block: 20px; }
   .ls-picker .ls-groups button { padding-inline: 5px; }
   .ls-picker .ls-samples { gap: 5px; flex-wrap: wrap; }
   .ls-picker .ls-samples > span { display: none; }

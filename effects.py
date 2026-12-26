@@ -1,10 +1,16 @@
 """Paint an antialiased glyph mask. Linear measurements are percentages of one em."""
 from dataclasses import dataclass
+from itertools import pairwise
 from math import ceil, cos, radians, sin
 
 import numpy as np
 from PIL import Image, ImageChops, ImageColor, ImageFilter, ImageOps
 from scipy.ndimage import distance_transform_edt
+
+if __package__:
+    from . import finishes
+else:
+    import finishes
 
 
 @dataclass(frozen=True)
@@ -87,8 +93,11 @@ PRESETS = {
 }
 
 
-def padding(style: Style, em: int) -> int:
+def padding(style: Style, em: int, finish=None) -> int:
     """Include the full footprint of Pillow's three-pass Gaussian approximation."""
+    finish = finishes.normalize_finish(finish)
+    if finish:
+        style = finishes.style_with_effects(style, finish)
     offset = max(abs(style.shadow_x), abs(style.shadow_y))
     reach = style.stroke_width + max(3 * style.glow_blur,
                                      style.depth + offset + 3 * style.shadow_blur)
@@ -102,7 +111,7 @@ def _gradient(size, colors, stops, angle, pad):
     rgba = [ImageColor.getcolor(color, "RGBA") for color in colors]
     if not stops:
         stops = np.linspace(0, 1, len(colors))
-    if len(stops) != len(colors) or any(a > b for a, b in zip(stops, stops[1:])):
+    if len(stops) != len(colors) or any(a > b for a, b in pairwise(stops)):
         raise ValueError("渐变位置须与颜色一一对应并按升序排列。")
     ramp = np.linspace(0, 1, 4097)
     table = np.stack([np.interp(ramp, stops, channel) for channel in zip(*rgba)], axis=-1)
@@ -173,9 +182,11 @@ def _tint(mask, color):
     return _cover(Image.new("RGBA", mask.size, color), mask)
 
 
-def _front(face, style, unit, pad):
+def _front(face, style, unit, pad, finish, texture):
     outlined = _outline(face, style.stroke_width * unit) if style.stroke_width > 0 else face
     fill = _gradient(face.size, style.fill, style.stops, style.angle, pad)
+    if finish:
+        finishes.finish_face(fill, face, unit, finish, texture)
     if style.inner_x or style.inner_y or style.inner_blur:
         blurred = face.filter(ImageFilter.GaussianBlur(style.inner_blur * unit))
         shade = ImageOps.invert(_shift(blurred, style.inner_x * unit, style.inner_y * unit))
@@ -193,17 +204,23 @@ def _front(face, style, unit, pad):
     return top
 
 
-def paint(mask: Image.Image, style: Style, em: int) -> Image.Image:
+def paint(mask: Image.Image, style: Style, em: int, finish=None, texture=None) -> Image.Image:
     """Return straight RGBA, with the original mask centred in symmetric padding."""
+    finish = finishes.normalize_finish(finish)
+    if finish:
+        style = finishes.style_with_effects(style, finish)
     unit = em / 100
     pad = padding(style, em)
     face = ImageOps.expand(mask, pad) if pad else mask
-    top = _front(face, style, unit, pad)
+    top = _front(face, style, unit, pad, finish, texture)
     depth = round(style.depth * unit)
     front_alpha = top.getchannel("A") if depth or style.glow_blur else None
     if depth:
-        solid = _extrude(front_alpha, depth)
-        side = _tint(ImageChops.subtract(solid, front_alpha), style.side)
+        if finish and finish["depth"]:
+            side = finishes.extruded_side(front_alpha, unit, finish)
+        else:
+            solid = _extrude(front_alpha, depth)
+            side = _tint(ImageChops.subtract(solid, front_alpha), style.side)
         top = ImageChops.add(top.convert("RGBa"), side.convert("RGBa")).convert("RGBA")
 
     backdrop = None

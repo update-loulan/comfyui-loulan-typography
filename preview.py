@@ -15,6 +15,7 @@ from .preset_data import CUSTOM, read_style
 from .colors import normalized
 from .composition import Layout, compose
 from .studio import captions, expand_text
+from .treatments import read_effects
 
 
 def _values(payload, node=ArtText):
@@ -69,7 +70,8 @@ def preview(payload):
         raise ValueError("排版台仅预览 512 字以内的文案，长文请直接运行节点。")
     if args["size"]:
         args["size"] = max(1, round(args["size"] * ratio))
-    layer, _, data = compose(canvas, phrase, style, Layout(**args), seed, mask)
+    effects = read_effects(payload.get("effects_json", ""))
+    layer, _, data = compose(canvas, phrase, style, Layout(**args), seed, mask, effects=effects)
     buffer = BytesIO()
     layer.save(buffer, format="PNG", compress_level=2)
     meta = {key: data[key] for key in ("box", "bounds", "x", "y")}
@@ -87,13 +89,13 @@ def register_preview(routes):
 
     @routes.post("/loulan-art/proof")
     async def proof(request):
-        if request.content_type != "application/json" or not 0 < (request.content_length or 0) <= 32768:
-            raise web.HTTPBadRequest(text="请使用 32 KB 以内的 JSON 参数。")
+        if request.content_type != "application/json" or not 0 < (request.content_length or 0) <= 512_000:
+            raise web.HTTPBadRequest(text="请使用 512 KB 以内的 JSON 预览参数。")
         try:
             payload = await request.json()
             async with slots:
                 png, meta = await asyncio.to_thread(preview, payload)
-        except (ValueError, OSError) as exc:
+        except (ValueError, OSError, RecursionError) as exc:
             raise web.HTTPBadRequest(text=str(exc)[:240]) from exc
         return web.Response(body=png, content_type="image/png",
                             headers={"X-Loulan-Layout": json.dumps(meta), "Cache-Control": "no-store"})

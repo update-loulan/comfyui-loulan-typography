@@ -9,6 +9,7 @@ import torch
 from .colors import normalized, luminance
 from .composition import Layout, compose
 from .stickers import read_stickers
+from .treatments import read_effects
 from .typography import rasterize
 
 
@@ -50,8 +51,9 @@ def blend(background, rgba):
 
 
 def render_batch(text, style, layout, width, height, background, seed=0, mode="整段",
-                 image=None, protect=None, progress=None, style_label=None, stickers_json=""):
+                 image=None, protect=None, progress=None, style_label=None, stickers_json="", effects_json=""):
     stickers = read_stickers(stickers_json)
+    effects = read_effects(effects_json)
     strings = captions(text, mode)
     if image is not None:
         if image.ndim != 4 or image.shape[-1] not in (3, 4):
@@ -82,7 +84,7 @@ def render_batch(text, style, layout, width, height, background, seed=0, mode="�
         bg = base if base is not None else bitmap(canvas)
         mask = bitmap(protect[i]) if protect is not None and len(protect) > 1 else shared_mask
         phrase = expand_text(strings[i % len(strings)], i, count, seed+i)
-        layer, glyph, meta = compose(bg, phrase, style, layout, seed+i, mask, stickers=stickers)
+        layer, glyph, meta = compose(bg, phrase, style, layout, seed+i, mask, stickers=stickers, effects=effects)
         layers[i] = tensor(layer)[0]
         glyphs[i] = tensor(glyph)[0]
         if stickers:

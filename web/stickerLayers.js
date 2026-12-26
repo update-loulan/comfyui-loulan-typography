@@ -1,4 +1,4 @@
-import { checkSticker, fitSticker, installStickers } from "./stickers.js";
+import { checkSticker, fitSticker, installStickers, stickerKind } from "./stickers.js";
 
 const maxLength = 1_500_000;
 const maxCount = 12;
@@ -6,7 +6,7 @@ const clamp = (v, lo, hi) => +Math.max(lo, Math.min(hi, v)).toFixed(6);
 const position = v => clamp(v, -1, 1.5);
 const pct = n => (n * 100).toFixed(4) + "%";
 const valid = (v, lo, hi) => Number.isFinite(v) && v >= lo && v <= hi;
-const tooLarge = "贴纸占用空间过大，请删除部分贴纸或换用更简单的 SVG。";
+const tooLarge = "贴纸数据超过 150 万字符，请删除部分贴纸或缩小图片后重新导入。";
 
 function parse(source) {
   if (source.length > maxLength) throw Error();
@@ -38,7 +38,7 @@ function button(parent, label, action) {
 
 // Keep the original text proof independent of sticker bitmaps and drag updates.
 export function stickerLayers({dialog, stage, paper, layer, sidebar, settings, addSticker, tip,
-                               proofW, proofH, source, locked, protectedImage}) {
+                               proofW, proofH, source, locked, protectedImage, hitTitle, onChange = () => {}}) {
   let list = [], selected, changed = false, frames = true, broken = false;
   const textTip = tip.textContent;
   const error = make(sidebar, "p", "ll-sticker-error");
@@ -95,7 +95,8 @@ export function stickerLayers({dialog, stage, paper, layer, sidebar, settings, a
     grip.title = "拖动等比缩放";
     place(s);
     box.onpointerdown = e => {
-      if (e.altKey) return; // Allow dragging text even when a sticker completely covers it.
+      // A full-bleed background sticker should not steal drags from the title.
+      if (e.altKey || (s.behind && s !== selected && hitTitle?.(e))) return;
       e.stopPropagation();
       if (e.button !== 0 || !e.isPrimary) return;
       e.preventDefault();
@@ -115,7 +116,10 @@ export function stickerLayers({dialog, stage, paper, layer, sidebar, settings, a
           y:position(start.y+(ev.clientY-e.clientY)/rect.height),
         });
       };
-      box.onlostpointercapture = () => { box.onpointermove = null; };
+      box.onlostpointercapture = () => {
+        box.onpointermove = null;
+        if (views.has(s) && ["x","y","w","h"].some(k => s[k] !== start[k])) onChange();
+      };
     };
   }
   function insert(s) {
@@ -125,19 +129,21 @@ export function stickerLayers({dialog, stage, paper, layer, sidebar, settings, a
     changed = true;
     mount(s);
     select(s);
+    onChange();
   }
   const stickers = installStickers({
-    dialog, stage, paper, disabled: () => locked || broken, onError:warn,
+    dialog, stage, paper, disabled: () => locked || broken, onError:message => broken ? showBroken() : warn(message),
     onAdd:asset => insert(fitSticker(asset,proofW,proofH)),
   });
   addSticker.onclick = () => stickers.open();
-  if (broken) {
+  function showBroken() {
     warn("贴纸数据无法读取。清空后可重新添加，取消编辑可保留原数据。");
     addSticker.disabled = true;
     button(error, "清空贴纸", () => {
       broken = addSticker.disabled = false;
       changed = true;
       select();
+      onChange();
     });
   }
 
@@ -147,7 +153,10 @@ export function stickerLayers({dialog, stage, paper, layer, sidebar, settings, a
     const input = make(group, "input");
     Object.assign(input,{type:"range", min, max, step});
     input.setAttribute("aria-label", label);
-    input.oninput = () => write(input.valueAsNumber);
+    input.oninput = () => {
+      write(input.valueAsNumber);
+      onChange(input);
+    };
     sliders.push(() => {
       input.value = read();
       value.textContent = +read().toFixed(1) + unit;
@@ -156,7 +165,7 @@ export function stickerLayers({dialog, stage, paper, layer, sidebar, settings, a
 
   function inspector(s) {
     const intro = make(panel, "div", "ll-sticker-intro");
-    const name = make(intro, "strong", "", (s.kind === "emoji" ? "Emoji" : "SVG") + "  ·  " + s.label);
+    const name = make(intro, "strong", "", stickerKind(s.kind) + "  ·  " + s.label);
     name.title = s.label;
     const hide = button(intro, frames ? "隐藏线框" : "显示线框", () => {
       frames = !frames;
@@ -178,7 +187,10 @@ export function stickerLayers({dialog, stage, paper, layer, sidebar, settings, a
       list.push(s);
       rerank(s);
     };
-    button(alignment,"居中",() => edit(s, {x:(1-s.w)/2,y:(1-s.h)/2}));
+    button(alignment,"居中",() => {
+      edit(s, {x:(1-s.w)/2,y:(1-s.h)/2});
+      onChange();
+    });
     const actions = make(panel, "div", "ll-sticker-actions");
     const peers = list.filter(item => item.behind === s.behind);
     function move(i) {
@@ -199,6 +211,7 @@ export function stickerLayers({dialog, stage, paper, layer, sidebar, settings, a
       views.delete(s);
       changed = true;
       select(list[i] ?? list[i-1]);
+      onChange();
     }).className = "ll-sticker-delete";
     if (protectedImage) make(panel,"p","","贴纸在运行时应用保护遮罩。");
     sliders.forEach(sync => sync());
@@ -208,6 +221,7 @@ export function stickerLayers({dialog, stage, paper, layer, sidebar, settings, a
     for (const item of list) (item.behind ? below : above).append(views.get(item));
     changed = true;
     select(s);
+    onChange();
   }
   function select(s) {
     selected = s;
@@ -240,8 +254,25 @@ export function stickerLayers({dialog, stage, paper, layer, sidebar, settings, a
   }
 
   list.forEach(mount);
-  if (!locked && !broken) select();
+  if (!locked) select();
+  if (broken) showBroken();
   return {
+    snapshot() {
+      // Keep immutable PNG strings shared across the undo stack.
+      return {list:list.map(s => ({...s})), selected:list.indexOf(selected), changed, broken};
+    },
+    restore(state) {
+      if (locked) return;
+      for (const view of views.values()) view.remove();
+      views.clear();
+      list = state.list.map(s => ({...s}));
+      changed = state.changed;
+      broken = state.broken;
+      addSticker.disabled = broken;
+      list.forEach(mount);
+      select(list[state.selected]);
+      if (broken) showBroken();
+    },
     deselect() {
       if (!selected) return false;
       select();

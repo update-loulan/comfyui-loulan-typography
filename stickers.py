@@ -17,8 +17,8 @@ PLACEMENT = {"x": (-1, 1.5), "y": (-1, 1.5), "w": (.001, 1.5), "h": (.001, 1.5),
 
 
 def validate_sticker(block):
-    if not isinstance(block, dict) or block.get("field") != "sticker" or block.get("kind") not in ("svg", "emoji"):
-        raise ValueError("贴纸类型应为 SVG 或 Emoji。")
+    if not isinstance(block, dict) or block.get("field") != "sticker" or block.get("kind") not in ("svg", "emoji", "png"):
+        raise ValueError("贴纸类型应为 SVG、Emoji 或 PNG。")
     label = block.get("label")
     if not isinstance(label, str) or not label.strip() or len(label) > 64:
         raise ValueError("贴纸名称应为 1 到 64 个字符。")
@@ -49,7 +49,7 @@ def read_stickers(source):
     return blocks
 
 
-def _decode(png):
+def decode_png(png):
     try:
         raw = b64decode(png[len(PNG_PREFIX):], validate=True)
         # Check dimensions before Pillow opens any ancillary chunks.
@@ -70,7 +70,9 @@ def _decode(png):
 
 def paint_sticker(layer, block, protection=None):
     """Fit inside the unrotated box, then rotate clockwise around its centre."""
-    src = _decode(block["png"])
+    src = decode_png(block["png"])
+    if block["kind"] == "png" and not src.getbbox():
+        raise ValueError("这张 PNG 完全透明，请检查图层可见性后重新导出。")
     opacity = block.get("opacity", 1)
     if opacity == 0:
         return

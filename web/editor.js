@@ -3,6 +3,8 @@ import { api } from "../../scripts/api.js";
 
 import { editPreset, readPresets } from "./presets.js";
 import { stickerLayers } from "./stickerLayers.js";
+import { editHistory } from "./history.js";
+import { treatments } from "./treatments.js";
 
 const customName = "我的预设";
 const id = "LoulanArtText";
@@ -27,6 +29,7 @@ function openEditor(node) {
     values[key] = widget(node, key)?.value ?? props.default;
   }
   values.custom_preset = widget(node, "custom_preset")?.value || "";
+  values.effects_json = widget(node, "effects_json")?.value || "";
   const connected = key => node.inputs?.some(input => input.name === key && input.link != null);
   const options = key => Array.isArray(specs[key][0]) ? specs[key][0] : specs[key][1].options;
   const graph = node.graph;
@@ -35,7 +38,7 @@ function openEditor(node) {
   element("strong", header, "楼兰  /  排版台");
   element("span", header, "LOULAN   TYPE   STUDIO");
   const addSticker = element("button", header, "＋ 贴纸", "ll-add-sticker");
-  addSticker.title = "添加 SVG 或 Emoji 贴纸";
+  addSticker.title = "添加 PNG、SVG 或 Emoji 贴纸";
   const cancel = element("button", header, "取消");
   const save = element("button", header, "应用到节点", "primary");
   cancel.onclick = () => dialog.close();
@@ -55,7 +58,7 @@ function openEditor(node) {
     guide.hidden = !guide.hidden;
     guides.textContent = guide.hidden ? "显示安全区" : "隐藏安全区";
   };
-  const tip = element("p", space, "点击底图定位文字，或直接拖动。可粘贴 SVG 和 Emoji，也可拖入 SVG 文件。");
+  const tip = element("p", space, "点击底图定位文字，按住 Alt 可穿过贴纸拖动文字。支持粘贴 PNG、SVG 和 Emoji。");
   const libraryBar = element("div", space, "", "ll-preset-bar");
   const heading = element("span", libraryBar, "内置样式");
   const tabs = element("button", libraryBar, "我的预设");
@@ -64,6 +67,32 @@ function openEditor(node) {
   const tiles = element("div", space, "", "ll-tiles");
   const sidebar = element("div", content, "", "ll-settings");
   const settings = element("div", sidebar);
+  const sections = element("div", settings, "", "ll-text-tabs");
+  const typeTab = element("button", sections, "文字排版");
+  const effectsTab = element("button", sections, "变形与字效");
+  const textPane = element("div", settings);
+  const effectsPane = element("div", settings);
+  const fxPrefs = {};
+  let record;
+  function switchPane(showEffects) {
+    textPane.hidden = showEffects;
+    effectsPane.hidden = !showEffects;
+    typeTab.setAttribute("aria-pressed",String(!showEffects));
+    effectsTab.setAttribute("aria-pressed",String(showEffects));
+    sidebar.scrollTop = 0;
+    if (!showEffects) return;
+    effectsPane.replaceChildren();
+    if (connected("effects_json") || !widget(node,"effects_json")) {
+      element("p",effectsPane,connected("effects_json") ? "字效由上游节点提供。" : "请重启 ComfyUI 并刷新前端以启用字效。");
+      return;
+    }
+    treatments(effectsPane,values.effects_json,(effect,input)=>{
+      update("effects_json",Object.keys(effect).length ? JSON.stringify(effect) : "",input);
+    },fxPrefs);
+  }
+  typeTab.onclick = () => switchPane(false);
+  effectsTab.onclick = () => switchPane(true);
+  switchPane(false);
   const controls = new Map();
   const changed = new Set();
   if (!options("font").includes(values.font) || values.font === "请选择字体") {
@@ -121,6 +150,8 @@ function openEditor(node) {
     source: widget(node, "stickers_json")?.value,
     locked: connected("stickers_json") || !widget(node, "stickers_json"),
     protectedImage: connected("protect"),
+    hitTitle: event => !!layout && !!values.text && hitTitle(event,paper.getBoundingClientRect()),
+    onChange: input => record?.(input),
   });
   function fit() {
     const scale = Math.min(stage.clientWidth / proofW, stage.clientHeight / proofH);
@@ -130,7 +161,8 @@ function openEditor(node) {
   const resize = new ResizeObserver(fit);
   resize.observe(stage);
 
-  function update(key, value) {
+  function update(key, value, input) {
+    if (values[key] === value) return;
     values[key] = value;
     changed.add(key);
     const el = controls.get(key);
@@ -140,8 +172,9 @@ function openEditor(node) {
       for (const k of ["left","right","top","bottom"]) controls.get(k).disabled = value === "自由定位" || connected(k);
     }
     schedule();
+    record?.(input);
   }
-  function field(key, label, kind, parent = settings) {
+  function field(key, label, kind, parent = textPane) {
     const wrap = element("label", parent);
     const spec = specs[key][1];
     element("span", wrap, label);
@@ -168,7 +201,7 @@ function openEditor(node) {
     };
     controls.set(key, el);
   }
-  const pair = () => element("div", settings, "", "ll-pair");
+  const pair = () => element("div", textPane, "", "ll-pair");
   field("text", "文案", "textarea");
   field("style", "文字样式", "select");
   field("font", "字体", "select");
@@ -269,6 +302,30 @@ function openEditor(node) {
   };
   displayTiles(values.style===customName);
 
+  record = editHistory(dialog, addSticker, () => ({
+    values:{...values}, changed:[...changed], stickers:layers.snapshot(), mine,
+    fx:!effectsPane.hidden, tab:fxPrefs.tab,
+  }), state => {
+    const scroll = sidebar.scrollTop;
+    const editingEffect = !effectsPane.hidden && values.effects_json !== state.values.effects_json;
+    Object.assign(values,state.values);
+    changed.clear();
+    state.changed.forEach(key => changed.add(key));
+    for (const [key,el] of controls) {
+      if (el.type === "checkbox") el.checked = values[key];
+      else el.value = values[key];
+    }
+    for (const key of ["left","right","top","bottom"]) {
+      controls.get(key).disabled = values.position === "自由定位" || connected(key);
+    }
+    displayTiles(state.mine);
+    if (!editingEffect) fxPrefs.tab = state.tab;
+    switchPane(editingEffect || state.fx);
+    layers.restore(state.stickers);
+    sidebar.scrollTop = scroll;
+    schedule(0);
+  }, () => !!drag || !!paper.querySelector(":active"));
+
   function schedule(delay = 160) {
     clearTimeout(timer);
     const seq = ++sequence;
@@ -327,6 +384,12 @@ function openEditor(node) {
     controls.get("y").value = y.toFixed(3);
     drag.next = [x,y];
   }
+  function hitTitle(event,rect) {
+    const {cx,cy,box:[,,w,h]} = layout;
+    const dx = (event.clientX-rect.left)/rect.width - cx;
+    const dy = (event.clientY-rect.top)/rect.height - cy;
+    return Math.abs(dx)*layout.width <= w/2 && Math.abs(dy)*layout.height <= h/2;
+  }
   paper.onpointerdown = event => {
     if (event.button === 0 && layers.deselect() && !event.altKey) return;
     if (!layout || drag || event.button !== 0 || ["x","y","position"].some(connected)) return;
@@ -335,10 +398,10 @@ function openEditor(node) {
     sequence++;
     request?.abort();
     const rect = paper.getBoundingClientRect();
-    const {cx, cy, box:[,,w,h]} = layout;
+    const {cx, cy} = layout;
     const dx = (event.clientX-rect.left)/rect.width - cx;
     const dy = (event.clientY-rect.top)/rect.height - cy;
-    const onText = Math.abs(dx)*layout.width <= w/2 && Math.abs(dy)*layout.height <= h/2;
+    const onText = hitTitle(event,rect);
     drag = {id:event.pointerId,rect,offsetX:onText?dx:0,offsetY:onText?dy:0};
     paper.setPointerCapture(event.pointerId);
     guide.style.display = "none";
@@ -361,6 +424,7 @@ function openEditor(node) {
     for (const [key, el] of controls) {
       if (el.type === "number" && (!Number.isFinite(el.valueAsNumber) || el.validity.rangeUnderflow || el.validity.rangeOverflow)) {
         layers.deselect();
+        switchPane(false);
         el.focus();
         return el.reportValidity();
       }

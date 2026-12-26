@@ -48,7 +48,8 @@ class ArtText(io.ComfyNode):
     def define_schema(cls):
         return io.Schema(
             node_id="LoulanArtText", display_name="楼兰艺术字 · 排版合成", category=CATEGORY,
-            search_aliases=["Loulan Artistic Words", "海报", "文字叠加", "透明字", "水印", "SVG 贴纸", "Emoji"],
+            search_aliases=["Loulan Artistic Words", "海报", "文字叠加", "透明字", "水印", "SVG 贴纸", "Emoji",
+                            "PNG 贴纸", "自由变形", "立体字", "材质填充", "光影特效"],
             description="可独立出图，也可接入底图。白色遮罩区域保护原图。透明字层可直接保存 PNG。",
             inputs=[
                 io.Image.Input("image", display_name="底图", optional=True),
@@ -79,7 +80,10 @@ class ArtText(io.ComfyNode):
                                 advanced=True, dynamic_prompts=False, tooltip="排版台自动写入，可随工作流分享。"),
                 io.String.Input("stickers_json", display_name="贴纸 JSON", default="", optional=True,
                                 advanced=True, dynamic_prompts=False,
-                                tooltip="在排版台粘贴 SVG 或 Emoji。贴纸随工作流保存，纯字形遮罩只保留文字。"),
+                                tooltip="在排版台粘贴 PNG、SVG 或 Emoji。贴纸随工作流保存，纯字形遮罩只保留文字。"),
+                io.String.Input("effects_json", display_name="变形与字效 JSON", default="", optional=True,
+                                advanced=True, dynamic_prompts=False,
+                                tooltip="在排版台编辑自由变形、立体字、材质与光影。留空沿用原样式。"),
             ],
             outputs=[
                 io.Image.Output(display_name="合成图"), io.Image.Output(display_name="透明字层 RGBA"),
@@ -90,7 +94,7 @@ class ArtText(io.ComfyNode):
 
     @classmethod
     def execute(cls, text, style, width, height, background, seed, mode, image=None, protect=None, custom=None,
-                custom_preset="", stickers_json="", **layout):
+                custom_preset="", stickers_json="", effects_json="", **layout):
         label = None
         if custom is None and style == CUSTOM:
             label, custom = read_style(custom_preset)
@@ -99,7 +103,7 @@ class ArtText(io.ComfyNode):
         bar = ProgressBar(count) if count > 1 else None
         return io.NodeOutput(*render_batch(text, custom or style, Layout(**layout), width, height, background,
                                            seed, mode, image, protect, bar.update_absolute if bar else None, label,
-                                           stickers_json=stickers_json))
+                                           stickers_json=stickers_json, effects_json=effects_json))
 
 
 def color(key, label, default, advanced=False):

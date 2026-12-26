@@ -1,10 +1,10 @@
 # comfyui楼兰艺术字
 
-**ComfyUI Loulan Typography**　·　[v1.2.0 更新说明](CHANGELOG.md)　·　[下载插件](https://github.com/update-loulan/comfyui-loulan-typography/releases/download/v1.2.0/loulan-artistic-words-1.2.0.zip)　·　[单独下载 10 个工作流](https://github.com/update-loulan/comfyui-loulan-typography/releases/download/v1.2.0/loulan-workflows-1.2.0.zip)　·　[使用手册](GUIDE.md)
+**ComfyUI Loulan Typography**　·　[v1.3.0 更新说明](CHANGELOG.md)　·　[下载插件](https://github.com/update-loulan/comfyui-loulan-typography/releases/download/v1.3.0/loulan-artistic-words-1.3.0.zip)　·　[单独下载 12 个工作流](https://github.com/update-loulan/comfyui-loulan-typography/releases/download/v1.3.0/loulan-workflows-1.3.0.zip)　·　[使用手册](GUIDE.md)
 
 在 ComfyUI 里排中英文艺术字、制作杂志封面、批量导出透明 PNG。8 个节点都能在 CPU 上离线运行，无需下载模型。
 
-**v1.2.0 支持 SVG 和 Emoji 贴纸。** 在排版台和封面工作室里，可以拖入 SVG、粘贴表情，再调整位置、大小和角度。[查看示例「星河来信」](#svg-与-emoji-贴纸)
+**v1.3.0 支持 PNG、SVG 和 Emoji 贴纸。** 排版台和封面工作室新增文字自由变形、立体字、材质填充、光影特效，以及撤销与重做。[查看新版示例](#变形与字效)
 
 <p align="center">
   <a href="docs/covers/01.webp"><img src="docs/covers/01.webp" width="24%" alt="经典双栏"></a>
@@ -17,7 +17,7 @@
 
 ## 第一次使用
 
-1. 将安装包解压到 `ComfyUI/custom_nodes/`，或在 ComfyUI Manager 中搜索 [`loulan-artistic-words`](https://registry.comfy.org/nodes/loulan-artistic-words)，核对发布者 `@update-loulan` 和版本后安装。贴纸功能需要 **1.2.0 或更新版本**。请只安装一份。
+1. 将安装包解压到 `ComfyUI/custom_nodes/`，或在 ComfyUI Manager 中搜索 [`loulan-artistic-words`](https://registry.comfy.org/nodes/loulan-artistic-words)，核对发布者 `@update-loulan` 和版本后安装。示例 11 和 12 需要 **1.3.0 或更新版本**。请只安装一份。
 2. 重启 ComfyUI，刷新浏览器。双击画布搜索「楼兰艺术字」，或把插件 [examples](examples) 目录中的 JSON 拖到画布上。
 3. 试试 **01 风起楼兰**。点「运行」看成片，在主标题节点打开「排版台」，改文案，把文字拖到想要的位置，点「应用到节点」后再运行。
 
@@ -34,13 +34,22 @@ git clone https://github.com/update-loulan/comfyui-loulan-typography.git loulan-
 
 </details>
 
-## 10 个示例工作流
+## 12 个示例工作流
 
 点击下方的工作流名称查看 JSON，点击图片查看大图。安装包已经包含全部示例。
 
+### 变形与字效
+
+| [11 · 极光频率](examples/11%20%20极光频率%20-%20立体字与自由变形.json) | [12 · 金箔特刊](examples/12%20%20金箔特刊%20-%20封面图层字效.json) |
+| --- | --- |
+| <a href="docs/workflows/11.png"><img src="docs/workflows/11.png" alt="幻彩立体字与透明 PNG 频谱"></a> | <a href="docs/workflows/12.png"><img src="docs/workflows/12.png" width="280" alt="山景封面上的鎏金刊名"></a> |
+| 在第一个节点点「打开排版台 → 变形与字效」，试试拖动四角，调整厚度或换一张透明 PNG 贴纸。 | 在「封面工作室 → 字效」选中刊名，调整材质和光源方向。每一层文字都可以单独设置。 |
+
+两个编辑器内可以用 **Ctrl+Z** 撤销、**Ctrl+Y** 或 **Ctrl+Shift+Z** 重做。[查看字效与快捷键说明](GUIDE.md#变形与字效)
+
 ### SVG 与 Emoji 贴纸
 
-打开 [10 · 星河来信](examples/10%20%20星河来信%20-%20SVG%20与%20Emoji%20贴纸.json)，在主标题节点点击「打开排版台」。星轨、分隔线和 🪐 都能单独拖动。点击「＋ 贴纸」选表情、导入 SVG 或给图标换色。排版台和封面工作室也支持直接粘贴和拖入 SVG。查看[贴纸操作说明](GUIDE.md#svg-和-emoji-贴纸)。
+打开 [10 · 星河来信](examples/10%20%20星河来信%20-%20SVG%20与%20Emoji%20贴纸.json)，在主标题节点点击「打开排版台」。星轨、分隔线和 🪐 都能单独拖动。点击「＋ 贴纸」选表情、导入 SVG 或给图标换色。排版台和封面工作室也支持粘贴和拖入 PNG、SVG。查看[贴纸操作说明](GUIDE.md#pngsvg-和-emoji-贴纸)。
 
 ![星河来信，星夜山景上用 SVG 星轨和行星 Emoji 排版](docs/workflows/10.png)
 
@@ -120,4 +129,4 @@ git clone https://github.com/update-loulan/comfyui-loulan-typography.git loulan-
 ## 使用与兼容性
 
 - [详细使用手册](GUIDE.md) · [字体与许可](fonts/README.md) · [SVG 模板编写](SVG/README.md) · [工作流目录](examples)
-- 使用 ComfyUI V3 节点接口。在 Windows、ComfyUI 0.50.0、前端 1.62.3 环境中，10 个示例均已在空输入目录下加载并运行通过。
+- 使用 ComfyUI V3 节点接口。在 Windows、ComfyUI 0.50.0、前端 1.62.3 环境中，12 个示例均已在空输入目录下加载并运行通过。

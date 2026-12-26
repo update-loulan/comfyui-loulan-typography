@@ -85,6 +85,8 @@ dialog.ll-art-editor {
 }
 .ll-art-editor .ll-stage {
   display: grid; place-items: center;
+  grid-template-columns:minmax(0,1fr);
+  grid-template-rows:minmax(0,1fr);
   min-height: 160px;
   flex: 1 1 auto;
   background: radial-gradient(#363940 1px, transparent 1px) 0 0/14px 14px;

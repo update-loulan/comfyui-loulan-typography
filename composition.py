@@ -8,7 +8,8 @@ import numpy as np
 from PIL import Image, ImageColor, ImageOps, ImageChops
 
 from .colors import analyze, color_family, contrast_style, hsv, luminance
-from .effects import PRESETS, Style, padding, paint
+from .effects import PRESETS, Style
+from .treatments import paint_lettering
 from .stickers import paint_sticker
 from .svg_styles import load_svg, svg_names
 from .typography import DEFAULT_FONT, rasterize
@@ -116,7 +117,7 @@ def _quiet_area(background, protection, space, block):
     return (float(x)/(cols-1) if cols > 1 else .5, float(y)/(rows-1) if rows > 1 else 1.)
 
 
-def _lettering(text, style, layout, width, height):
+def _lettering(text, style, layout, width, height, effects):
     swap = 45 < abs(layout.rotation) % 180 < 135
     box_w, box_h = (height, width) if swap else (width, height)
     glyph, data = rasterize(text, layout.font, box_w, box_h, size=layout.size, direction=layout.direction,
@@ -124,34 +125,14 @@ def _lettering(text, style, layout, width, height):
     em = data["size"]
     if em == 0:
         return Image.new("RGBA", (1, 1)), glyph, data
-    # Include the whole treatment in the fit. Bound scratch space for very large posters.
-    pad = padding(style, em)
-    surface = (glyph.width + 2*pad) * (glyph.height + 2*pad)
-    down = min(1, (6_000_000 / surface)**.5)
-    if down < 1:
-        glyph = glyph.resize((max(1, round(glyph.width*down)), max(1, round(glyph.height*down))),
-                             Image.Resampling.LANCZOS)
-        em = max(1, round(em*down))
-        pad = padding(style, em)
-    art = paint(glyph, style, em)
-    glyph = ImageOps.expand(glyph, pad)
-    if layout.rotation:
-        art = art.rotate(-layout.rotation, Image.Resampling.BICUBIC, expand=True)
-        glyph = glyph.rotate(-layout.rotation, Image.Resampling.BICUBIC, expand=True)
-    box = ImageChops.lighter(art.getchannel("A"), glyph).getbbox()
-    if box:
-        art, glyph = art.crop(box), glyph.crop(box)
-    scale = min(1/down, width/art.width, height/art.height)
-    if scale != 1:
-        shape = (max(1, round(art.width*scale)), max(1, round(art.height*scale)))
-        art = art.resize(shape, Image.Resampling.LANCZOS)
-        glyph = glyph.resize(shape, Image.Resampling.LANCZOS)
-    data["size"] = round(em * scale, 2)
+    art, glyph, data["size"] = paint_lettering(glyph, em, style, layout.rotation, width, height, effects)
+    if effects:
+        data["effects"] = {"warp": effects.warp, "finish": effects.finish}
     return art, glyph, data
 
 
 def compose(background: Image.Image, text: str, style: str | Style, layout: Layout,
-            seed=0, protection: Image.Image | None = None, *, stickers=()):
+            seed=0, protection: Image.Image | None = None, *, stickers=(), effects=None):
     """Return straight RGBA artwork, pure glyph mask and JSON-compatible placement data."""
     free = layout.position == "自由定位"
     bounds = (0, 0, *background.size) if free else layout.bounds(*background.size)
@@ -164,7 +145,7 @@ def compose(background: Image.Image, text: str, style: str | Style, layout: Layo
         label, effect = choose_style(style, sample, seed)
     else:
         label, effect = "外接样式", style
-    art, glyphs, meta = _lettering(text, effect, layout, width, height)
+    art, glyphs, meta = _lettering(text, effect, layout, width, height, effects)
     if free:
         x, y = layout.x, layout.y
     elif layout.position == "自动留白":
@@ -184,7 +165,7 @@ def compose(background: Image.Image, text: str, style: str | Style, layout: Layo
         if area[0] < area[2] and area[1] < area[3]:
             ink = contrast_style(analyze(background.crop(area)))
         if ink != effect:
-            art, glyphs, meta = _lettering(text, ink, layout, width, height)
+            art, glyphs, meta = _lettering(text, ink, layout, width, height, effects)
             ox, oy = origin()
         meta["ink"] = ink.fill[0]
     layer = Image.new("RGBA", background.size)
